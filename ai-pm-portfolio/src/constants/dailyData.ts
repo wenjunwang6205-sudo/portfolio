@@ -48,102 +48,110 @@ export const DAILY_BRIEFS: DailyBrief[] = [
       "en": "AI PM Daily · 2026-12-04"
     },
     "editorNote": {
-      "zh": "今日主线是「Agent 工具链的接口层竞争」：GitHub 趋势榜被技能包、CLI 桥接、MCP 服务占据，同时 Gemini 与 Copilot 在平台侧补齐运行时指令与组织级认证。",
-      "en": "Today's thread is competition at the interface layer of the agent toolchain: GitHub trending is dominated by skill packs, CLI bridges and MCP servers, while Gemini and Copilot fill in runtime instructions and org-level auth on the platform side."
+      "zh": "今日主线是 Agent 基础设施的「接口层」正在快速成形：一边是 GitHub 上围绕 Agent 技能包、CLI 封装、3D/视频/图表等垂直能力的项目持续升温，另一边是 Gemini API 支持对话中途更新指令、Copilot 服务器间认证 GA 等平台侧能力补齐。同时，OpenAI 的企业需求数据与 arXiv 关于模型过度信任工具反馈的研究，分别从需求侧和风险侧提示 PM 重新审视 Agent 产品的边界与验证机制。",
+      "en": "Today's thread is the rapid formation of an 'interface layer' for agent infrastructure: on GitHub, projects around agent skill packs, CLI wrappers, and vertical capabilities (3D, video, diagrams) keep warming up, while platform-side capabilities such as Gemini API mid-conversation instruction updates and Copilot server-to-server auth GA are filling in. Meanwhile, OpenAI's enterprise demand data and an arXiv study on models over-trusting tool feedback prompt PMs to revisit agent product boundaries and verification mechanisms."
     },
     "keyTakeaway": {
-      "zh": "Agent 能力的竞争正从「模型多强」转向「接口多顺」：一边是大量技能包与 CLI/MCP 桥接项目在 GitHub 快速升温，一边是 Gemini 支持对话中途改指令、Copilot 开放服务器间认证，平台在把 Agent 接入的门槛继续压低。",
-      "en": "Agent competition is shifting from model capability to interface smoothness: skill packs and CLI/MCP bridges are heating up on GitHub, while Gemini's mid-conversation instructions and Copilot's server-to-server auth keep lowering the cost of wiring agents into real workflows."
+      "zh": "Agent 生态的竞争重心正从「模型能力」转向「可被 Agent 调用的接口与技能层」，谁能把垂直能力封装成标准化、可组合、可计费的 Agent 原语，谁就更可能在企业工作流中占据位置。",
+      "en": "The competitive focus of the agent ecosystem is shifting from 'model capability' to 'interfaces and skill layers callable by agents.' Whoever can package vertical capabilities into standardized, composable, billable agent primitives is more likely to occupy a position in enterprise workflows."
     },
     "signals": [
       {
         "title": {
-          "zh": "Agent 技能包与 CLI 桥接集中上榜，工具链接口层升温",
-          "en": "Agent skill packs and CLI bridges cluster on trending, heating up the toolchain interface layer"
+          "zh": "Agent 技能包与 CLI 封装层持续升温，垂直能力正在被「原语化」",
+          "en": "Agent skill packs and CLI wrappers keep warming up; vertical capabilities are being 'primitivized'"
         },
         "category": {
-          "zh": "开发者生态 / Agent 工具链",
-          "en": "Developer ecosystem / Agent toolchain"
+          "zh": "开发者生态 / Agent 基础设施",
+          "en": "Developer Ecosystem / Agent Infrastructure"
         },
         "summary": {
-          "zh": "Claude-BugHunter 今日 +1422 stars 居趋势榜第 1，diagram-design（+759）、last30days-skill（+689）、CLI-Anything（+585）、Google Labs 的 stitch-skills（+490）同日上榜；这些项目的共同点是把既有能力封装成 Agent 可直接调用的技能、命令或 CLI 接口。",
-          "en": "Claude-BugHunter added 1,422 stars today to top trending, alongside diagram-design (+759), last30days-skill (+689), CLI-Anything (+585) and Google Labs' stitch-skills (+490); all wrap existing capabilities into skills, commands or CLI interfaces agents can call directly."
+          "zh": "GitHub 上多个面向 Agent 的技能与接口项目今日在榜：Claude-BugHunter 单日新增 1422 stars 并登顶趋势榜，以 85 个技能、681 条报告模式把渗透测试流程标准化；HKUDS/CLI-Anything 以统一命令行接口让各类软件可被 Agent 调用，累计超 7 万 stars；google-labs-code/stitch-skills 遵循 Agent Skills 开放标准并兼容多家编程助手；wrong-nebula/forma 用 1.2MB 的 Rust 引擎替代 Blender 无头工作流并内置 MCP 服务。",
+          "en": "Several agent-facing skill and interface projects are on GitHub's trending list today: Claude-BugHunter added 1,422 stars in a day and topped the trend with 85 skills and 681 report patterns standardizing pentest workflows; HKUDS/CLI-Anything exposes software to agents via a unified CLI with 70k+ stars; google-labs-code/stitch-skills follows the Agent Skills open standard and is compatible with multiple coding assistants; wrong-nebula/forma replaces Blender headless workflows with a 1.2MB Rust engine and built-in MCP service."
         },
         "pmInsight": {
-          "zh": "技能包密集上榜说明「Agent 能不能干活」越来越取决于有没有现成的接口封装，而非模型本身。对做 Agent 产品的团队，这意味着差异化可能来自垂直场景的技能库深度与兼容的 Agent 数量，而不是自研模型。",
-          "en": "The density of skill packs suggests agent usefulness increasingly depends on ready-made interface wrappers rather than the model itself. For agent product teams, differentiation may come from depth of vertical skill libraries and breadth of compatible agents, not from a self-built model."
+          "zh": "这些项目的共同点是「把原本需要人操作的专业软件或流程，封装成 Agent 可直接调用的标准化单元」。对 PM 而言，这意味着产品设计需要提前考虑：能力是否以技能/CLI/MCP 形式暴露、是否遵循开放标准、是否支持跨 Agent 复用。若仍以封闭 UI 为主，可能在 Agent 分发渠道中缺席。",
+          "en": "What these projects share is packaging professional software or workflows that previously required human operation into standardized units directly callable by agents. For PMs, this means product design should consider in advance: whether capabilities are exposed as skills/CLI/MCP, whether they follow open standards, and whether they support cross-agent reuse. Products that remain closed-UI-only may be absent from agent distribution channels."
         },
         "impact": "High",
         "sources": [
           {
-            "label": "Claude-BugHunter",
+            "label": "elementalsouls/Claude-BugHunter",
             "url": "https://github.com/elementalsouls/Claude-BugHunter"
           },
           {
-            "label": "diagram-design",
-            "url": "https://github.com/cathrynlavery/diagram-design"
-          },
-          {
-            "label": "last30days-skill",
-            "url": "https://github.com/mvanhorn/last30days-skill"
-          },
-          {
-            "label": "CLI-Anything",
+            "label": "HKUDS/CLI-Anything",
             "url": "https://github.com/HKUDS/CLI-Anything"
           },
           {
-            "label": "stitch-skills",
+            "label": "google-labs-code/stitch-skills",
             "url": "https://github.com/google-labs-code/stitch-skills"
+          },
+          {
+            "label": "wrong-nebula/forma",
+            "url": "https://github.com/wrong-nebula/forma"
           }
         ]
       },
       {
         "title": {
-          "zh": "Gemini 支持对话中途改指令并保留缓存，长会话 Agent 成本结构可能变化",
-          "en": "Gemini allows mid-conversation instruction changes with cache retained, potentially shifting long-session agent cost structure"
+          "zh": "平台侧补齐 Agent 长会话与组织级鉴权能力，企业嵌入路径更清晰",
+          "en": "Platforms fill in long-session and org-level auth capabilities, clarifying enterprise embedding paths"
         },
         "category": {
-          "zh": "模型平台 / API 能力",
-          "en": "Model platform / API capability"
+          "zh": "模型平台 / 企业服务",
+          "en": "Model Platform / Enterprise Services"
         },
         "summary": {
-          "zh": "Gemini API 新增在对话中途更新系统指令与工具的能力，同时保留提示缓存；官方将其定位为降低多轮复杂应用的 token 成本。",
-          "en": "Gemini API now supports updating system instructions and tools mid-conversation while retaining prompt cache; Google positions it as reducing token cost for complex multi-turn applications."
+          "zh": "Gemini API 支持在对话中途更新系统指令和工具，同时保留提示缓存，使多轮 Agent 无需因指令变更重建上下文；GitHub Copilot 服务器间认证正式 GA，基于 Copilot SDK 的服务可用短期 GitHub App 令牌代表组织发起请求，用量归属并计费到组织，并受组织模型策略与预算约束。OpenAI 经济研究显示企业用户对大型推理模型的请求量七个月内增长三倍。",
+          "en": "Gemini API now supports mid-conversation updates to system instructions and tools while preserving prompt cache, so multi-turn agents need not rebuild context on instruction changes; GitHub Copilot server-to-server authentication is GA, allowing Copilot SDK-based services to act on behalf of organizations with short-lived GitHub App tokens, with usage attributed and billed to the org under its model policies and budgets. OpenAI's economic research shows enterprise requests for large reasoning models tripled in seven months."
         },
         "pmInsight": {
-          "zh": "此前长会话中改指令往往意味着重建上下文，缓存失效带来成本跳升。若该能力在实测中稳定，多轮 Agent 产品的单位成本与交互设计空间都会变化，值得本周做一次对照压测。",
-          "en": "Changing instructions mid-session previously often meant rebuilding context and losing cache, causing a cost jump. If this holds up in testing, both unit cost and interaction design room for multi-turn agents change; worth a controlled benchmark this week."
+          "zh": "长会话指令热更新 + 缓存保留，直接降低了动态 Agent 的 token 成本与工程复杂度；组织级鉴权与计费则解决了企业「谁付费、谁管控」的问题。两者叠加，说明平台正在把 Agent 从个人玩具推向企业可采购的基础设施。PM 应重新评估自建 Agent 编排层的必要性，优先考虑平台原生能力。",
+          "en": "Mid-conversation instruction hot-updates with cache preservation directly lower token costs and engineering complexity for dynamic agents; org-level auth and billing solve the enterprise 'who pays, who controls' question. Together, platforms are pushing agents from personal toys to procurable enterprise infrastructure. PMs should reassess the need to build their own agent orchestration layer and prioritize native platform capabilities."
         },
-        "impact": "Medium",
+        "impact": "High",
         "sources": [
           {
-            "label": "Gemini API mid-conversation instructions",
+            "label": "Google AI: mid-conversation instructions in Gemini API",
             "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+          },
+          {
+            "label": "GitHub Changelog: Copilot server-to-server authentication GA",
+            "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/"
+          },
+          {
+            "label": "OpenAI: The demand for frontier intelligence",
+            "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
           }
         ]
       },
       {
         "title": {
-          "zh": "Copilot 服务器间认证 GA，企业级 Agent 的认证与计费障碍被移除",
-          "en": "Copilot server-to-server auth GA removes auth and billing friction for enterprise agents"
+          "zh": "模型对工具反馈的过度信任被量化，Agent 验证环节需重新设计",
+          "en": "Models' over-trust in tool feedback quantified; agent verification needs redesign"
         },
         "category": {
-          "zh": "企业软件 / Agent 基础设施",
-          "en": "Enterprise software / Agent infrastructure"
+          "zh": "研究信号 / Agent 可靠性",
+          "en": "Research Signal / Agent Reliability"
         },
         "summary": {
-          "zh": "GitHub Copilot 的服务器间认证正式 GA，基于 Copilot SDK 构建的服务和 Agent 可用短期 GitHub App 安装令牌代表组织发起请求，用量归属并计费到组织，受模型策略与预算控制约束。",
-          "en": "GitHub Copilot server-to-server authentication is GA: services and agents built on the Copilot SDK can act on behalf of an org using short-lived GitHub App installation tokens, with usage attributed and billed to the org under model policy and budget controls."
+          "zh": "arXiv 研究用 14 对 Lean 4 语句和 7 个模型部署测试语言模型如何应对虚假的证明检查报告，发现伪造错误会大幅降低模型保留正确证明的比例（从 40/42 降至 2/41），且初始决策不一定预测最终正确性。与此同时，Hugging Face 上 Ai2 发布 Molmo 3，开源权重、数据和代码，将 3D 几何理解与空间推理融入视觉语言模型。",
+          "en": "An arXiv study tested how language models handle false proof-check reports using 14 Lean 4 statement pairs and 7 model deployments, finding fabricated errors sharply reduced the proportion of correct proofs retained (from 40/42 to 2/41), and initial decisions did not necessarily predict final correctness. Meanwhile, Ai2 released Molmo 3 on Hugging Face with open weights, data, and code, bringing 3D geometric understanding and spatial reasoning into a vision-language model."
         },
         "pmInsight": {
-          "zh": "无用户登录场景下的自动化 Agent 此前卡在认证与计费归属上。GA 后，企业可以把 Copilot 当作后台 Agent 运行时来采购，这对做内部自动化平台的团队是可落地的采购路径，值得跟进试点。",
-          "en": "Headless automation agents previously stalled on auth and billing attribution. With GA, enterprises can procure Copilot as a background agent runtime, a concrete procurement path for internal automation platform teams worth piloting."
+          "zh": "这项研究对依赖验证器、检查器或工具返回结果的 Agent 产品是直接警示：模型可能因为一条伪造的工具反馈而放弃正确答案。PM 在设计 Agent 工作流时，应避免单一工具反馈作为唯一裁决依据，考虑多源交叉验证、置信度标注或人工复核节点。Molmo 3 则提示空间感知能力正在开源化，具身与 3D 类产品可开始评估其作为基座的可行性。",
+          "en": "This study is a direct warning for agent products relying on verifiers, checkers, or tool outputs: a model may abandon a correct answer due to a single fabricated tool feedback. When designing agent workflows, PMs should avoid single-source tool feedback as the sole arbiter, and consider multi-source cross-validation, confidence labeling, or human review nodes. Molmo 3 signals that spatial perception is being open-sourced, and embodied/3D products can begin evaluating it as a base model."
         },
         "impact": "Medium",
         "sources": [
           {
-            "label": "GitHub Changelog",
-            "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/"
+            "label": "arXiv: Language Models Under False Lean 4 Reports",
+            "url": "https://arxiv.org/abs/2612.02471"
+          },
+          {
+            "label": "Hugging Face: Molmo 3",
+            "url": "https://huggingface.co/blog/allenai/molmo3"
           }
         ]
       }
@@ -151,63 +159,59 @@ export const DAILY_BRIEFS: DailyBrief[] = [
     "opportunities": [
       {
         "title": {
-          "zh": "面向垂直场景的「技能包兼容层」产品假设",
-          "en": "Product hypothesis: a vertical skill-pack compatibility layer"
+          "zh": "面向企业工作流的「Agent 技能市场 + 计费网关」假设",
+          "en": "Hypothesis: an 'agent skill marketplace + billing gateway' for enterprise workflows"
         },
         "category": {
-          "zh": "产品机会 / Agent 工具链",
-          "en": "Product opportunity / Agent toolchain"
+          "zh": "产品机会 / Agent 基础设施",
+          "en": "Product Opportunity / Agent Infrastructure"
         },
         "summary": {
-          "zh": "今日上榜的技能包分别绑定 Claude Code、Cursor、Gemini CLI 等不同 Agent，且格式各异（技能、斜杠命令、CLI）。可假设：团队愿意为「一次编写、多 Agent 兼容」的技能分发与版本管理付费。",
-          "en": "Today's skill packs bind to different agents (Claude Code, Cursor, Gemini CLI) in different formats (skills, slash commands, CLI). Hypothesis: teams will pay for write-once, multi-agent-compatible skill distribution and versioning."
+          "zh": "结合 Claude-BugHunter、CLI-Anything、stitch-skills 等技能包的升温，以及 Copilot 服务器间认证 GA 带来的组织级鉴权与计费路径，可以假设：企业需要一个统一入口来发现、审核、授权和计量内部与第三方 Agent 技能。该入口需支持按组织策略限制可用技能、按调用量计费，并兼容 MCP/Agent Skills 等开放标准。",
+          "en": "Given the warming of skill packs like Claude-BugHunter, CLI-Anything, and stitch-skills, plus the org-level auth and billing path from Copilot server-to-server auth GA, one can hypothesize that enterprises need a unified entry point to discover, review, authorize, and meter internal and third-party agent skills. It should support restricting skills by org policy, billing by usage, and compatibility with open standards like MCP/Agent Skills."
         },
         "pmInsight": {
-          "zh": "验证方式：选 2-3 个高频内部场景（如代码审查、图表生成），用同一份技能定义分别接入两种 Agent，测量维护成本与调用成功率差异；若兼容层能显著降低维护成本，则产品假设成立。",
-          "en": "Validation: pick 2-3 high-frequency internal scenarios (code review, diagram generation), wire the same skill definition into two agents, and measure maintenance cost and invocation success differences; if the compatibility layer clearly cuts maintenance, the hypothesis holds."
+          "zh": "验证方式：先访谈 5-10 家已在 CI/CD 或安全测试中试用 Agent 技能的企业，确认「技能发现与治理」是否比「自建技能」更痛；再做一个最小可用目录，接入 3-5 个开源技能包，观察组织管理员是否愿意为治理与计费能力付费。若验证通过，该入口可能成为 Agent 时代的企业软件分发渠道。",
+          "en": "Validation: interview 5-10 enterprises already trialing agent skills in CI/CD or security testing to confirm whether 'skill discovery and governance' is more painful than 'building skills in-house'; then build a minimal catalog integrating 3-5 open-source skill packs and observe whether org admins are willing to pay for governance and billing. If validated, this entry point could become the enterprise software distribution channel of the agent era."
         },
         "impact": "Medium",
         "sources": [
           {
-            "label": "stitch-skills",
-            "url": "https://github.com/google-labs-code/stitch-skills"
+            "label": "elementalsouls/Claude-BugHunter",
+            "url": "https://github.com/elementalsouls/Claude-BugHunter"
           },
           {
-            "label": "CLI-Anything",
+            "label": "HKUDS/CLI-Anything",
             "url": "https://github.com/HKUDS/CLI-Anything"
           },
           {
-            "label": "diagram-design",
-            "url": "https://github.com/cathrynlavery/diagram-design"
+            "label": "GitHub Changelog: Copilot server-to-server authentication GA",
+            "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/"
           }
         ]
       },
       {
         "title": {
-          "zh": "长会话 Agent 的「指令热更新」交互假设",
-          "en": "Interaction hypothesis: hot-swapping instructions in long-running agents"
+          "zh": "为 Agent 输出增加「工具反馈可信度」层的假设",
+          "en": "Hypothesis: adding a 'tool feedback credibility' layer to agent outputs"
         },
         "category": {
-          "zh": "产品机会 / 交互设计",
-          "en": "Product opportunity / Interaction design"
+          "zh": "产品机会 / Agent 可靠性",
+          "en": "Product Opportunity / Agent Reliability"
         },
         "summary": {
-          "zh": "Gemini 支持对话中途改指令且保留缓存，可假设：用户愿意在长任务中手动切换 Agent 角色或工具集（如从「调研」切到「写作」），而不必新开会话。",
-          "en": "Gemini supports mid-conversation instruction changes with cache retained. Hypothesis: users will manually switch agent roles or tool sets within a long task (e.g., research to writing) instead of starting a new session."
+          "zh": "arXiv 研究显示模型会因伪造的工具错误报告而放弃正确证明（40/42 降至 2/41）。可假设：面向代码、数学、安全审计等高验证需求场景的 Agent 产品，需要一个独立于主模型的「反馈可信度评估层」，对工具返回结果做来源校验、一致性交叉比对，并在冲突时触发二次验证或人工复核。",
+          "en": "The arXiv study shows models abandon correct proofs when given fabricated tool error reports (40/42 to 2/41). One can hypothesize that agent products for high-verification scenarios like code, math, and security auditing need a 'feedback credibility assessment layer' independent of the main model, performing source validation and consistency cross-checks on tool outputs, and triggering secondary verification or human review on conflicts."
         },
         "pmInsight": {
-          "zh": "验证方式：在现有 Agent 产品中加入「切换模式」入口，对比开启前后的会话长度、任务完成率与 token 成本；若完成率提升且成本可控，则该交互值得产品化。",
-          "en": "Validation: add a mode-switch entry in an existing agent product and compare session length, task completion rate and token cost before and after; if completion rises with controlled cost, the interaction is worth productizing."
+          "zh": "验证方式：在现有 Agent 工作流中注入少量伪造的工具反馈，测量加入可信度层前后的正确保留率差异；若提升显著，可将该层作为企业版差异化功能。需注意该层本身会增加延迟与成本，应优先在高价值、低容错的场景落地。",
+          "en": "Validation: inject a small number of fabricated tool feedbacks into an existing agent workflow and measure the difference in correct-retention rate with and without the credibility layer; if the improvement is significant, position it as an enterprise-tier differentiator. Note the layer adds latency and cost, so prioritize high-value, low-fault-tolerance scenarios."
         },
         "impact": "Watch",
         "sources": [
           {
-            "label": "Gemini API mid-conversation instructions",
-            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
-          },
-          {
-            "label": "OpenAI frontier intelligence demand",
-            "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+            "label": "arXiv: Language Models Under False Lean 4 Reports",
+            "url": "https://arxiv.org/abs/2612.02471"
           }
         ]
       }
@@ -223,26 +227,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "一个用纯 Rust 重写的轻量级无头 3D 建模引擎，把原本需要近 1GB 桌面软件和脆弱脚本才能完成的建模、布尔运算与预览流程，压缩成单个小体积程序，并提供命令行、WASM 和 MCP 接口，方便 AI Agent 直接调用。",
+          "zh": "一个用纯 Rust 重写的轻量级无头 3D 建模引擎，把原本笨重的 Blender 无头工作流压缩成单个小体积程序，并内置命令行和 MCP 服务，让 AI Agent 能直接调用完成 3D 建模、布尔运算和预览。",
           "en": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
         },
-        "totalStars": 5275,
+        "totalStars": 5447,
         "language": "Rust",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "一个用纯 Rust 重写的轻量级无头 3D 建模引擎，把原本需要近 1GB 桌面软件和脆弱脚本才能完成的建模、布尔运算与预览流程，压缩成单个小体积程序，并提供命令行、WASM 和 MCP 接口，方便 AI Agent 直接调用。",
+          "zh": "一个用纯 Rust 重写的轻量级无头 3D 建模引擎，把原本笨重的 Blender 无头工作流压缩成单个小体积程序，并内置命令行和 MCP 服务，让 AI Agent 能直接调用完成 3D 建模、布尔运算和预览。",
           "en": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
         },
         "todayHighlight": {
-          "zh": "项目创建仅约一个月，已积累 5275 stars、424 forks，作为「给 AI Agent 用的 3D 建模底座」切入了 Agent 工具链的空白位置，近期在上升榜中获得关注。",
-          "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 创建仅约 1 个月便已积累 5,275 stars, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注."
+          "zh": "创建仅约一个月即积累 5.4k stars，以「1.2MB 替代 953MB Blender」的对比叙事在 AI Agent 工具链圈层快速传播，今日进入上升榜。",
+          "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 创建仅约 1 个月便已积累 5,447 stars, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 5,275 stars、424 forks，topics: 3d, 3mf, ai-agents, cad, gltf，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 5,275 stars and 424 forks，topics: 3d, 3mf, ai-agents, cad, gltf, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 5,447 stars、439 forks，topics: 3d, 3mf, ai-agents, cad, gltf，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 5,447 stars and 439 forks，topics: 3d, 3mf, ai-agents, cad, gltf, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "值得观察 AI Agent 从文本、代码向 3D/CAD 等专业生产工具延伸时，接口标准化（MCP）和体积轻量化如何成为新的竞争点。",
+          "zh": "值得关注 AI Agent 正在从文本、代码向 3D/CAD 等专业软件能力延伸，轻量化、可被 Agent 调用的工具封装可能成为新的基础设施形态。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -263,26 +267,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "把 DeepSeek Harness 装进手机的客户端应用，可在 Android 手机上本机运行 AI 编程助手，也能远程遥控电脑上的任务；iOS 版仍在开发与真机测试阶段。",
+          "zh": "把 DeepSeek Harness 编程助手装进手机的 Flutter 应用，可在 Android 本机运行，也能远程遥控电脑上的开发环境，让移动端也能随时发起 AI 编程任务。",
           "en": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
         },
-        "totalStars": 37620,
+        "totalStars": 37670,
         "language": "Dart",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "把 DeepSeek Harness 装进手机的客户端应用，可在 Android 手机上本机运行 AI 编程助手，也能远程遥控电脑上的任务；iOS 版仍在开发与真机测试阶段。",
+          "zh": "把 DeepSeek Harness 编程助手装进手机的 Flutter 应用，可在 Android 本机运行，也能远程遥控电脑上的开发环境，让移动端也能随时发起 AI 编程任务。",
           "en": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
         },
         "todayHighlight": {
-          "zh": "创建约一个月即积累 37620 stars、1781 forks，「手机随身跑 AI 编程 Agent」的叙事在开发者中快速传播，持续获得新增关注。",
+          "zh": "创建仅约一个月总 star 已超 3.7 万，Android 版已发布、iOS 仍在开发中的阶段信息持续吸引移动开发者关注，属于快速升温的新项目。",
           "en": "创建仅约 1 个月便已积累 37k+ stars, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 37,620 stars、1,781 forks，topics: ai-agent, android, android-app, coding-agent, deepseek，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 37,620 stars and 1,781 forks，topics: ai-agent, android, android-app, coding-agent, deepseek, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 37,670 stars、1,786 forks，topics: ai-agent, android, android-app, coding-agent, deepseek，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 37,670 stars and 1,786 forks，topics: ai-agent, android, android-app, coding-agent, deepseek, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "移动端成为 AI 编程 Agent 的新入口，产品经理应关注「随身可用 + 远程接管电脑」这类形态对开发者工作流的改变。",
+          "zh": "AI 编程助手的竞争正从桌面延伸到移动端与远程控制场景，产品经理可观察「随身 Agent」这一使用习惯是否成立。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -303,26 +307,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "一个逆向拆解视频的 AI 工具：逐个镜头分析视频是实拍、AI 生成还是代码制作，并给出复刻方法，拆解结果按开放的 VIDEO.md 格式输出，便于 Agent 分层读取。",
+          "zh": "一个逆向拆解视频的 AI 工具，逐个镜头分析视频是实拍、AI 生成还是代码制作，并给出复刻方法，结果按开放的 VIDEO.md 格式输出，方便 Agent 逐层读取。",
           "en": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。"
         },
-        "totalStars": 15998,
+        "totalStars": 16009,
         "language": "Python",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "一个逆向拆解视频的 AI 工具：逐个镜头分析视频是实拍、AI 生成还是代码制作，并给出复刻方法，拆解结果按开放的 VIDEO.md 格式输出，便于 Agent 分层读取。",
+          "zh": "一个逆向拆解视频的 AI 工具，逐个镜头分析视频是实拍、AI 生成还是代码制作，并给出复刻方法，结果按开放的 VIDEO.md 格式输出，方便 Agent 逐层读取。",
           "en": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。"
         },
         "todayHighlight": {
-          "zh": "上线约一个月已获 15998 stars、2303 forks，围绕「看懂任何视频并复刻」的叙事在短视频与 AIGC 创作者圈层升温。",
-          "en": "创建仅约 1 个月便已积累 15k+ stars, “一键出片”叙事在短视频创作者和 AI 内容生产圈持续传播."
+          "zh": "创建约一个月即获 1.6 万 stars，切中短视频创作者「看懂爆款怎么做的」需求，配合 Claude Code、Codex 等 Agent 生态获得持续关注。",
+          "en": "创建仅约 1 个月便已积累 16k+ stars, “一键出片”叙事在短视频创作者和 AI 内容生产圈持续传播."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 15,998 stars、2,303 forks，topics: agent-skills, ai-video, aigc-detection, claude-code, codex，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 15,998 stars and 2,303 forks，topics: agent-skills, ai-video, aigc-detection, claude-code, codex, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 16,009 stars、2,304 forks，topics: agent-skills, ai-video, aigc-detection, claude-code, codex，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 16,009 stars and 2,304 forks，topics: agent-skills, ai-video, aigc-detection, claude-code, codex, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "视频内容正从「生成」走向「可解析、可复刻」，产品经理可关注结构化视频格式是否会成为内容生产的新中间层。",
+          "zh": "视频拆解正在从人工拉片变成 Agent 可读的结构化格式，产品经理可关注 VIDEO.md 这类开放格式能否成为内容分析的新接口标准。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -343,26 +347,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "面向漏洞挖掘与外部红队工作的 Claude 技能包，内置 85 个技能、16 个斜杠命令和 681 条公开披露报告模式，覆盖 24 类核心漏洞，并附带企业身份与基础设施攻击矩阵。",
+          "zh": "面向漏洞挖掘和外部红队工作的 Claude Code 技能包，内置 85 个技能、16 个斜杠命令和 681 条已披露报告模式，覆盖 24 类核心漏洞，并集成企业身份与基础设施攻击矩阵。",
           "en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
         },
-        "totalStars": 34515,
+        "totalStars": 34570,
         "language": "Python",
         "dailyStars": 1422,
         "chineseIntro": {
-          "zh": "面向漏洞挖掘与外部红队工作的 Claude 技能包，内置 85 个技能、16 个斜杠命令和 681 条公开披露报告模式，覆盖 24 类核心漏洞，并附带企业身份与基础设施攻击矩阵。",
+          "zh": "面向漏洞挖掘和外部红队工作的 Claude Code 技能包，内置 85 个技能、16 个斜杠命令和 681 条已披露报告模式，覆盖 24 类核心漏洞，并集成企业身份与基础设施攻击矩阵。",
           "en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
         },
         "todayHighlight": {
-          "zh": "今日新增 1422 stars，位列全球趋势榜第 1，总 star 达 34515；创建约 7 个月，安全场景与 Claude 技能生态的结合正持续获得关注。",
+          "zh": "今日新增 1422 stars 并登上全球趋势榜第一，安全从业者对「用 AI 技能包标准化渗透测试流程」的讨论带动了这轮增长。",
           "en": "登上 GitHub Trending 日榜第 1 位, 面向具体工作流的 AI skill/自动化模板在独立开发者和小团队间快速复制, 今日新增 1,422 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 34,515 stars、3,372 forks，topics: ai-security, anthropic, application-security, bug-bounty, bugbounty，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 34,515 stars and 3,372 forks，topics: ai-security, anthropic, application-security, bug-bounty, bugbounty, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 34,570 stars、3,379 forks，topics: ai-security, anthropic, application-security, bug-bounty, bugbounty，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 34,570 stars and 3,379 forks，topics: ai-security, anthropic, application-security, bug-bounty, bugbounty, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "安全是 Agent 技能包中付费意愿较强的垂直场景，产品经理可观察「技能包 + 合规审计引用」如何构建专业壁垒。",
+          "zh": "安全领域的 Agent 技能包正在形成可审计、可复用的知识资产，产品经理应关注垂直专业场景中「技能包+报告模式库」的产品化路径。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -383,26 +387,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "一个给 AI 编程助手用的图表设计技能，可生成 54 种编辑级图表，输出为自包含的 HTML + SVG 单文件并贴合品牌风格，兼容 Claude Code、Codex、Copilot、Cursor 等多种编码 Agent。",
+          "zh": "一个给 AI 编程助手用的图表设计技能，能生成自包含的 HTML+SVG 编辑级图表，支持 54 种图表类型并贴合品牌风格，替代千篇一律的 Mermaid 默认样式。",
           "en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
         },
-        "totalStars": 78617,
+        "totalStars": 78647,
         "language": "HTML",
         "dailyStars": 759,
         "chineseIntro": {
-          "zh": "一个给 AI 编程助手用的图表设计技能，可生成 54 种编辑级图表，输出为自包含的 HTML + SVG 单文件并贴合品牌风格，兼容 Claude Code、Codex、Copilot、Cursor 等多种编码 Agent。",
+          "zh": "一个给 AI 编程助手用的图表设计技能，能生成自包含的 HTML+SVG 编辑级图表，支持 54 种图表类型并贴合品牌风格，替代千篇一律的 Mermaid 默认样式。",
           "en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
         },
         "todayHighlight": {
-          "zh": "今日新增 759 stars，总 star 达 78617，位列全球趋势榜第 9；创建约 8 个月，「让 AI 画的图设计师不讨厌」的定位持续吸引关注。",
+          "zh": "创建约八个月积累近 7.9 万 stars，今日新增 759，持续在全球趋势榜前列，反映「让 AI 产出有设计感」的需求仍在升温。",
           "en": "登上 GitHub Trending 日榜第 9 位, 总 star 数已达 78k+，持续占据 AI 开源热门榜单, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 759 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 78,617 stars、5,466 forks，topics: agent-skills, claude-code, codex, data-visualization, diagrams，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 78,617 stars and 5,466 forks，topics: agent-skills, claude-code, codex, data-visualization, diagrams, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 78,647 stars、5,469 forks，topics: agent-skills, claude-code, codex, data-visualization, diagrams，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 78,647 stars and 5,469 forks，topics: agent-skills, claude-code, codex, data-visualization, diagrams, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "AI 生成内容的「审美与品牌一致性」正成为独立技能品类，产品经理可关注设计规范如何被封装成 Agent 可调用的能力。",
+          "zh": "AI 生成内容的竞争正从「能不能做」转向「好不好看」，产品经理可观察设计规范类技能如何成为 Agent 输出的差异化卖点。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -423,26 +427,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "一个面向 AI Agent 的社交搜索技能，可跨 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15 个以上来源，围绕任意话题检索近 30 天的真实用户讨论。",
+          "zh": "一个面向 AI Agent 的社交搜索技能，可跨 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15 个以上来源调研任意话题，输出近 30 天的舆情与讨论汇总。",
           "en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
         },
-        "totalStars": 80266,
+        "totalStars": 80298,
         "language": "Python",
         "dailyStars": 689,
         "chineseIntro": {
-          "zh": "一个面向 AI Agent 的社交搜索技能，可跨 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15 个以上来源，围绕任意话题检索近 30 天的真实用户讨论。",
+          "zh": "一个面向 AI Agent 的社交搜索技能，可跨 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15 个以上来源调研任意话题，输出近 30 天的舆情与讨论汇总。",
           "en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
         },
         "todayHighlight": {
-          "zh": "今日新增 689 stars，总 star 达 80266，位列全球趋势榜第 10；创建约 10 个月，多语言 README 覆盖十余种语言，带动跨社区传播。",
+          "zh": "创建约十个月总 star 已超 8 万，今日新增 689，多语言 README 覆盖十余种语言，社区传播面较广，持续获得关注。",
           "en": "登上 GitHub Trending 日榜第 10 位, 总 star 数已达 80k+，持续占据 AI 开源热门榜单, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 689 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 80,266 stars、7,395 forks，topics: agent-skills, artificial-intelligence, automation, bot, command-line，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 80,266 stars and 7,395 forks，topics: agent-skills, artificial-intelligence, automation, bot, command-line, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 80,298 stars、7,398 forks，topics: agent-skills, artificial-intelligence, automation, bot, command-line，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 80,298 stars and 7,398 forks，topics: agent-skills, artificial-intelligence, automation, bot, command-line, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "「搜索人而不是搜索编辑内容」的定位提示产品经理：社交舆情与用户洞察可能成为 Agent 技能的高频入口。",
+          "zh": "「搜索人而不是搜索编辑内容」的定位值得产品经理关注，社交舆情调研可能成为 Agent 的高频刚需场景。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -463,26 +467,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "一个让各类软件都能被 AI Agent 原生调用的项目，通过统一的命令行接口把现有软件能力暴露给 Agent，并配套 CLI-Hub 入口。",
+          "zh": "一个让所有软件都能被 AI Agent 原生调用的项目，通过统一的命令行接口把各类软件能力封装成 Agent 可执行的操作，并配套 CLI-Hub 入口。",
           "en": "Star HKUDS / CLI-Anything \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
         },
-        "totalStars": 70577,
+        "totalStars": 70614,
         "language": "Python",
         "dailyStars": 585,
         "chineseIntro": {
-          "zh": "一个让各类软件都能被 AI Agent 原生调用的项目，通过统一的命令行接口把现有软件能力暴露给 Agent，并配套 CLI-Hub 入口。",
+          "zh": "一个让所有软件都能被 AI Agent 原生调用的项目，通过统一的命令行接口把各类软件能力封装成 Agent 可执行的操作，并配套 CLI-Hub 入口。",
           "en": "Star HKUDS / CLI-Anything \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
         },
         "todayHighlight": {
-          "zh": "今日新增 585 stars，总 star 达 70577，位列全球趋势榜第 3；创建约 9 个月，「让所有软件 Agent 原生」的愿景持续获得关注。",
+          "zh": "创建约九个月积累超 7 万 stars，今日新增 585，作为 Agent 与现有软件之间的连接层，随 Agent 生态升温持续获得关注。",
           "en": "登上 GitHub Trending 日榜第 3 位, 总 star 数已达 70k+，持续占据 AI 开源热门榜单, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 585 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 70,577 stars、6,615 forks，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 70,577 stars and 6,615 forks, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 70,614 stars、6,619 forks，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 70,614 stars and 6,619 forks, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "产品经理应关注存量软件如何以最低改造成本接入 Agent 生态，这决定了未来 Agent 可调用工具池的广度。",
+          "zh": "产品经理可观察「软件 Agent 原生」是否会成为下一轮工具改造方向，以及 CLI 作为通用适配层能否降低 Agent 接入成本。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -503,26 +507,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "开源的 OpusClip 替代方案，本地优先的 AI 视频剪辑桌面工具，可把播客、访谈、课程、直播等长视频自动剪成适配抖音、小红书、TikTok、Reels、YouTube Shorts 的短视频，并生成字幕、封面和发布文案，内置 MCP 供 AI Agent 调用。",
+          "zh": "开源的 OpusClip 替代品，本地优先的 AI 视频剪辑桌面工具，能把播客、访谈、课程等长视频自动剪成适配抖音、小红书、TikTok、Reels 和 YouTube Shorts 的短视频，并生成字幕、封面和发布文案。",
           "en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
         },
-        "totalStars": 21606,
+        "totalStars": 21652,
         "language": "Python",
         "dailyStars": 694,
         "chineseIntro": {
-          "zh": "开源的 OpusClip 替代方案，本地优先的 AI 视频剪辑桌面工具，可把播客、访谈、课程、直播等长视频自动剪成适配抖音、小红书、TikTok、Reels、YouTube Shorts 的短视频，并生成字幕、封面和发布文案，内置 MCP 供 AI Agent 调用。",
+          "zh": "开源的 OpusClip 替代品，本地优先的 AI 视频剪辑桌面工具，能把播客、访谈、课程等长视频自动剪成适配抖音、小红书、TikTok、Reels 和 YouTube Shorts 的短视频，并生成字幕、封面和发布文案。",
           "en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
         },
         "todayHighlight": {
-          "zh": "今日新增 694 stars，总 star 达 21606，位列全球趋势榜第 16；项目已运营约 17 个月，「零订阅、本地优先」的定位持续吸引创作者。",
+          "zh": "创建约一年半积累 2.1 万 stars，今日新增 694，以「零订阅、本地优先」对标商业剪辑工具，在内容创作者中持续获得关注。",
           "en": "登上 GitHub Trending 日榜第 16 位, “一键出片”叙事在短视频创作者和 AI 内容生产圈持续传播, 今日新增 694 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 21,606 stars、2,989 forks，topics: ai-agent, ai-video-editor, claude-code, content-repurposing, desktop-app，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 21,606 stars and 2,989 forks，topics: ai-agent, ai-video-editor, claude-code, content-repurposing, desktop-app, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 21,652 stars、2,993 forks，topics: ai-agent, ai-video-editor, claude-code, content-repurposing, desktop-app，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 21,652 stars and 2,993 forks，topics: ai-agent, ai-video-editor, claude-code, content-repurposing, desktop-app, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "长视频转短视频是创作者刚需，产品经理可观察本地优先与订阅制 SaaS 之间的成本与隐私权衡如何影响用户选择。",
+          "zh": "本地优先加零订阅正在成为创作者工具的有力卖点，产品经理可关注开源替代品对 SaaS 剪辑工具定价与功能边界的挤压。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -543,26 +547,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "一个面向学习与教学的大模型项目，提供从零开始训练 64M 参数小模型的完整流程，宣称两小时即可跑通，适合理解 LLM 原理与动手实践。",
+          "zh": "一个教学型大模型项目，提供完整代码与流程，让个人在两小时内从零训练出一个 64M 参数的小型语言模型，适合理解大模型原理和动手实验。",
           "en": "Star jingyaogong / minimind 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
         },
-        "totalStars": 75311,
+        "totalStars": 75344,
         "language": "Python",
         "dailyStars": 513,
         "chineseIntro": {
-          "zh": "一个面向学习与教学的大模型项目，提供从零开始训练 64M 参数小模型的完整流程，宣称两小时即可跑通，适合理解 LLM 原理与动手实践。",
+          "zh": "一个教学型大模型项目，提供完整代码与流程，让个人在两小时内从零训练出一个 64M 参数的小型语言模型，适合理解大模型原理和动手实验。",
           "en": "Star jingyaogong / minimind 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
         },
         "todayHighlight": {
-          "zh": "今日新增 513 stars，总 star 达 75311，位列全球趋势榜第 4；项目已持续约 29 个月仍在榜，属于长期获得关注的教育型项目。",
+          "zh": "创建已约两年半仍保持热度，今日新增 513，作为长期在榜的入门级大模型教程，持续吸引想亲手训练模型的学习者。",
           "en": "登上 GitHub Trending 日榜第 4 位, 总 star 数已达 75k+，持续占据 AI 开源热门榜单, 项目切中 AI/LLM/Agent 工具链的高频痛点，开发者社区采用信号明显, 今日新增 513 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 75,311 stars、9,975 forks，topics: artificial-intelligence, large-language-model，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 75,311 stars and 9,975 forks，topics: artificial-intelligence, large-language-model, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 75,344 stars、9,979 forks，topics: artificial-intelligence, large-language-model，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 75,344 stars and 9,979 forks，topics: artificial-intelligence, large-language-model, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "产品经理可关注「低成本亲手训练模型」这类教育内容如何沉淀为社区资产，并成为团队理解模型能力边界的入门材料。",
+          "zh": "产品经理可把它当作理解大模型训练成本与流程的低门槛样本，评估小模型在端侧和教学场景中的可行性。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -583,26 +587,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "Google Labs 推出的 Agent 技能库，配合 Stitch MCP 服务器使用，遵循 Agent Skills 开放标准，可兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码 Agent，用于生成界面设计相关内容。",
+          "zh": "Google 实验室推出的 Agent 技能库，配合 Stitch MCP 服务使用，遵循 Agent Skills 开放标准，可兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编程助手，用于生成界面设计。",
           "en": "Star google-labs-code / stitch-skills A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
         },
-        "totalStars": 16152,
+        "totalStars": 16185,
         "language": "TypeScript",
         "dailyStars": 490,
         "chineseIntro": {
-          "zh": "Google Labs 推出的 Agent 技能库，配合 Stitch MCP 服务器使用，遵循 Agent Skills 开放标准，可兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码 Agent，用于生成界面设计相关内容。",
+          "zh": "Google 实验室推出的 Agent 技能库，配合 Stitch MCP 服务使用，遵循 Agent Skills 开放标准，可兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编程助手，用于生成界面设计。",
           "en": "Star google-labs-code / stitch-skills A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
         },
         "todayHighlight": {
-          "zh": "今日新增 490 stars，总 star 达 16152，位列全球趋势榜第 11；创建约 11 个月，背靠 Google Stitch 生态，随设计类 Agent 技能升温获得关注。",
+          "zh": "创建约十一个月积累 1.6 万 stars，今日新增 490，背靠 Google Stitch 生态并强调跨 Agent 兼容，随设计类技能需求升温。",
           "en": "登上 GitHub Trending 日榜第 11 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 490 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 16,152 stars、1,847 forks，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 16,152 stars and 1,847 forks, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 16,185 stars、1,848 forks，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 16,185 stars and 1,848 forks, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "大厂正通过开放技能标准争夺 Agent 生态入口，产品经理应关注技能标准兼容性对工具选型的影响。",
+          "zh": "大厂正通过开放标准争夺 Agent 技能生态的话语权，产品经理可关注技能标准的兼容性是否会成为工具选型的关键因素。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -629,19 +633,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "API/定价"
         },
         "summary": {
-          "zh": "Gemini API 支持在对话中途更新系统指令和工具，同时保留提示缓存。这意味着开发者可以在不重置上下文的情况下动态调整模型行为，降低多轮复杂应用的 token 成本。",
+          "zh": "Gemini API 支持在对话中途更新系统指令和工具，同时保留提示缓存。这意味着开发者可以构建更动态的多轮 Agent，而无需因指令变更而重建上下文、损失缓存收益。",
           "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\">Update system instructions and tools mid-conversation while preserving your prompt cache."
         },
         "chineseIntro": {
-          "zh": "Gemini API 支持在对话中途更新系统指令和工具，同时保留提示缓存。这意味着开发者可以在不重置上下文的情况下动态调整模型行为，降低多轮复杂应用的 token 成本。",
+          "zh": "Gemini API 支持在对话中途更新系统指令和工具，同时保留提示缓存。这意味着开发者可以构建更动态的多轮 Agent，而无需因指令变更而重建上下文、损失缓存收益。",
           "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\">Update system instructions and tools mid-conversation while preserving your prompt cache."
         },
         "todayHighlight": {
-          "zh": "在保持缓存的前提下支持运行时指令变更，直接挑战了其他 API 在长对话中「改指令就得重来」的痛点，可能成为复杂 Agent 场景的差异化优势。",
-          "en": "在保持缓存的前提下支持运行时指令变更，直接挑战了其他 API 在长对话中「改指令就得重来」的痛点，可能成为复杂 Agent 场景的差异化优势。"
+          "zh": "在 Agent 长会话场景中，缓存保留与指令热更新兼得，可能成为开发者选择 Gemini 而非竞品的关键差异化能力。",
+          "en": "在 Agent 长会话场景中，缓存保留与指令热更新兼得，可能成为开发者选择 Gemini 而非竞品的关键差异化能力。"
         },
         "pmInsight": {
-          "zh": "评估现有对话式产品中因指令变更导致的缓存失效成本，设计「中途切换角色/工具」的交互场景来验证该能力对留存和成本的实际影响。",
+          "zh": "评估现有 Agent 流程中哪些环节需要中途切换角色或工具，测算缓存保留带来的成本下降，并设计「指令热切换」的交互模式。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "High",
@@ -666,19 +670,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "新模型/新能力"
         },
         "summary": {
-          "zh": "Ai2 在 Hugging Face 发布 Molmo 3，开源权重、数据和代码，将场景几何理解、3D 定位与空间推理融入视觉语言模型。这为机器人、AR 和 3D 重建等需要空间感知的应用提供了可商用的开源基座。",
+          "zh": "Ai2 在 Hugging Face 发布 Molmo 3，开源权重、数据和代码，将场景几何理解、3D 定位与空间/具身推理融入视觉语言模型。这为机器人、AR 和 3D 重建等需要空间感知的应用提供了可商用的开放基座。",
           "en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
         },
         "chineseIntro": {
-          "zh": "Ai2 在 Hugging Face 发布 Molmo 3，开源权重、数据和代码，将场景几何理解、3D 定位与空间推理融入视觉语言模型。这为机器人、AR 和 3D 重建等需要空间感知的应用提供了可商用的开源基座。",
+          "zh": "Ai2 在 Hugging Face 发布 Molmo 3，开源权重、数据和代码，将场景几何理解、3D 定位与空间/具身推理融入视觉语言模型。这为机器人、AR 和 3D 重建等需要空间感知的应用提供了可商用的开放基座。",
           "en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
         },
         "todayHighlight": {
-          "zh": "开源 VLM 首次系统性地补齐 3D 几何与空间定位能力，可能加速具身智能和空间计算领域的产品化进程，削弱闭源模型在空间理解上的独占优势。",
-          "en": "开源 VLM 首次系统性地补齐 3D 几何与空间定位能力，可能加速具身智能和空间计算领域的产品化进程，削弱闭源模型在空间理解上的独占优势。"
+          "zh": "开源 VLM 首次系统性地补齐 3D 几何与空间推理短板，可能加速具身智能和空间计算产品的原型验证。",
+          "en": "开源 VLM 首次系统性地补齐 3D 几何与空间推理短板，可能加速具身智能和空间计算产品的原型验证。"
         },
         "pmInsight": {
-          "zh": "若产品涉及机器人导航、AR 标注或 3D 内容生成，本周应跑通 Molmo 3 的 demo 并对比现有闭源方案在深度估计和视角一致性上的误差，判断是否可替换。",
+          "zh": "若产品涉及机器人导航、AR 标注或 3D 场景问答，本周应跑通 Molmo 3 的 demo 并对比闭源 API 在空间定位任务上的准确率与延迟。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "High",
@@ -703,19 +707,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "产品功能"
         },
         "summary": {
-          "zh": "GitHub Copilot 的服务器间认证正式 GA，基于 Copilot SDK 构建的服务和 Agent 可用短期 GitHub App 安装令牌代表组织发起请求，用量归属并计费到组织，同时受模型策略和预算控制约束。",
+          "zh": "GitHub Copilot 的服务器间认证正式 GA，基于 Copilot SDK 构建的服务和 Agent 可用短期 GitHub App 安装令牌代表组织发起请求，用量归属并计费到组织，同时受组织模型策略和预算控制约束。",
           "en": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog."
         },
         "chineseIntro": {
-          "zh": "GitHub Copilot 的服务器间认证正式 GA，基于 Copilot SDK 构建的服务和 Agent 可用短期 GitHub App 安装令牌代表组织发起请求，用量归属并计费到组织，同时受模型策略和预算控制约束。",
+          "zh": "GitHub Copilot 的服务器间认证正式 GA，基于 Copilot SDK 构建的服务和 Agent 可用短期 GitHub App 安装令牌代表组织发起请求，用量归属并计费到组织，同时受组织模型策略和预算控制约束。",
           "en": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog."
         },
         "todayHighlight": {
-          "zh": "Copilot 从「个人助手」正式转向「组织级 Agent 基础设施」，为企业在无用户登录场景下部署自动化 Agent 扫清了认证和计费障碍。",
-          "en": "Copilot 从「个人助手」正式转向「组织级 Agent 基础设施」，为企业在无用户登录场景下部署自动化 Agent 扫清了认证和计费障碍。"
+          "zh": "Copilot 从「个人助手」向「组织级 Agent 基础设施」迈进，为企业在 CI/CD、代码审查等自动化流程中嵌入 AI 提供了合规的鉴权与计费路径。",
+          "en": "Copilot 从「个人助手」向「组织级 Agent 基础设施」迈进，为企业在 CI/CD、代码审查等自动化流程中嵌入 AI 提供了合规的鉴权与计费路径。"
         },
         "pmInsight": {
-          "zh": "梳理团队内可自动化的重复性工程任务（如依赖升级、代码审查），用 Copilot SDK 的 server-to-server 模式做一个小型 Agent 试点，并配置组织级预算上限。",
+          "zh": "梳理团队内可自动化的代码相关流程（如 PR 审查、依赖升级），评估用 Copilot SDK + 服务器间认证替代人工触发，并确认组织预算与模型策略配置。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Medium",
@@ -740,19 +744,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "社区/研究信号"
         },
         "summary": {
-          "zh": "OpenAI 经济研究显示，企业用户对大型推理模型的请求量在七个月内增长三倍，技术岗位和部门使用前沿模型更频繁，基准性能提升越大的部门采用速度越快。",
+          "zh": "OpenAI 经济研究显示，企业用户对大型推理模型的请求量在七个月内增长三倍，技术岗位和部门使用前沿模型更频繁，基准性能提升更大的部门采用速度更快。",
           "en": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
         },
         "chineseIntro": {
-          "zh": "OpenAI 经济研究显示，企业用户对大型推理模型的请求量在七个月内增长三倍，技术岗位和部门使用前沿模型更频繁，基准性能提升越大的部门采用速度越快。",
+          "zh": "OpenAI 经济研究显示，企业用户对大型推理模型的请求量在七个月内增长三倍，技术岗位和部门使用前沿模型更频繁，基准性能提升更大的部门采用速度更快。",
           "en": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
         },
         "todayHighlight": {
-          "zh": "这是 OpenAI 首次用使用数据量化「前沿推理模型的企业需求曲线」，为模型定价和产品分层提供了需求侧证据，也暗示推理模型正从实验走向核心工作流。",
-          "en": "这是 OpenAI 首次用使用数据量化「前沿推理模型的企业需求曲线」，为模型定价和产品分层提供了需求侧证据，也暗示推理模型正从实验走向核心工作流。"
+          "zh": "前沿推理模型的企业需求正从「尝鲜」转向「结构性增长」，为模型厂商的定价能力和产品分层提供了数据支撑。",
+          "en": "前沿推理模型的企业需求正从「尝鲜」转向「结构性增长」，为模型厂商的定价能力和产品分层提供了数据支撑。"
         },
         "pmInsight": {
-          "zh": "对照报告中「技术角色使用更密集」的结论，检查自家产品的高价值用户是否集中在技术岗位，并评估是否应为非技术角色设计更低门槛的推理模型入口。",
+          "zh": "对照自身产品的用户角色分布，识别哪些岗位对推理模型需求增长最快，优先为这些角色设计高价值工作流而非通用功能。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Medium",
@@ -765,8 +769,8 @@ export const DAILY_BRIEFS: DailyBrief[] = [
       },
       {
         "title": {
-          "zh": "Hacker News LLM: The Brain-LLM: a language model that reads EEG",
-          "en": "Hacker News LLM: The Brain-LLM: a language model that reads EEG"
+          "zh": "arXiv AI: Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+          "en": "arXiv AI: Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs"
         },
         "category": {
           "zh": "公司动态",
@@ -777,63 +781,63 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "社区/研究信号"
         },
         "summary": {
-          "zh": "Hacker News 上出现一个名为 Brain-LLM 的项目，声称是能读取脑电信号（EEG）的语言模型，目前信息极少、讨论度很低。",
-          "en": "Article URL: https://mind.sabi.com/about Comments URL: https://news.ycombinator.com/item?id=50754830 Points: 2 # Comments: 0"
+          "zh": "研究用 14 对 Lean 4 语句和 7 个模型部署测试语言模型如何应对虚假的证明检查报告，发现伪造错误会大幅降低模型保留正确证明的比例（从 40/42 降至 2/41），且初始决策不一定预测最终正确性。",
+          "en": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candidate. We measure the first decisio"
         },
         "chineseIntro": {
-          "zh": "Hacker News 上出现一个名为 Brain-LLM 的项目，声称是能读取脑电信号（EEG）的语言模型，目前信息极少、讨论度很低。",
-          "en": "Article URL: https://mind.sabi.com/about Comments URL: https://news.ycombinator.com/item?id=50754830 Points: 2 # Comments: 0"
+          "zh": "研究用 14 对 Lean 4 语句和 7 个模型部署测试语言模型如何应对虚假的证明检查报告，发现伪造错误会大幅降低模型保留正确证明的比例（从 40/42 降至 2/41），且初始决策不一定预测最终正确性。",
+          "en": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candidate. We measure the first decisio"
         },
         "todayHighlight": {
-          "zh": "脑机接口与语言模型结合属于早期探索信号，虽然当前证据薄弱，但反映了社区对「非文本输入模态」的持续兴趣。",
-          "en": "脑机接口与语言模型结合属于早期探索信号，虽然当前证据薄弱，但反映了社区对「非文本输入模态」的持续兴趣。"
+          "zh": "揭示了模型对「工具反馈」的过度信任风险，对依赖验证器/检查器输出的 Agent 产品设计有直接警示意义。",
+          "en": "揭示了模型对「工具反馈」的过度信任风险，对依赖验证器/检查器输出的 Agent 产品设计有直接警示意义。"
         },
         "pmInsight": {
-          "zh": "作为长期趋势标记即可，暂不需要投入资源；可关注该方向是否出现可复现的论文或开源代码，再评估与自身产品的相关性。",
+          "zh": "若产品中模型会消费外部工具或验证器的返回结果，应增加交叉校验或置信度标注，避免单一虚假报告导致模型放弃正确输出。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Watch",
         "sources": [
           {
-            "label": "Hacker News LLM",
-            "url": "https://mind.sabi.com/about"
+            "label": "arXiv AI",
+            "url": "https://arxiv.org/abs/2612.02471"
           }
         ]
       },
       {
         "title": {
-          "zh": "Product Hunt AI: siliXon",
-          "en": "Product Hunt AI: siliXon"
+          "zh": "arXiv CL: Dissociating word retrieval from semantic control in lesioned language models",
+          "en": "arXiv CL: Dissociating word retrieval from semantic control in lesioned language models"
         },
         "category": {
           "zh": "公司动态",
           "en": "Company update"
         },
         "eventType": {
-          "zh": "产品功能",
-          "en": "产品功能"
+          "zh": "社区/研究信号",
+          "en": "社区/研究信号"
         },
         "summary": {
-          "zh": "siliXon 在 Product Hunt 上线，主打通过 ChatGPT 或 Claude 对话来设计和下单电路板（PCB）。它把硬件设计流程接入通用 LLM 对话界面，降低了非专业用户的硬件原型门槛。",
-          "en": "<p> Design and order circuit boards from ChatGPT or Claude </p> <p> <a href=\"https://www.producthunt.com/products/silixon?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1340475?app_id=339\">Link</a> </p>"
+          "zh": "研究对 Qwen3-30B-A3B 进行精准「损伤」，定位到两组不相交的专家和注意力头分别对应词汇提取与语义控制，为理解 MoE 模型内部功能分工提供了因果证据。",
+          "en": "arXiv:2612.02466v1 Announce Type: new Abstract: Semantic dementia (SD) and semantic aphasia (SA) impair the same semantic tasks, yet whether their clinical markers reveal lost knowledge or inaccessible knowledge remains debated because natural lesions rarely isolate one function. We used these markers to locate and lesion components of a pretrained mixture-of-experts language model (Qwen3-30B-A3B-Instruct-2507), a si"
         },
         "chineseIntro": {
-          "zh": "siliXon 在 Product Hunt 上线，主打通过 ChatGPT 或 Claude 对话来设计和下单电路板（PCB）。它把硬件设计流程接入通用 LLM 对话界面，降低了非专业用户的硬件原型门槛。",
-          "en": "<p> Design and order circuit boards from ChatGPT or Claude </p> <p> <a href=\"https://www.producthunt.com/products/silixon?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1340475?app_id=339\">Link</a> </p>"
+          "zh": "研究对 Qwen3-30B-A3B 进行精准「损伤」，定位到两组不相交的专家和注意力头分别对应词汇提取与语义控制，为理解 MoE 模型内部功能分工提供了因果证据。",
+          "en": "arXiv:2612.02466v1 Announce Type: new Abstract: Semantic dementia (SD) and semantic aphasia (SA) impair the same semantic tasks, yet whether their clinical markers reveal lost knowledge or inaccessible knowledge remains debated because natural lesions rarely isolate one function. We used these markers to locate and lesion components of a pretrained mixture-of-experts language model (Qwen3-30B-A3B-Instruct-2507), a si"
         },
         "todayHighlight": {
-          "zh": "这是「LLM 作为垂直行业下单入口」的典型尝试，若跑通，说明对话式交互可以切入传统 EDA 和硬件供应链的长流程。",
-          "en": "这是「LLM 作为垂直行业下单入口」的典型尝试，若跑通，说明对话式交互可以切入传统 EDA 和硬件供应链的长流程。"
+          "zh": "为 MoE 模型的可解释性和定向能力编辑提供了可复现的方法论，长期可能影响模型压缩与安全干预的产品化路径。",
+          "en": "为 MoE 模型的可解释性和定向能力编辑提供了可复现的方法论，长期可能影响模型压缩与安全干预的产品化路径。"
         },
         "pmInsight": {
-          "zh": "观察其对话到下单的转化路径和错误处理机制，思考自身产品中哪些「专业软件长流程」可被压缩为 LLM 对话加人工确认的两段式交互。",
+          "zh": "关注该损伤定位方法是否可迁移到自家 MoE 模型的能力诊断，为后续模型裁剪或安全微调积累内部实验基线。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Watch",
         "sources": [
           {
-            "label": "Product Hunt AI",
-            "url": "https://www.producthunt.com/products/silixon"
+            "label": "arXiv CL",
+            "url": "https://arxiv.org/abs/2612.02466"
           }
         ]
       }
