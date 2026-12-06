@@ -44,143 +44,98 @@ export const DAILY_BRIEFS: DailyBrief[] = [
       "en": "Latest"
     },
     "title": {
-      "zh": "AI 产品经理日报 · 2026-12-06",
-      "en": "AI PM Daily · 2026-12-06"
+      "zh": "AI 产品经理日报：Agent 工具链向 3D、浏览器与安全基础设施延伸",
+      "en": "AI PM Daily: Agent Tooling Extends into 3D, Browsers, and Security Infrastructure"
     },
     "editorNote": {
-      "zh": "今日主线是 Agent 工具链的「基础设施化」：3D 建模、浏览器控制、凭证管理、界面生成都在被拆成可被 Agent 调用的标准组件；同时本地推理与边缘模型持续升温。需注意部分高星仓库存在叙事驱动、代码稀薄的情况，热度不等于采用。",
-      "en": "Today's thread is the infrastructuralization of the agent toolchain: 3D modeling, browser control, credential management and UI generation are being decomposed into agent-callable standard components, while local inference and edge models keep warming up. Note that some high-star repos are narrative-driven with thin code; heat is not adoption."
+      "zh": "今日主线不在模型本身，而在 Agent 的「手脚」与「护栏」：3D 建模、浏览器控制、凭据管理同时升温；同时前沿实验室开始联合披露模型发现的安全弱点，Agent 安全从社区议题走向官方协同。",
+      "en": "Today's thread is not models themselves but agents' hands and guardrails: 3D modeling, browser control, and credential management are all heating up, while frontier labs begin jointly disclosing security weaknesses found by models, moving agent security from community debate to official coordination."
     },
     "keyTakeaway": {
-      "zh": "Agent 能力竞争正从「模型更强」转向「工具链更标准」：MCP 与声明式接口把 3D、浏览器、凭证、UI 变成可组合组件，谁掌握这些标准入口，谁就掌握 Agent 产品的集成位。",
-      "en": "Agent competition is shifting from stronger models to more standardized toolchains: MCP and declarative interfaces turn 3D, browser, credentials and UI into composable components, and whoever owns these standard entry points owns the integration slot in agent products."
+      "zh": "Agent 能力边界正从「写代码」扩展到「操作专业软件与真实浏览器」，而配套的凭据管理与安全披露机制同步升温；产品竞争点开始从模型能力转向 Agent 可安全接入的工具面。",
+      "en": "Agent capability is expanding from writing code to operating professional software and real browsers, with credential management and security disclosure mechanisms heating up in parallel; competition is shifting from model capability to the safely accessible tool surface for agents."
     },
     "signals": [
       {
         "title": {
-          "zh": "3D 创作被拆成 Agent 可调用的轻量组件",
-          "en": "3D creation is being decomposed into lightweight agent-callable components"
+          "zh": "AI 接管 3D 创作软件：Forma 与 Blender MCP 插件同期在榜",
+          "en": "AI Takes Over 3D Creation Software: Forma and Blender MCP Add-on on the Rise Together"
         },
         "category": {
-          "zh": "Agent 工具链",
-          "en": "Agent toolchain"
+          "zh": "Agent 工具链 / 创作工具",
+          "en": "Agent Tooling / Creation Tools"
         },
         "summary": {
-          "zh": "wrong-nebula/forma 以纯 Rust 无头引擎提供 CLI、WASM 与 MCP 服务，主打「1.2MB 替代 953MB Blender」，创建约一个月获 1 万+ stars；同日 okimesem1983/blender-ai-mcp-addon 以 Blender 插件 + MCP 形式让 AI 检查场景、编辑材质，创建一天获 1.3k+ stars 但 fork 仅 4 个。",
-          "en": "wrong-nebula/forma offers a pure-Rust headless engine with CLI, WASM and MCP, pitching '1.2MB replacing 953MB Blender', reaching 10k+ stars in about a month; meanwhile okimesem1983/blender-ai-mcp-addon lets AI inspect scenes and edit materials via a Blender plugin + MCP, hitting 1.3k+ stars in one day but with only 4 forks."
+          "zh": "纯 Rust 的无头 3D 建模引擎 Forma 创建约一个月即超 1 万 stars，提供命令行与 MCP 接口供 Agent 直接建模；同期 Blender AI MCP 插件（约 1400 stars）让 ChatGPT、Claude 等模型查看场景、编辑材质并执行多步骤 3D 工作流。两者同时出现在上升榜。",
+          "en": "Forma, a pure-Rust headless 3D modeling engine, passed 10k stars in about a month, offering CLI and MCP interfaces for agents to model directly; meanwhile the Blender AI MCP add-on (~1.4k stars) lets ChatGPT, Claude and others inspect scenes, edit materials, and run multi-step 3D workflows. Both appear on the rising list simultaneously."
         },
         "pmInsight": {
-          "zh": "两条路径指向同一判断：3D 资产生产正从「人操作桌面软件」转向「Agent 调用无头服务」。体积与部署成本是传播抓手，但 fork 数偏低说明实际采用尚未验证。PM 应评估把 3D 生成接入自有 Agent 工作流的可行性，并优先验证输出资产能否被下游管线直接消费。",
-          "en": "Both paths point to one judgment: 3D asset production is moving from humans operating desktop software to agents calling headless services. Size and deployment cost drive the narrative, but low fork counts suggest adoption is unproven. PMs should assess wiring 3D generation into their agent workflows and first verify whether output assets are directly consumable by downstream pipelines."
+          "zh": "两个项目分别代表「为 Agent 重写的轻量引擎」与「给存量专业软件加 MCP 层」两条路径，说明 3D 创作正成为 Agent 工具链的新争夺点。PM 应评估自身产品是走原生 Agent-first 接口，还是在现有软件上叠加 MCP 适配层，并优先验证 Agent 完成多步骤 3D 任务的可靠性与可回滚性。",
+          "en": "The two projects represent two paths: a lightweight engine rewritten for agents, and an MCP layer added to incumbent professional software. 3D creation is becoming a new battleground for agent tooling. PMs should decide between an agent-first native interface and an MCP adapter on existing software, and prioritize validating reliability and rollback of multi-step 3D tasks performed by agents."
         },
         "impact": "Medium",
         "sources": [
           {
-            "label": "GitHub · wrong-nebula/forma",
+            "label": "GitHub: wrong-nebula/forma",
             "url": "https://github.com/wrong-nebula/forma"
           },
           {
-            "label": "GitHub · okimesem1983/blender-ai-mcp-addon",
+            "label": "GitHub: okimesem1983/blender-ai-mcp-addon",
             "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
           }
         ]
       },
       {
         "title": {
-          "zh": "Agent 的「手」与「钥匙」同时被标准化",
-          "en": "Agents' hands and keys are being standardized at the same time"
+          "zh": "Agent 安全基础设施升温：凭据管理与官方浏览器控制同步受关注",
+          "en": "Agent Security Infrastructure Heats Up: Credential Management and Official Browser Control Gain Attention"
         },
         "category": {
-          "zh": "Agent 基础设施",
-          "en": "Agent infrastructure"
+          "zh": "Agent 安全 / 基础设施",
+          "en": "Agent Security / Infrastructure"
         },
         "summary": {
-          "zh": "Chrome 官方 chrome-devtools-mcp 让编程 Agent 直接控制真实 Chrome，今日 +405 stars、总 6.1 万；Infisical 把 AI Agent 凭证访问纳入统一密钥管理，今日 +702 stars、总 3.2 万；thesysdev/openui 以声明式标准让模型生成可交互界面，今日 +1055 stars、总 1.87 万。",
-          "en": "Chrome's official chrome-devtools-mcp lets coding agents control real Chrome (+405 stars today, 61k total); Infisical brings AI agent credential access into unified secrets management (+702 stars today, 32k total); thesysdev/openui lets models generate interactive UI via a declarative standard (+1055 stars today, 18.7k total)."
+          "zh": "开源密钥管理平台 Infisical 今日新增 702 stars、登上趋势榜第 5，其新增的「AI Agent 访问管理」能力在 Agent 安全议题升温时获得关注；Chrome 官方团队的 chrome-devtools-mcp 今日新增 405 stars、总数超 6.1 万，让 AI 编程助手控制真实浏览器。两者共同指向 Agent 需要受控的凭据与操作通道。",
+          "en": "Open-source secrets platform Infisical added 702 stars today and reached #5 on the trending list, with its new AI agent access management capability gaining attention as agent security rises; Chrome's official chrome-devtools-mcp added 405 stars today, surpassing 61k total, letting AI coding assistants control a real browser. Both point to agents needing controlled credential and action channels."
         },
         "pmInsight": {
-          "zh": "浏览器操作、凭证授权、界面生成分别对应 Agent 的执行、权限与呈现三层，且都由官方或成熟项目提供标准接口。这意味着 Agent 产品的差异化将更多落在编排与策略层，而非底层能力自建。PM 应把「权限最小化 + 可审计」作为 Agent 功能设计的前置约束，而非事后补丁。",
-          "en": "Browser control, credential authorization and UI generation map to the execution, permission and presentation layers of agents, each now offered as a standard interface by official or mature projects. Differentiation will increasingly sit in orchestration and policy rather than self-built primitives. PMs should treat least-privilege and auditability as design preconditions, not afterthoughts."
+          "zh": "Agent 要真正执行任务，必须拿到凭据并操作真实环境，这使「最小权限 + 可审计」成为产品刚需而非可选项。PM 应把 Agent 的权限范围、凭据隔离与操作日志纳入产品设计前置项，并评估接入 Infisical 类方案或官方 MCP 工具，而不是让 Agent 直接持有长期密钥。",
+          "en": "For agents to actually execute tasks, they must obtain credentials and operate real environments, making least-privilege and auditability a product requirement rather than an option. PMs should build agent permission scopes, credential isolation, and action logs into early design, and evaluate Infisical-like solutions or official MCP tools instead of letting agents hold long-lived keys."
         },
         "impact": "High",
         "sources": [
           {
-            "label": "GitHub · ChromeDevTools/chrome-devtools-mcp",
-            "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
-          },
-          {
-            "label": "GitHub · Infisical/infisical",
+            "label": "GitHub: Infisical/infisical",
             "url": "https://github.com/Infisical/infisical"
           },
           {
-            "label": "GitHub · thesysdev/openui",
-            "url": "https://github.com/thesysdev/openui"
+            "label": "GitHub: ChromeDevTools/chrome-devtools-mcp",
+            "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
           }
         ]
       },
       {
         "title": {
-          "zh": "本地与边缘推理持续升温，开源权重向端侧下沉",
-          "en": "Local and edge inference keeps warming up as open weights move to the edge"
-        },
-        "category": {
-          "zh": "本地推理 / 边缘模型",
-          "en": "Local inference / edge models"
-        },
-        "summary": {
-          "zh": "Niko1221/Strata 今日 +1171 stars、总 5.2 万并居趋势榜第 1，主打消费级硬件一键本地推理；jundot/omlx 面向 Apple Silicon 提供连续批处理与 SSD 分层缓存，今日 +307 stars；Hugging Face 社区发布 Ash，基于 CompactifAI 压缩 π0.5 得到边缘 VLA，体积缩小约 60% 且推理时间与内存减半；Qwen4-35B-A3B 以开源权重在 Product Hunt 亮相，主打本地部署。",
-          "en": "Niko1221/Strata gained 1,171 stars today (52k total) and tops the trending list with one-click local inference on consumer hardware; jundot/omlx targets Apple Silicon with continuous batching and SSD tiered caching (+307 stars today); Hugging Face community released Ash, a CompactifAI-compressed π0.5 edge VLA ~60% smaller with halved inference time and memory; Qwen4-35B-A3B debuted on Product Hunt as open weights for local deployment."
-        },
-        "pmInsight": {
-          "zh": "模型侧（Qwen4 开源权重、Ash 压缩 VLA）与运行时侧（Strata、omlx）同步推进，说明端侧不再是「降级体验」的代名词。对产品而言，隐私敏感与低延迟场景可优先考虑本地路线；但需注意 Strata 创建仅两个月、热度高，稳定性与生态仍需观察。",
-          "en": "Model side (Qwen4 open weights, Ash compressed VLA) and runtime side (Strata, omlx) are advancing together, suggesting on-device is no longer synonymous with degraded experience. Products with privacy-sensitive or low-latency needs can prioritize local routes, though Strata is only two months old and its stability and ecosystem still need watching."
-        },
-        "impact": "Medium",
-        "sources": [
-          {
-            "label": "GitHub · Niko1221/Strata",
-            "url": "https://github.com/Niko1221/Strata"
-          },
-          {
-            "label": "GitHub · jundot/omlx",
-            "url": "https://github.com/jundot/omlx"
-          },
-          {
-            "label": "Hugging Face · Ash",
-            "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
-          },
-          {
-            "label": "Product Hunt · Qwen4-35B-A3B",
-            "url": "https://www.producthunt.com/products/qwen3"
-          }
-        ]
-      },
-      {
-        "title": {
-          "zh": "前沿实验室把安全发现推向跨公司协同与政府联动",
-          "en": "Frontier labs push safety findings into cross-company and government coordination"
+          "zh": "前沿实验室联合披露模型发现的安全弱点，安全披露走向跨公司协同",
+          "en": "Frontier Labs Jointly Disclose Security Weaknesses Found by Models, Moving Toward Cross-Company Coordination"
         },
         "category": {
           "zh": "政策 / 安全",
           "en": "Policy / Safety"
         },
         "summary": {
-          "zh": "Anthropic 与 OpenAI 联合披露，在测试未发布模型时发现互联网加密数学基础的长期弱点，已上报美国政府并支持加速向后量子密码迁移；同期社区研究提出用权重空间「绊线」抵御微调与消融攻击。",
-          "en": "Anthropic and OpenAI jointly disclosed that testing unreleased models surfaced long-term weaknesses in the mathematical foundations of internet cryptography, reported to the US government with support for accelerating post-quantum migration; meanwhile community research proposes weight-space 'tripwires' against fine-tuning and ablation attacks."
+          "zh": "Anthropic 与 OpenAI 联合披露，在测试未发布模型时发现互联网加密数学基础中的既有弱点，已向美国政府报告并支持加速向后量子密码迁移。这是两大头部实验室首次就模型发现的安全弱点联合发声。",
+          "en": "Anthropic and OpenAI jointly disclosed that testing unreleased models surfaced pre-existing weaknesses in the mathematical foundations of internet encryption, reported to the US government with support for accelerating post-quantum migration. It is the first joint statement by the two leading labs on security weaknesses found by models."
         },
         "pmInsight": {
-          "zh": "两家竞争实验室联合发声并联动政府，意味着 AI 安全披露正在形成行业惯例，合规与安全叙事将更早进入采购评估。PM 应关注客户合同中加密迁移与模型安全披露条款的变化，提前准备安全白皮书素材。",
-          "en": "Two competing labs speaking jointly and looping in government suggests AI safety disclosure is becoming an industry norm, pushing compliance and safety narratives earlier into procurement evaluation. PMs should watch for changes in crypto-migration and model-disclosure clauses in customer contracts and prepare security whitepaper material in advance."
+          "zh": "模型能力已能触及基础安全假设，且披露方式从单公司公告转向跨公司 + 政府联动，意味着未来模型发布可能附带安全评估与迁移建议。PM 应关注依赖加密与身份体系的产品路线是否需要在中期规划后量子迁移，并把「模型发现的安全问题」纳入发布前评估清单。",
+          "en": "Model capability now reaches foundational security assumptions, and disclosure is shifting from single-company announcements to cross-company plus government coordination, implying future model releases may come with security assessments and migration guidance. PMs should assess whether products relying on encryption and identity need post-quantum migration in mid-term roadmaps, and add model-discovered security issues to pre-release checklists."
         },
         "impact": "Watch",
         "sources": [
           {
-            "label": "Anthropic · Joint statement",
+            "label": "Anthropic: Joint statement on cryptography",
             "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-          },
-          {
-            "label": "Hacker News · weight-space tripwires",
-            "url": "https://deepaksingh98.github.io/projects/safety-wire/"
           }
         ]
       }
@@ -188,58 +143,58 @@ export const DAILY_BRIEFS: DailyBrief[] = [
     "opportunities": [
       {
         "title": {
-          "zh": "面向 Agent 的「3D 资产流水线」中间层",
-          "en": "A 3D asset pipeline middleware layer for agents"
+          "zh": "面向 Agent 的「3D 操作沙箱」：可回滚的多步骤建模工作流",
+          "en": "Agent-Facing 3D Operation Sandbox: Rollback-able Multi-Step Modeling Workflows"
         },
         "category": {
-          "zh": "产品假设",
-          "en": "Product hypothesis"
+          "zh": "产品机会 / 创作工具",
+          "en": "Product Opportunity / Creation Tools"
         },
         "summary": {
-          "zh": "基于 forma 的无头 MCP 能力与 Blender 插件的场景编辑能力，假设存在一类需求：把自然语言需求直接转成可被游戏引擎或电商 3D 展示直接消费的资产，并附带版本与回滚。",
-          "en": "Building on forma's headless MCP capability and the Blender plugin's scene editing, hypothesize a need to turn natural-language requirements directly into assets consumable by game engines or e-commerce 3D displays, with versioning and rollback."
+          "zh": "基于 Forma 与 Blender MCP 插件同时升温的事实，可假设：为 Agent 提供带版本快照与回滚的 3D 操作层，能显著提升多步骤建模任务的成功率与用户信任。验证方式：在 Blender MCP 场景中对比「有快照回滚」与「无回滚」两种模式下 Agent 任务完成率与人工修正次数。",
+          "en": "Given Forma and the Blender MCP add-on rising together, hypothesize that an agent-facing 3D operation layer with version snapshots and rollback significantly improves multi-step modeling success and user trust. Validate by comparing agent task completion rate and manual correction counts with and without snapshot rollback in a Blender MCP setting."
         },
         "pmInsight": {
-          "zh": "可验证方式：选取 10 个真实 3D 资产需求，测量从需求到可导入资产的端到端耗时与返工率，对比人工流程；若返工率低于人工且资产可直接导入，则中间层假设成立。注意当前两个项目 fork 数低，需先做小样本可用性验证。",
-          "en": "Validation: take 10 real 3D asset requests, measure end-to-end time and rework rate from request to importable asset versus manual workflow; if rework is lower and assets import directly, the middleware hypothesis holds. Note both projects have low fork counts, so run a small-sample usability check first."
+          "zh": "Agent 操作专业软件的最大阻力不是能力而是不可逆错误；把回滚与预览做成产品能力，可能比提升模型本身更能推动采用。",
+          "en": "The biggest barrier to agents operating professional software is not capability but irreversible errors; making rollback and preview a product capability may drive adoption more than improving the model itself."
         },
         "impact": "Medium",
         "sources": [
           {
-            "label": "GitHub · wrong-nebula/forma",
+            "label": "GitHub: wrong-nebula/forma",
             "url": "https://github.com/wrong-nebula/forma"
           },
           {
-            "label": "GitHub · okimesem1983/blender-ai-mcp-addon",
+            "label": "GitHub: okimesem1983/blender-ai-mcp-addon",
             "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
           }
         ]
       },
       {
         "title": {
-          "zh": "Agent 权限与凭证的「可审计控制台」",
-          "en": "An auditable console for agent permissions and credentials"
+          "zh": "Agent 凭据代理：把长期密钥换成按任务签发的短期凭据",
+          "en": "Agent Credential Broker: Replacing Long-Lived Keys with Task-Scoped Short-Lived Credentials"
         },
         "category": {
-          "zh": "产品假设",
-          "en": "Product hypothesis"
+          "zh": "产品机会 / 安全基础设施",
+          "en": "Product Opportunity / Security Infrastructure"
         },
         "summary": {
-          "zh": "基于 Infisical 对 Agent 凭证的统一管理能力与 chrome-devtools-mcp 的真实浏览器操作能力，假设企业需要一个可视化控制台，展示每个 Agent 访问了哪些系统、用了什么凭证、执行了哪些浏览器动作。",
-          "en": "Building on Infisical's unified agent credential management and chrome-devtools-mcp's real browser control, hypothesize enterprises need a visual console showing which systems each agent accessed, with what credentials, and which browser actions it performed."
+          "zh": "基于 Infisical 新增 Agent 访问管理与 chrome-devtools-mcp 受关注的事实，可假设：为 Agent 提供按任务签发、自动过期的凭据代理，能降低密钥泄露面并提升企业采购意愿。验证方式：在接入浏览器自动化或 3D 工具的 Agent 流程中，对比长期密钥与短期凭据两种模式的权限越界事件数与集成耗时。",
+          "en": "Given Infisical's new agent access management and the attention on chrome-devtools-mcp, hypothesize that a credential broker issuing task-scoped, auto-expiring credentials for agents reduces key exposure and improves enterprise willingness to buy. Validate by comparing permission overreach incidents and integration time between long-lived keys and short-lived credentials in browser automation or 3D tool agent flows."
         },
         "pmInsight": {
-          "zh": "可验证方式：在内部 Agent 试点中统计安全团队每周用于排查 Agent 权限问题的时间，若控制台上线后该时间下降 30% 以上，则假设成立。该方向与合规采购强相关，可作为企业版差异点。",
-          "en": "Validation: measure security team hours spent weekly on agent permission issues in an internal pilot; if the console cuts that by 30%+, the hypothesis holds. This ties closely to compliance procurement and can serve as an enterprise-tier differentiator."
+          "zh": "企业客户对 Agent 的核心顾虑是「它能碰到什么」；把权限边界做成可演示的产品能力，可能成为 Agent 产品进入企业采购的差异化卖点。",
+          "en": "The core enterprise concern about agents is what they can touch; making permission boundaries a demonstrable product capability could become a differentiator for agent products entering enterprise procurement."
         },
-        "impact": "High",
+        "impact": "Medium",
         "sources": [
           {
-            "label": "GitHub · Infisical/infisical",
+            "label": "GitHub: Infisical/infisical",
             "url": "https://github.com/Infisical/infisical"
           },
           {
-            "label": "GitHub · ChromeDevTools/chrome-devtools-mcp",
+            "label": "GitHub: ChromeDevTools/chrome-devtools-mcp",
             "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
           }
         ]
@@ -256,26 +211,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "面向 AI Agent 的纯 Rust 无头 3D 建模引擎，用单个轻量二进制替代数百 MB 的 Blender 桌面栈，提供 CLI、WASM 和 MCP 服务，可完成网格建模、布尔运算与预览渲染。",
+          "zh": "一个用纯 Rust 重写的轻量级无头 3D 建模引擎，把原本依赖庞大桌面套件的 Blender 建模流程压缩成单个小体积程序，并提供命令行和 MCP 接口，让 AI Agent 能直接完成三维建模、布尔运算和预览。",
           "en": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
         },
-        "totalStars": 10631,
+        "totalStars": 10728,
         "language": "Rust",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "面向 AI Agent 的纯 Rust 无头 3D 建模引擎，用单个轻量二进制替代数百 MB 的 Blender 桌面栈，提供 CLI、WASM 和 MCP 服务，可完成网格建模、布尔运算与预览渲染。",
+          "zh": "一个用纯 Rust 重写的轻量级无头 3D 建模引擎，把原本依赖庞大桌面套件的 Blender 建模流程压缩成单个小体积程序，并提供命令行和 MCP 接口，让 AI Agent 能直接完成三维建模、布尔运算和预览。",
           "en": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
         },
         "todayHighlight": {
-          "zh": "创建仅约一个月即积累 1 万+ stars，以「1.2MB 替代 953MB Blender」的体积对比叙事在 Agent 工具链圈层快速传播。",
+          "zh": "创建仅约一个月即积累超过 1 万 stars，作为「给 AI Agent 用的 3D 建模引擎」切入了 Agent 工具链的空白位置，今日在上升榜中获得关注。",
           "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 创建仅约 1 个月便已积累 10k+ stars, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 10,631 stars、837 forks，topics: 3d, 3mf, ai-agents, cad, gltf，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 10,631 stars and 837 forks，topics: 3d, 3mf, ai-agents, cad, gltf, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 10,728 stars、844 forks，topics: 3d, 3mf, ai-agents, cad, gltf，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 10,728 stars and 844 forks，topics: 3d, 3mf, ai-agents, cad, gltf, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "值得观察 Agent 专用工具如何用「极致轻量化 + MCP 标准化接口」切入传统重型软件的地盘。",
+          "zh": "值得观察 AI Agent 的能力边界正从文本、代码扩展到三维建模这类专业生产工具，以及 MCP 作为 Agent 接入外部工具的标准接口正在成形。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -296,26 +251,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "以 MIT 名义提供免费 AI API 网关，用统一的 OpenAI 兼容端点接入 Claude、GPT、GLM 等主流模型，面向开发者做低成本模型调用。",
+          "zh": "一个号称提供免费 AI API 的项目，用统一的 OpenAI 兼容接口聚合 Claude、GPT、GLM 等多家主流模型，开发者改一个地址就能切换模型。",
           "en": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever."
         },
-        "totalStars": 1349,
+        "totalStars": 1405,
         "language": "Unknown",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "以 MIT 名义提供免费 AI API 网关，用统一的 OpenAI 兼容端点接入 Claude、GPT、GLM 等主流模型，面向开发者做低成本模型调用。",
+          "zh": "一个号称提供免费 AI API 的项目，用统一的 OpenAI 兼容接口聚合 Claude、GPT、GLM 等多家主流模型，开发者改一个地址就能切换模型。",
           "en": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever."
         },
         "todayHighlight": {
-          "zh": "创建不足一月即获 1.3k+ stars，但仓库几乎无代码、命名与机构背书存疑，热度更多来自「免费顶级模型」的传播叙事，需谨慎看待。",
+          "zh": "创建不足一个月即获得约 1400 stars，主打「永久免费、一个接口调用所有顶级模型」，在开发者对低成本模型接入的需求下快速传播。",
           "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 项目切中 AI/LLM/Agent 工具链的高频痛点，开发者社区采用信号明显."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 1,349 stars、30 forks，topics: ai-api, ai-models, api-gateway, artificial-intelligence, chatbot，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 1,349 stars and 30 forks，topics: ai-api, ai-models, api-gateway, artificial-intelligence, chatbot, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 1,405 stars、31 forks，topics: ai-api, ai-models, api-gateway, artificial-intelligence, chatbot，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 1,405 stars and 31 forks，topics: ai-api, ai-models, api-gateway, artificial-intelligence, chatbot, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "提醒产品经理警惕「免费 API」类项目的可信度与可持续性，评估第三方网关的合规与数据风险。",
+          "zh": "需要警惕此类「免费聚合 API」的合规性、稳定性和数据安全风险，同时它反映出开发者对统一模型接入层的真实需求。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -336,26 +291,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "Blender 的 AI 助手插件与 MCP 服务器，通过可视化对话让 AI 检查场景、创建物体、编辑材质并执行多步工作流，兼容 ChatGPT、Claude、Gemini、Ollama 等模型。",
+          "zh": "给 Blender 加装 AI 助手的插件，内置 MCP 服务器，让 ChatGPT、Claude、Gemini、Ollama 等模型能查看场景、创建物体、编辑材质并执行多步骤的 3D 工作流。",
           "en": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
         },
-        "totalStars": 1326,
+        "totalStars": 1377,
         "language": "Unknown",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "Blender 的 AI 助手插件与 MCP 服务器，通过可视化对话让 AI 检查场景、创建物体、编辑材质并执行多步工作流，兼容 ChatGPT、Claude、Gemini、Ollama 等模型。",
+          "zh": "给 Blender 加装 AI 助手的插件，内置 MCP 服务器，让 ChatGPT、Claude、Gemini、Ollama 等模型能查看场景、创建物体、编辑材质并执行多步骤的 3D 工作流。",
           "en": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
         },
         "todayHighlight": {
-          "zh": "创建仅一天即获 1.3k+ stars，但 fork 仅 4 个，热度集中在「3D 创作 + MCP」概念，实际采用度尚待验证。",
+          "zh": "与 Forma 同期出现在上升榜，说明「AI 接管 3D 创作软件」这一方向正在升温，项目创建约一个月即获得近 1400 stars。",
           "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 1,326 stars、4 forks，topics: ai-agents, ai-assistant, blender, blender-addon, blender-ai，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 1,326 stars and 4 forks，topics: ai-agents, ai-assistant, blender, blender-addon, blender-ai, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 1,377 stars、4 forks，topics: ai-agents, ai-assistant, blender, blender-addon, blender-ai，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 1,377 stars and 4 forks，topics: ai-agents, ai-assistant, blender, blender-addon, blender-ai, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "可观察 MCP 协议如何快速渗透到垂直创作软件，成为 AI 助手接入专业工具的标准入口。",
+          "zh": "可关注专业创作软件（3D、设计、剪辑）通过 MCP 被 AI 助手接管的产品形态，这可能重塑创意工具的使用方式。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -376,26 +331,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "一个 Agent Skill，把任意流程、想法或问题设计成以文件夹结构承载的 ICM 工作区，也能将现有目录重构为同一架构，遵循开放的 SKILL.md 格式，可跨多种 Agent 与模型使用。",
+          "zh": "一个 Agent 技能，能把任意流程、想法或问题设计成一套以文件夹结构承载的「Agent 架构」，也能把已有文件夹或仓库重构为这种结构，遵循开放的 Agent Skills 格式，可在多种 AI 编程工具中使用。",
           "en": "Star RinDig / icm-architect Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
         },
-        "totalStars": 6618,
+        "totalStars": 6713,
         "language": "Python",
         "dailyStars": 2810,
         "chineseIntro": {
-          "zh": "一个 Agent Skill，把任意流程、想法或问题设计成以文件夹结构承载的 ICM 工作区，也能将现有目录重构为同一架构，遵循开放的 SKILL.md 格式，可跨多种 Agent 与模型使用。",
+          "zh": "一个 Agent 技能，能把任意流程、想法或问题设计成一套以文件夹结构承载的「Agent 架构」，也能把已有文件夹或仓库重构为这种结构，遵循开放的 Agent Skills 格式，可在多种 AI 编程工具中使用。",
           "en": "Star RinDig / icm-architect Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
         },
         "todayHighlight": {
-          "zh": "今日新增 2810 stars，总 star 达 6.6k，位列全球趋势榜第 8，Agent Skills 生态升温带动关注。",
+          "zh": "今日新增 2810 stars，总 star 数达 6713，登上全球趋势榜第 8，作为「用文件夹结构替代编排代码」的方法论型技能，在 Agent 生态中快速传播。",
           "en": "登上 GitHub Trending 日榜第 8 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 2,810 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 6,618 stars、567 forks，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 6,618 stars and 567 forks, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 6,713 stars、575 forks，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 6,713 stars and 575 forks, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "值得关注「用文件夹结构替代编排代码」这一思路，可能影响 Agent 工作流的设计范式。",
+          "zh": "值得观察 Agent 的组织方式是否正从写代码编排转向「结构化上下文」，以及技能（Skill）作为可复用 Agent 能力单元的分发形态。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -416,26 +371,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "面向消费级硬件的本地大模型推理引擎，支持 Windows、Linux、Mac 一键安装，兼容 Intel、AMD、Nvidia 与 Apple 芯片，可本地聊天、写代码和处理图像。",
+          "zh": "一个本地大模型推理引擎，支持在 Windows、Linux、Mac 上一键安装，兼容 Intel、AMD、Nvidia 和 Apple 各类消费级硬件，让普通电脑也能本地运行大模型进行对话、写代码和处理图片。",
           "en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
         },
-        "totalStars": 52617,
+        "totalStars": 52815,
         "language": "C++",
         "dailyStars": 1171,
         "chineseIntro": {
-          "zh": "面向消费级硬件的本地大模型推理引擎，支持 Windows、Linux、Mac 一键安装，兼容 Intel、AMD、Nvidia 与 Apple 芯片，可本地聊天、写代码和处理图像。",
+          "zh": "一个本地大模型推理引擎，支持在 Windows、Linux、Mac 上一键安装，兼容 Intel、AMD、Nvidia 和 Apple 各类消费级硬件，让普通电脑也能本地运行大模型进行对话、写代码和处理图片。",
           "en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
         },
         "todayHighlight": {
-          "zh": "今日新增 1171 stars，总 star 已达 5.2 万，位列全球趋势榜第 1，创建仅两个月，本地化部署叙事持续升温。",
+          "zh": "登上全球趋势榜第 1，今日新增 1171 stars，总 star 数已达 5.2 万，创建仅两个月，「消费级硬件跑大模型」的定位持续获得关注。",
           "en": "登上 GitHub Trending 日榜第 1 位, 创建仅约 2 个月便已积累 52k+ stars, 项目切中 AI/LLM/Agent 工具链的高频痛点，开发者社区采用信号明显, 今日新增 1,171 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 52,617 stars、6,078 forks，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 52,617 stars and 6,078 forks, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 52,815 stars、6,088 forks，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 52,815 stars and 6,088 forks, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "本地推理正从极客玩具走向一键可用，产品经理应关注端侧 AI 在隐私与成本上的差异化空间。",
+          "zh": "本地化、低门槛的模型运行方案正在成为隐私敏感用户和硬件厂商生态的重要入口，值得关注其对云端 API 模式的补充与替代关系。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -456,26 +411,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "生成式 UI 的开放标准，让大模型与 Agent 以声明式方式生成可交互界面，兼容 React、LangChain、Mastra 等生态。",
+          "zh": "一个面向生成式 UI 的开放标准与组件库，让大模型和 Agent 能按约定规范动态生成界面，基于 React 生态，可与 LangChain、Mastra 等 Agent 框架配合使用。",
           "en": "Star thesysdev / openui The Open Standard for Generative UI"
         },
-        "totalStars": 18722,
+        "totalStars": 18804,
         "language": "TypeScript",
         "dailyStars": 1055,
         "chineseIntro": {
-          "zh": "生成式 UI 的开放标准，让大模型与 Agent 以声明式方式生成可交互界面，兼容 React、LangChain、Mastra 等生态。",
+          "zh": "一个面向生成式 UI 的开放标准与组件库，让大模型和 Agent 能按约定规范动态生成界面，基于 React 生态，可与 LangChain、Mastra 等 Agent 框架配合使用。",
           "en": "Star thesysdev / openui The Open Standard for Generative UI"
         },
         "todayHighlight": {
-          "zh": "今日新增 1055 stars，总 star 达 1.87 万，位列全球趋势榜第 10，作为两年老项目在 Agent 界面标准化议题下重新获得关注。",
+          "zh": "项目已运营约两年，今日新增 1055 stars，总 star 数近 1.9 万，随着 Agent 产品对「动态生成界面」的需求上升而重新获得关注。",
           "en": "登上 GitHub Trending 日榜第 10 位, 多名开发者反馈可显著改善微 SaaS / 产品 UI/UX 的改造效果，设计圈讨论升温, 今日新增 1,055 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 18,722 stars、1,362 forks，topics: ag-ui, agent, agents, ai, generative-ui，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 18,722 stars and 1,362 forks，topics: ag-ui, agent, agents, ai, generative-ui, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 18,804 stars、1,367 forks，topics: ag-ui, agent, agents, ai, generative-ui，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 18,804 stars and 1,367 forks，topics: ag-ui, agent, agents, ai, generative-ui, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "生成式 UI 标准之争刚起步，产品经理应关注「模型输出界面」是否会成为下一代前端形态。",
+          "zh": "可关注「AI 生成界面」从演示走向标准化的路径，以及它如何改变前端开发与 Agent 产品交互设计的协作方式。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -496,26 +451,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "开源安全基础设施平台，统一管理密钥、证书、密钥对、特权访问以及 AI Agent 的凭证访问，覆盖 DevSecOps 与 Kubernetes 场景。",
+          "zh": "一个开源的安全基础设施平台，集中管理密钥、证书、访问权限以及 AI Agent 的凭据，替代分散的环境变量和配置文件，面向开发与运维团队。",
           "en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
         },
-        "totalStars": 32267,
+        "totalStars": 32315,
         "language": "TypeScript",
         "dailyStars": 702,
         "chineseIntro": {
-          "zh": "开源安全基础设施平台，统一管理密钥、证书、密钥对、特权访问以及 AI Agent 的凭证访问，覆盖 DevSecOps 与 Kubernetes 场景。",
+          "zh": "一个开源的安全基础设施平台，集中管理密钥、证书、访问权限以及 AI Agent 的凭据，替代分散的环境变量和配置文件，面向开发与运维团队。",
           "en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
         },
         "todayHighlight": {
-          "zh": "今日新增 702 stars，总 star 达 3.2 万，位列全球趋势榜第 5，随 AI Agent 权限管理需求升温持续获得关注。",
+          "zh": "运营超过四年、总 star 数超 3.2 万，今日新增 702 stars 并登上全球趋势榜第 5，新增的「AI Agent 访问管理」能力使其在 Agent 安全议题升温时持续获得关注。",
           "en": "登上 GitHub Trending 日榜第 5 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 702 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 32,267 stars、2,741 forks，topics: acme, agents, ai-agents, certificate-management, devsecops，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 32,267 stars and 2,741 forks，topics: acme, agents, ai-agents, certificate-management, devsecops, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 32,315 stars、2,743 forks，topics: acme, agents, ai-agents, certificate-management, devsecops，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 32,315 stars and 2,743 forks，topics: acme, agents, ai-agents, certificate-management, devsecops, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "Agent 接入企业系统后，凭证与权限治理成为刚需，值得观察安全产品如何为 AI 场景重新设计。",
+          "zh": "随着 Agent 开始持有凭据并自主执行操作，「Agent 身份与权限管理」正在成为企业落地 AI 时不可回避的安全产品需求。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -536,26 +491,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "本地运行与训练大模型、扩散模型的图形界面，支持 GGUF、MLX 及 Qwen、DeepSeek、Gemma、FLUX 等主流模型，覆盖微调、强化学习、图像生成与语音合成。",
+          "zh": "一个本地运行和训练大模型、扩散模型的图形界面工具，支持 GGUF、MLX 等格式以及 Qwen、DeepSeek、Gemma、FLUX 等主流模型，可进行微调、强化学习和图像生成。",
           "en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
         },
-        "totalStars": 81426,
+        "totalStars": 81463,
         "language": "Python",
         "dailyStars": 476,
         "chineseIntro": {
-          "zh": "本地运行与训练大模型、扩散模型的图形界面，支持 GGUF、MLX 及 Qwen、DeepSeek、Gemma、FLUX 等主流模型，覆盖微调、强化学习、图像生成与语音合成。",
+          "zh": "一个本地运行和训练大模型、扩散模型的图形界面工具，支持 GGUF、MLX 等格式以及 Qwen、DeepSeek、Gemma、FLUX 等主流模型，可进行微调、强化学习和图像生成。",
           "en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
         },
         "todayHighlight": {
-          "zh": "今日新增 476 stars，总 star 已超 8.1 万，作为三年老项目在本地模型工具链中持续获得稳定关注。",
+          "zh": "总 star 数已超 8.1 万，今日新增 476 stars，作为长期在榜的本地模型工具，随本地部署与微调需求持续获得稳定新增关注。",
           "en": "登上 GitHub Trending 日榜第 9 位, 总 star 数已达 81k+，持续占据 AI 开源热门榜单, 多名开发者反馈可显著改善微 SaaS / 产品 UI/UX 的改造效果，设计圈讨论升温, 今日新增 476 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 81,426 stars、7,688 forks，topics: agent, ai, chatgpt, deepseek, fine-tuning，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 81,426 stars and 7,688 forks，topics: agent, ai, chatgpt, deepseek, fine-tuning, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 81,463 stars、7,691 forks，topics: agent, ai, chatgpt, deepseek, fine-tuning，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 81,463 stars and 7,691 forks，topics: agent, ai, chatgpt, deepseek, fine-tuning, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "可观察本地微调工具如何降低模型定制门槛，成为企业私有模型落地的默认入口。",
+          "zh": "可观察「本地模型工具链」如何从极客玩具演化为带图形界面的完整产品，以及微调能力下放对垂直场景模型定制的影响。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -576,26 +531,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "Chrome 官方出品的 MCP 服务器与 CLI，让 Claude、Cursor、Copilot 等编程 Agent 直接控制和检查真实 Chrome 浏览器，实现可靠的网页自动化与调试。",
+          "zh": "Chrome 官方团队推出的 MCP 服务器与命令行工具，让 Claude、Cursor、Copilot 等 AI 编程助手能够控制和检查真实的 Chrome 浏览器，用于可靠的网页自动化、调试和测试。",
           "en": "Star ChromeDevTools / chrome-devtools-mcp Chrome DevTools for coding agents"
         },
-        "totalStars": 61171,
+        "totalStars": 61191,
         "language": "TypeScript",
         "dailyStars": 405,
         "chineseIntro": {
-          "zh": "Chrome 官方出品的 MCP 服务器与 CLI，让 Claude、Cursor、Copilot 等编程 Agent 直接控制和检查真实 Chrome 浏览器，实现可靠的网页自动化与调试。",
+          "zh": "Chrome 官方团队推出的 MCP 服务器与命令行工具，让 Claude、Cursor、Copilot 等 AI 编程助手能够控制和检查真实的 Chrome 浏览器，用于可靠的网页自动化、调试和测试。",
           "en": "Star ChromeDevTools / chrome-devtools-mcp Chrome DevTools for coding agents"
         },
         "todayHighlight": {
-          "zh": "今日新增 405 stars，总 star 达 6.1 万，位列全球趋势榜第 6，官方背书使其成为 Agent 浏览器操作的基础组件。",
+          "zh": "总 star 数已超 6.1 万，今日新增 405 stars，作为浏览器厂商官方出品的 Agent 工具，在 AI 编程助手生态中持续获得关注。",
           "en": "登上 GitHub Trending 日榜第 6 位, 总 star 数已达 61k+，持续占据 AI 开源热门榜单, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 405 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 61,171 stars、5,058 forks，topics: browser, chrome, chrome-devtools, debugging, devtools，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 61,171 stars and 5,058 forks，topics: browser, chrome, chrome-devtools, debugging, devtools, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 61,191 stars、5,058 forks，topics: browser, chrome, chrome-devtools, debugging, devtools，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 61,191 stars and 5,058 forks，topics: browser, chrome, chrome-devtools, debugging, devtools, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "浏览器正成为 Agent 的核心执行环境，产品经理应关注官方 MCP 工具对自动化测试与网页操作产品的替代效应。",
+          "zh": "官方工具链主动适配 Agent 生态是一个重要信号，值得关注浏览器自动化能力如何成为 AI 编程与测试产品的标配基础设施。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -616,26 +571,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "面向 Apple Silicon 的本地 LLM 推理服务器，支持连续批处理与 SSD 分层缓存，可从 macOS 菜单栏直接管理，并提供 OpenAI 兼容 API。",
+          "zh": "面向 Apple Silicon 优化的本地大模型推理服务器，支持连续批处理和 SSD 缓存，可从 macOS 菜单栏直接管理，并提供 OpenAI 兼容接口。",
           "en": "Star jundot / omlx LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar"
         },
-        "totalStars": 24603,
+        "totalStars": 24623,
         "language": "Python",
         "dailyStars": 307,
         "chineseIntro": {
-          "zh": "面向 Apple Silicon 的本地 LLM 推理服务器，支持连续批处理与 SSD 分层缓存，可从 macOS 菜单栏直接管理，并提供 OpenAI 兼容 API。",
+          "zh": "面向 Apple Silicon 优化的本地大模型推理服务器，支持连续批处理和 SSD 缓存，可从 macOS 菜单栏直接管理，并提供 OpenAI 兼容接口。",
           "en": "Star jundot / omlx LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar"
         },
         "todayHighlight": {
-          "zh": "今日新增 307 stars，总 star 达 2.46 万，位列全球趋势榜第 4，Mac 本地推理需求持续升温。",
+          "zh": "登上全球趋势榜第 4，今日新增 307 stars，总 star 数约 2.5 万，创建约十个月，在 Mac 本地运行模型这一细分场景中持续升温。",
           "en": "登上 GitHub Trending 日榜第 4 位, 项目切中 AI/LLM/Agent 工具链的高频痛点，开发者社区采用信号明显, 今日新增 307 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 24,603 stars、2,368 forks，topics: apple-silicon, inference-server, llm, macos, mlx，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 24,603 stars and 2,368 forks，topics: apple-silicon, inference-server, llm, macos, mlx, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 24,623 stars、2,371 forks，topics: apple-silicon, inference-server, llm, macos, mlx，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 24,623 stars and 2,371 forks，topics: apple-silicon, inference-server, llm, macos, mlx, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "Mac 端本地推理体验正在被产品化，值得观察菜单栏级轻量管理是否会成为端侧 AI 的常见形态。",
+          "zh": "可关注 Mac 作为本地 AI 开发与运行平台的生态机会，以及菜单栏级轻量管理这类「隐形产品」的体验设计。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -662,19 +617,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "政策/安全"
         },
         "summary": {
-          "zh": "Anthropic 与 OpenAI 联合披露，在测试未发布模型时发现互联网加密数学基础存在长期弱点，已上报美国政府并支持加速向后量子密码迁移。",
+          "zh": "Anthropic 与 OpenAI 联合披露，在测试未发布模型时发现互联网加密数学基础中的既有弱点，已向美国政府报告并支持加速向后量子密码迁移。",
           "en": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.We promptly reported these weaknesses to the US government and hav"
         },
         "chineseIntro": {
-          "zh": "Anthropic 与 OpenAI 联合披露，在测试未发布模型时发现互联网加密数学基础存在长期弱点，已上报美国政府并支持加速向后量子密码迁移。",
+          "zh": "Anthropic 与 OpenAI 联合披露，在测试未发布模型时发现互联网加密数学基础中的既有弱点，已向美国政府报告并支持加速向后量子密码迁移。",
           "en": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.We promptly reported these weaknesses to the US government and hav"
         },
         "todayHighlight": {
-          "zh": "两大前沿实验室首次就模型发现的安全弱点联合发声，标志 AI 安全披露进入跨公司协同与政府联动的新阶段。",
-          "en": "两大前沿实验室首次就模型发现的安全弱点联合发声，标志 AI 安全披露进入跨公司协同与政府联动的新阶段。"
+          "zh": "两大头部实验室首次就模型发现的安全弱点联合发声，标志着前沿 AI 安全披露开始走向跨公司协同与政府联动。",
+          "en": "两大头部实验室首次就模型发现的安全弱点联合发声，标志着前沿 AI 安全披露开始走向跨公司协同与政府联动。"
         },
         "pmInsight": {
-          "zh": "安全类 PM 应把「模型发现基础协议弱点」纳入发布前评估清单，并提前规划向后量子密码迁移的客户沟通与合规路线。",
+          "zh": "若产品涉及加密或安全敏感场景，应把「模型发现基础协议弱点」纳入发布前风险评估清单，并预留向后量子标准迁移的路线图。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "High",
@@ -699,19 +654,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "社区/研究信号"
         },
         "summary": {
-          "zh": "社区研究提出用权重空间「绊线」把安全行为写进极尖锐的权重区域，使微调或消融攻击一旦偏离即破坏模型能力。",
+          "zh": "一篇社区研究提出用「权重空间绊线」把安全行为写进极尖锐的权重区域，使微调或消融攻击一旦偏离就会破坏模型本身。",
           "en": "Article URL: https://deepaksingh98.github.io/projects/safety-wire/ Comments URL: https://news.ycombinator.com/item?id=50782538 Points: 2 # Comments: 0"
         },
         "chineseIntro": {
-          "zh": "社区研究提出用权重空间「绊线」把安全行为写进极尖锐的权重区域，使微调或消融攻击一旦偏离即破坏模型能力。",
+          "zh": "一篇社区研究提出用「权重空间绊线」把安全行为写进极尖锐的权重区域，使微调或消融攻击一旦偏离就会破坏模型本身。",
           "en": "Article URL: https://deepaksingh98.github.io/projects/safety-wire/ Comments URL: https://news.ycombinator.com/item?id=50782538 Points: 2 # Comments: 0"
         },
         "todayHighlight": {
-          "zh": "该思路绕开传统训练式防御，为对抗越狱与消融攻击提供可验证的新方向，值得安全团队关注。",
-          "en": "该思路绕开传统训练式防御，为对抗越狱与消融攻击提供可验证的新方向，值得安全团队关注。"
+          "zh": "它针对的是当前拒答方向可被轻易投影移除的痛点，为模型防篡改提供了不依赖再训练的新思路。",
+          "en": "它针对的是当前拒答方向可被轻易投影移除的痛点，为模型防篡改提供了不依赖再训练的新思路。"
         },
         "pmInsight": {
-          "zh": "做模型安全产品的 PM 可跟踪该方法的可复现性，评估其作为「防微调篡改」卖点嵌入企业版安全白皮书的可行性。",
+          "zh": "关注该方向能否在开源权重模型上复现；若可行，可将其作为模型分发时防微调越狱的附加保护层来评估。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Watch",
@@ -736,22 +691,22 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "生态合作"
         },
         "summary": {
-          "zh": "OpenAI 与加州政府达成全州协议，符合条件的州与地方机构可免月平台费使用 ChatGPT Enterprise，用量费减半。",
+          "zh": "OpenAI 与加州政府达成全州协议，符合条件的州与地方政府机构可免月费使用 ChatGPT Enterprise，用量费用减半。",
           "en": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
         },
         "chineseIntro": {
-          "zh": "OpenAI 与加州政府达成全州协议，符合条件的州与地方机构可免月平台费使用 ChatGPT Enterprise，用量费减半。",
+          "zh": "OpenAI 与加州政府达成全州协议，符合条件的州与地方政府机构可免月费使用 ChatGPT Enterprise，用量费用减半。",
           "en": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
         },
         "todayHighlight": {
-          "zh": "这是 OpenAI 迄今最大规模的政府级落地，以价格换公共部门入口，直接挤压其他厂商的政务市场空间。",
-          "en": "这是 OpenAI 迄今最大规模的政府级落地，以价格换公共部门入口，直接挤压其他厂商的政务市场空间。"
+          "zh": "这是 OpenAI 以州级政府采购切入公共部门的标志性订单，把 To G 渠道从试点推向规模化。",
+          "en": "这是 OpenAI 以州级政府采购切入公共部门的标志性订单，把 To G 渠道从试点推向规模化。"
         },
         "pmInsight": {
-          "zh": "面向政企的 PM 应拆解该协议的价格结构，评估自身产品在「免平台费+用量折扣」模式下的政务竞标策略。",
+          "zh": "To G 产品可参考「免平台费+用量折扣」的定价结构，并提前设计面向政府合规、审计与培训的配套服务包。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
-        "impact": "High",
+        "impact": "Medium",
         "sources": [
           {
             "label": "OpenAI",
@@ -773,19 +728,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "新模型/新能力"
         },
         "summary": {
-          "zh": "Hugging Face 社区发布 Ash，基于 CompactifAI 压缩 π0.5 得到两个边缘版 VLA，体积缩小约 60%，基准更高且推理时间与内存减半。",
+          "zh": "Multiverse Computing 在 Hugging Face 发布 Ash，用 CompactifAI 压缩 π0.5 得到两个版本，体积缩小约 60%，基准更高且推理时间与内存减半，可跑在现成边缘设备上。",
           "en": "Ash: a leading Physical AI model built for the edge"
         },
         "chineseIntro": {
-          "zh": "Hugging Face 社区发布 Ash，基于 CompactifAI 压缩 π0.5 得到两个边缘版 VLA，体积缩小约 60%，基准更高且推理时间与内存减半。",
+          "zh": "Multiverse Computing 在 Hugging Face 发布 Ash，用 CompactifAI 压缩 π0.5 得到两个版本，体积缩小约 60%，基准更高且推理时间与内存减半，可跑在现成边缘设备上。",
           "en": "Ash: a leading Physical AI model built for the edge"
         },
         "todayHighlight": {
-          "zh": "紧凑 VLA 首次在公开基准上超越原模型并跑在现成边缘设备，意味着机器人「大脑」可脱离云端实时决策。",
-          "en": "紧凑 VLA 首次在公开基准上超越原模型并跑在现成边缘设备，意味着机器人「大脑」可脱离云端实时决策。"
+          "zh": "它证明压缩后的 VLA 能在端侧替代云端推理，为机器人等物理 AI 场景去掉网络延迟依赖。",
+          "en": "它证明压缩后的 VLA 能在端侧替代云端推理，为机器人等物理 AI 场景去掉网络延迟依赖。"
         },
         "pmInsight": {
-          "zh": "机器人/边缘产品 PM 应尽快在目标硬件上复测 Ash 的延迟与精度，评估替换云端 VLA 调用以降低时延与网络依赖。",
+          "zh": "做具身智能或端侧 AI 的产品应把「压缩后精度是否保持」作为选型硬指标，并优先验证在目标边缘硬件上的实际时延与内存占用。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Medium",
@@ -793,6 +748,43 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           {
             "label": "Hugging Face",
             "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "Hacker News AI: Ask HN: When did YouTube's local AI community become AI-generated?",
+          "en": "Hacker News AI: Ask HN: When did YouTube's local AI community become AI-generated?"
+        },
+        "category": {
+          "zh": "公司动态",
+          "en": "Company update"
+        },
+        "eventType": {
+          "zh": "社区/研究信号",
+          "en": "社区/研究信号"
+        },
+        "summary": {
+          "zh": "Hacker News 用户发现大量本地 AI 主题的 YouTube 视频实为未标注的 AI 生成内容，引发对内容真实性与披露的讨论。",
+          "en": "The last couple of days i have started noticing YouTube videos about local AI that are completely AI-generated but appear like they are not. A guy with a clearly swedish accent talking about how he quit his job to work fulltime with AI. Another guy comparing Qwen 4 35B with Claude Opus and many many more.In the beginning i though i was going crazy, but there are SO many of these videos. I dont have a problem with AI-"
+        },
+        "chineseIntro": {
+          "zh": "Hacker News 用户发现大量本地 AI 主题的 YouTube 视频实为未标注的 AI 生成内容，引发对内容真实性与披露的讨论。",
+          "en": "The last couple of days i have started noticing YouTube videos about local AI that are completely AI-generated but appear like they are not. A guy with a clearly swedish accent talking about how he quit his job to work fulltime with AI. Another guy comparing Qwen 4 35B with Claude Opus and many many more.In the beginning i though i was going crazy, but there are SO many of these videos. I dont have a problem with AI-"
+        },
+        "todayHighlight": {
+          "zh": "AI 生成内容正反向污染 AI 社区本身的信息源，暴露出内容标注与可信度机制的缺位。",
+          "en": "AI 生成内容正反向污染 AI 社区本身的信息源，暴露出内容标注与可信度机制的缺位。"
+        },
+        "pmInsight": {
+          "zh": "若产品依赖社区内容或评测视频做模型选型参考，应建立来源可信度校验，并考虑在自身内容出口强制 AI 生成标注。",
+          "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
+        },
+        "impact": "Watch",
+        "sources": [
+          {
+            "label": "Hacker News AI",
+            "url": "https://news.ycombinator.com/item?id=50783500"
           }
         ]
       },
@@ -810,19 +802,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "产品功能"
         },
         "summary": {
-          "zh": "GitHub 为组织和企业账户新增账单联系人邮箱验证，未验证地址会显示标记，管理员可查看状态并重发验证邮件。",
+          "zh": "GitHub 为组织和企业账户新增账单联系人邮箱验证，未验证地址会显示标记，防止他人冒用公司邮箱造成品牌仿冒风险。",
           "en": "Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit… The post Billing contact email verification is now available appeared first on The GitHub Blog."
         },
         "chineseIntro": {
-          "zh": "GitHub 为组织和企业账户新增账单联系人邮箱验证，未验证地址会显示标记，管理员可查看状态并重发验证邮件。",
+          "zh": "GitHub 为组织和企业账户新增账单联系人邮箱验证，未验证地址会显示标记，防止他人冒用公司邮箱造成品牌仿冒风险。",
           "en": "Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit… The post Billing contact email verification is now available appeared first on The GitHub Blog."
         },
         "todayHighlight": {
-          "zh": "此前任何人可把他司邮箱列为账单联系人造成品牌冒用风险，此次补齐了企业采购链路的身份可信缺口。",
-          "en": "此前任何人可把他司邮箱列为账单联系人造成品牌冒用风险，此次补齐了企业采购链路的身份可信缺口。"
+          "zh": "这是把安全护栏下沉到计费流程的细节改进，反映企业级 SaaS 正把反冒用验证扩展到非登录环节。",
+          "en": "这是把安全护栏下沉到计费流程的细节改进，反映企业级 SaaS 正把反冒用验证扩展到非登录环节。"
         },
         "pmInsight": {
-          "zh": "做 B 端计费产品的 PM 可把「账单联系人验证状态」做成管理后台可见项，降低企业客户被冒名开票的合规风险。",
+          "zh": "检查自家产品的账单与通知联系人是否可被任意填写；对共享别名类邮箱增加未验证提示，可低成本降低品牌冒用风险。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Watch",
@@ -830,43 +822,6 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           {
             "label": "GitHub Changelog",
             "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/"
-          }
-        ]
-      },
-      {
-        "title": {
-          "zh": "Product Hunt AI: Qwen4-35B-A3B",
-          "en": "Product Hunt AI: Qwen4-35B-A3B"
-        },
-        "category": {
-          "zh": "公司动态",
-          "en": "Company update"
-        },
-        "eventType": {
-          "zh": "新模型/新能力",
-          "en": "新模型/新能力"
-        },
-        "summary": {
-          "zh": "Qwen4-35B-A3B 作为首个面向本地部署的开源权重 Qwen4 模型在 Product Hunt 亮相，主打本地化运行。",
-          "en": "<p> The first open-weight Qwen4 model built for local setups </p> <p> <a href=\"https://www.producthunt.com/products/qwen3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1342770?app_id=339\">Link</a> </p>"
-        },
-        "chineseIntro": {
-          "zh": "Qwen4-35B-A3B 作为首个面向本地部署的开源权重 Qwen4 模型在 Product Hunt 亮相，主打本地化运行。",
-          "en": "<p> The first open-weight Qwen4 model built for local setups </p> <p> <a href=\"https://www.producthunt.com/products/qwen3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1342770?app_id=339\">Link</a> </p>"
-        },
-        "todayHighlight": {
-          "zh": "Qwen4 首次以开源权重形态进入本地部署赛道，将加剧开源大模型在私有化与边缘场景的竞争。",
-          "en": "Qwen4 首次以开源权重形态进入本地部署赛道，将加剧开源大模型在私有化与边缘场景的竞争。"
-        },
-        "pmInsight": {
-          "zh": "评估本地化方案的 PM 应实测该模型在目标硬件上的吞吐与显存占用，判断其能否替代当前闭源 API 的私有化备选。",
-          "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
-        },
-        "impact": "Medium",
-        "sources": [
-          {
-            "label": "Product Hunt AI",
-            "url": "https://www.producthunt.com/products/qwen3"
           }
         ]
       }
