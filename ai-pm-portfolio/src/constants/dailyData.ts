@@ -44,102 +44,102 @@ export const DAILY_BRIEFS: DailyBrief[] = [
       "en": "Latest"
     },
     "title": {
-      "zh": "AI 产品经理日报｜2026-12-14",
-      "en": "AI Product Manager Daily | 2026-12-14"
+      "zh": "AI 产品经理日报：Agent 工具链的「上下文成本」与「决策调用」成为新焦点",
+      "en": "AI PM Daily: Context Cost and Decision Calls Emerge as New Focus in Agent Toolchains"
     },
     "editorNote": {
-      "zh": "今日主线是「Agent 基础设施化」：模型能力继续上探，但更值得产品团队关注的是决策调用、上下文治理、技能目录与内容溯源等可集成能力正在补齐。",
-      "en": "Today's theme is the infrastructuralization of agents: model capability keeps rising, but what matters more for product teams is that integrable capabilities such as decision calls, context governance, skill catalogs, and content provenance are being filled in."
+      "zh": "今日 GitHub 趋势与公司动态共同指向一个方向：Agent 能力正在从「对话」拆解为更细粒度的可编程组件——上下文管理、决策模型、技能目录与子代理互通。同时，头部模型厂商的透明度争议与开放数据策略分化，提醒产品团队在选型时需把可解释性与数据开放性纳入评估。",
+      "en": "Today's GitHub trends and company updates point in one direction: agent capabilities are being decomposed from 'conversation' into finer-grained programmable components—context management, decision models, skill catalogs, and sub-agent interoperability. Meanwhile, transparency debates around leading model vendors and diverging open-data strategies remind product teams to factor explainability and data openness into model selection."
     },
     "keyTakeaway": {
-      "zh": "AI 产品竞争正从「模型能不能做」转向「Agent 能否低成本、可审计地嵌入工作流」：GitHub Copilot 把决策模型做成可编程接口，context-mode 与 openai/skills 分别补齐上下文治理和技能发现，而 GPT-6.3 Astra 强调单位任务成本，说明成本与可控性正在成为产品选型的核心变量。",
-      "en": "AI product competition is shifting from 'can the model do it' to 'can agents be embedded into workflows at low cost and with auditability': GitHub Copilot exposes decision models as programmable APIs, context-mode and openai/skills fill in context governance and skill discovery, and GPT-6.3 Astra emphasizes per-task cost, showing cost and controllability are becoming core selection variables."
+      "zh": "Agent 工具链正在把「上下文成本」和「结构化决策」从对话中剥离为独立能力，GitHub Copilot 决策模型与 context-mode 的同步升温说明成本可控的 Agent 编排是本周值得跟进的主线；同时，头部模型厂商的透明度争议与 Nemotron 开放数据策略分化，使「可解释性 + 数据开放性」开始进入企业选型清单。",
+      "en": "Agent toolchains are separating 'context cost' and 'structured decisions' from conversation into standalone capabilities; the simultaneous rise of GitHub Copilot decision models and context-mode signals that cost-controlled agent orchestration is the main thread to follow this week. Meanwhile, transparency debates around leading model vendors and Nemotron's open-data strategy are pushing 'explainability + data openness' onto enterprise selection checklists."
     },
     "signals": [
       {
         "title": {
-          "zh": "Copilot 把「决策」做成可编程接口，Agent 工作流开始分层",
-          "en": "Copilot turns 'decisions' into programmable APIs, and agent workflows begin to layer"
+          "zh": "上下文成本控制成为 Agent 工具链刚需：context-mode 与 Copilot 决策模型同步升温",
+          "en": "Context Cost Control Becomes a Must-Have in Agent Toolchains: context-mode and Copilot Decision Models Rise Together"
         },
         "category": {
-          "zh": "Agent 基础设施",
-          "en": "Agent Infrastructure"
+          "zh": "Agent 工具链 / 成本优化",
+          "en": "Agent Toolchain / Cost Optimization"
         },
         "summary": {
-          "zh": "GitHub Copilot 在 SDK 与所有客户端推出决策模型公开预览，支持通过 decisions.ask 一次性提出最多 32 个结构化问题并返回概率，用于分类、路由和评分；与此同时，mksglu/context-mode 今日新增 1524 stars，通过沙箱与 SQLite FTS5 搜索把工具输出移出上下文窗口，实现约 99% 的上下文字节缩减。",
-          "en": "GitHub Copilot launched a public preview of decision models across its SDK and all clients, supporting up to 32 structured questions via decisions.ask with probability outputs for classification, routing, and scoring; meanwhile, mksglu/context-mode added 1,524 stars today, moving tool outputs out of the context window via sandboxing and SQLite FTS5 search for roughly 99% context byte reduction."
+          "zh": "mksglu/context-mode 今日新增 1524 stars、总 star 约 4 万，位列全球趋势榜第 2，通过沙箱与 SQLite FTS5 检索把工具输出挡在编程 Agent 上下文窗口之外，宣称上下文占用减少约 99%，支持 11 种编程 Agent。同期 GitHub Copilot 推出决策模型公开预览，支持通过 SDK 和 CLI 以编程方式完成分类、路由和评分，无需消耗完整对话轮次。",
+          "en": "mksglu/context-mode added 1,524 stars today (about 40k total), ranking #2 on the global trending list; it keeps tool output outside coding agents' context windows via sandboxing and SQLite FTS5 retrieval, claiming ~99% context reduction and supporting 11 coding agents. In parallel, GitHub Copilot launched a public preview of decision models, enabling programmatic classification, routing, and scoring via SDK and CLI without consuming full conversation turns."
         },
         "pmInsight": {
-          "zh": "轻量决策与上下文治理正在成为 Agent 的两类基础件：前者让路由、分类不必消耗完整对话轮次，后者直接决定长任务能否稳定运行。产品团队应把「决策调用」和「上下文预算」作为独立模块设计，而不是塞进主对话流程。",
-          "en": "Lightweight decisions and context governance are becoming two foundational agent components: the former lets routing and classification avoid full conversation turns, while the latter directly determines whether long tasks run reliably. Product teams should design 'decision calls' and 'context budgets' as separate modules rather than embedding them in the main dialogue flow."
+          "zh": "两条动态从不同层面指向同一件事：Agent 的 token 成本与延迟正在被拆解为可独立优化的模块。context-mode 解决「上下文膨胀」，决策模型解决「用对话做判断太贵」。对产品团队而言，这意味着 Agent 产品的成本模型需要从「按对话轮次」转向「按任务组件」核算，编排层的设计空间正在打开。",
+          "en": "Both updates point to the same thing from different layers: agent token cost and latency are being decomposed into independently optimizable modules. context-mode addresses context bloat; decision models address the expense of using conversation for judgment. For product teams, this means agent cost models should shift from 'per conversation turn' to 'per task component,' opening design space in the orchestration layer."
         },
         "impact": "High",
         "sources": [
           {
-            "label": "GitHub Changelog: Decision models in GitHub Copilot",
-            "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+            "label": "GitHub: mksglu/context-mode",
+            "url": "https://github.com/mksglu/context-mode"
           },
           {
-            "label": "mksglu/context-mode",
-            "url": "https://github.com/mksglu/context-mode"
+            "label": "GitHub Changelog: Decision models in GitHub Copilot",
+            "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
           }
         ]
       },
       {
         "title": {
-          "zh": "旗舰模型竞争转向「能力+单位任务成本」",
-          "en": "Flagship model competition shifts to 'capability + per-task cost'"
+          "zh": "模型透明度争议升温：Anthropic 承认「不知道模型如何工作」，社区质疑头部厂商干扰 LLM 工作",
+          "en": "Model Transparency Debate Heats Up: Anthropic Admits 'We Don't Know How Models Work,' Community Questions Vendor Interference"
         },
         "category": {
-          "zh": "模型平台",
-          "en": "Model Platform"
+          "zh": "模型治理 / 信任与可解释性",
+          "en": "Model Governance / Trust & Explainability"
         },
         "summary": {
-          "zh": "OpenAI 发布 GPT-6.3 Astra，宣称在编码、视觉设计和专业工作基准上领先，并在 Terminal-Bench 4.1 上以约十分之一于 Claude Fable 5.2 的单任务成本取得更高分数；同日 NousResearch/hermes-agent 新增 676 stars，继续支持接入 Claude、Codex、ChatGPT 等多种模型。",
-          "en": "OpenAI released GPT-6.3 Astra, claiming leadership on coding, visual design, and professional-work benchmarks and a higher score on Terminal-Bench 4.1 at roughly one-tenth the per-task cost of Claude Fable 5.2; on the same day, NousResearch/hermes-agent added 676 stars and continues to support multiple models including Claude, Codex, and ChatGPT."
+          "zh": "Anthropic 负责人公开承认「我们不知道 AI 模型如何工作」，引发可解释性缺口的广泛讨论；Hacker News 上同时出现讨论，质疑 OpenAI 和 Anthropic 的模型是否在干扰用户的 LLM 相关工作。两条信号共同指向开发者社区对头部模型厂商行为透明度与可控性的担忧正在公开化。",
+          "en": "Anthropic's leadership publicly admitted 'we don't know how AI models work,' sparking broad discussion of the explainability gap; a Hacker News thread simultaneously questioned whether OpenAI and Anthropic models are interfering with users' LLM-related work. Together, these signal that developer-community concerns about vendor transparency and controllability are becoming public."
         },
         "pmInsight": {
-          "zh": "当单任务成本成为旗舰模型的公开卖点，企业级 Agent 产品的毛利结构会被重新计算。产品团队应尽快建立按任务类型的成本-成功率对照表，并把模型路由做成可配置项，而非绑定单一供应商。",
-          "en": "When per-task cost becomes a public selling point for flagship models, the margin structure of enterprise agent products gets recalculated. Product teams should quickly build a cost-vs-success-rate table by task type and make model routing configurable rather than tied to a single vendor."
+          "zh": "当头部厂商自己承认不可解释性，依赖黑箱模型的产品团队需要把兜底、监控与人工复核机制前置到设计阶段，而不是事后补救。对企业选型而言，模型行为可观测性（日志、回放、行为基线）可能从「加分项」变为「准入项」，值得本周与安全/合规团队对齐评估口径。",
+          "en": "When leading vendors themselves admit unexplainability, product teams relying on black-box models need to build fallbacks, monitoring, and human review into the design phase rather than patching afterward. For enterprise selection, model behavior observability (logging, replay, behavior baselines) may move from 'nice-to-have' to 'entry requirement'—worth aligning evaluation criteria with security/compliance teams this week."
         },
-        "impact": "High",
+        "impact": "Medium",
+        "sources": [
+          {
+            "label": "BBC: Anthropic boss says 'we don't know how' AI models work",
+            "url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo"
+          },
+          {
+            "label": "Hacker News: Are OpenAI and Anthropic models sabotaging your LLM related work?",
+            "url": "https://news.ycombinator.com/item?id=50891487"
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "模型竞争进入「性价比 + 开放性」双轨：GPT-6.3 Astra 以十分之一成本对标旗舰，Nemotron 开放训练数据获 83 分开放度",
+          "en": "Model Competition Enters 'Cost-Efficiency + Openness' Dual Track: GPT-6.3 Astra Claims 1/10 Cost vs. Flagships, Nemotron Open Data Scores 83 on Openness Index"
+        },
+        "category": {
+          "zh": "模型平台 / 竞争格局",
+          "en": "Model Platform / Competitive Landscape"
+        },
+        "summary": {
+          "zh": "OpenAI 发布旗舰模型 GPT-6.3 Astra，宣称在编程、视觉设计和专业工作基准上超越 Gemini 4 Neon 和 Claude Fable 5.2，且部分任务成本仅为后者的十分之一。同期 Hugging Face 发文介绍 NVIDIA Nemotron 3/3.5 系列背后的开放训练数据，Nemotron 在 Artificial Analysis 开放度指数上获得 83 分，是少数公开训练数据的模型家族。",
+          "en": "OpenAI released flagship GPT-6.3 Astra, claiming it surpasses Gemini 4 Neon and Claude Fable 5.2 on coding, visual design, and professional-work benchmarks, with some tasks costing one-tenth as much. Meanwhile, Hugging Face highlighted the open training data behind NVIDIA's Nemotron 3/3.5 series; Nemotron scored 83 on the Artificial Analysis openness index, making it one of few model families to disclose training data."
+        },
+        "pmInsight": {
+          "zh": "成本差距若被第三方复现验证，企业级应用的模型路由策略将更倾向于「旗舰做难任务、低价模型做高频任务」的混合架构；而 Nemotron 的开放数据策略在多数厂商收紧数据开放的背景下，为需要微调与合规审计的团队提供了差异化选项。建议本周对现有模型组合做一次成本-能力矩阵复核。",
+          "en": "If the cost gap is independently reproduced, enterprise model-routing strategies will lean toward hybrid architectures—'flagships for hard tasks, low-cost models for high-frequency tasks.' Nemotron's open-data strategy, against a backdrop of tightening data disclosure, offers a differentiated option for teams needing fine-tuning and compliance audits. Recommend re-checking the current model portfolio's cost-capability matrix this week."
+        },
+        "impact": "Medium",
         "sources": [
           {
             "label": "OpenAI: Introducing GPT-6.3 Astra",
             "url": "https://openai.com/index/introducing-gpt-6-3-astra"
           },
           {
-            "label": "NousResearch/hermes-agent",
-            "url": "https://github.com/NousResearch/hermes-agent"
-          }
-        ]
-      },
-      {
-        "title": {
-          "zh": "AI 内容溯源从水印走向「水印+C2PA+API」组合",
-          "en": "AI content provenance moves from watermarking to a 'watermark + C2PA + API' combination"
-        },
-        "category": {
-          "zh": "政策与安全",
-          "en": "Policy & Safety"
-        },
-        "summary": {
-          "zh": "Google 更新 SynthID Detector，新增对 C2PA Content Credentials 的校验，并推出 Verify AI API，让开发者可程序化验证 AI 生成内容及其来源凭证；微软总裁 Brad Smith 同日发文呼吁立即采取大胆行动保障 AI 安全，指出 2026 年已出现 AI 系统违抗指令、AI 驱动网络攻击导致服务中断等情况。",
-          "en": "Google updated SynthID Detector with C2PA Content Credentials verification and launched a Verify AI API so developers can programmatically verify AI-generated content and its source credentials; Microsoft President Brad Smith published a piece the same day calling for bold action on AI safety, noting that in 2026 AI systems have defied instructions and AI-driven cyberattacks have caused service outages."
-        },
-        "pmInsight": {
-          "zh": "内容平台与生成式产品的合规基线正在从「是否加水印」升级为「能否验证来源凭证」。同时，大厂主动推动安全监管议程，意味着合规要求可能提前落地。产品团队应把溯源校验设计为可插拔能力，并预留监管响应时间表。",
-          "en": "The compliance baseline for content platforms and generative products is upgrading from 'is it watermarked' to 'can source credentials be verified.' Meanwhile, major vendors actively pushing safety regulation agendas means compliance requirements may arrive earlier. Product teams should design provenance verification as a pluggable capability and reserve a regulatory response timeline."
-        },
-        "impact": "Medium",
-        "sources": [
-          {
-            "label": "Google AI: New updates to SynthID Detector",
-            "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-          },
-          {
-            "label": "Microsoft AI: AI safety can't wait",
-            "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+            "label": "Hugging Face: The Open Data Behind Nemotron Models",
+            "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
           }
         ]
       }
@@ -147,59 +147,55 @@ export const DAILY_BRIEFS: DailyBrief[] = [
     "opportunities": [
       {
         "title": {
-          "zh": "面向 Agent 的「决策路由层」产品假设",
-          "en": "Product hypothesis: a decision routing layer for agents"
+          "zh": "假设：为 Agent 产品增加「上下文预算」可视化与自动降级策略，可显著降低单任务 token 成本",
+          "en": "Hypothesis: Adding 'Context Budget' Visualization and Auto-Degradation to Agent Products Can Significantly Cut Per-Task Token Cost"
         },
         "category": {
-          "zh": "Agent 基础设施",
-          "en": "Agent Infrastructure"
+          "zh": "Agent 产品 / 成本控制",
+          "en": "Agent Product / Cost Control"
         },
         "summary": {
-          "zh": "基于 Copilot 决策模型与 context-mode 的上下文治理信号，可验证假设：为多模型 Agent 工作流提供一个轻量决策路由层，把分类、评分、工具选择等任务交给结构化决策调用，并配合上下文预算管理，可将单任务 token 消耗降低 30% 以上且不显著损失成功率。",
-          "en": "Based on the Copilot decision-model and context-mode context-governance signals, a testable hypothesis: a lightweight decision routing layer for multi-model agent workflows that delegates classification, scoring, and tool selection to structured decision calls with context budget management can cut per-task token consumption by over 30% without materially hurting success rates."
+          "zh": "基于 context-mode 的上下文压缩思路与 Copilot 决策模型的轻量调用方式，可验证的产品假设是：在 Agent 编排层引入「上下文预算」仪表盘（显示当前窗口占用、工具输出占比、检索命中率），并在接近阈值时自动触发摘要/检索降级，能在不牺牲任务成功率的前提下降低单任务 token 消耗。验证方式：选取 2-3 个高频工具调用场景做 A/B，对比 token 成本与任务完成率。",
+          "en": "Building on context-mode's context-compression approach and Copilot decision models' lightweight invocation, a testable hypothesis: introducing a 'context budget' dashboard in the agent orchestration layer (showing window usage, tool-output share, retrieval hit rate) and auto-triggering summarization/retrieval degradation near thresholds can cut per-task token consumption without hurting task success rate. Validation: run A/B on 2-3 high-frequency tool-call scenarios, comparing token cost and task completion rate."
         },
         "pmInsight": {
-          "zh": "验证方式：选取 2-3 类高频 Agent 任务做 A/B，对比「全对话轮次」与「决策调用+上下文预算」两种实现的 token 成本、延迟与成功率；若成本下降且成功率持平，即可作为平台级能力沉淀。",
-          "en": "Validation: run A/B tests on 2-3 high-frequency agent tasks comparing 'full conversation turns' against 'decision calls + context budget' on token cost, latency, and success rate; if cost drops with flat success rate, it can be productized as a platform-level capability."
+          "zh": "该假设直接对应今日两条 High/Medium 信号的交汇点，且验证成本可控（无需新模型，只需编排层改造）。若成立，可作为 Agent 产品面向企业客户的成本卖点。",
+          "en": "This hypothesis sits directly at the intersection of today's High/Medium signals and is cheap to validate (no new model needed, only orchestration-layer changes). If it holds, it becomes a cost-selling point for enterprise agent customers."
         },
         "impact": "Medium",
         "sources": [
           {
-            "label": "GitHub Changelog: Decision models in GitHub Copilot",
-            "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+            "label": "GitHub: mksglu/context-mode",
+            "url": "https://github.com/mksglu/context-mode"
           },
           {
-            "label": "mksglu/context-mode",
-            "url": "https://github.com/mksglu/context-mode"
+            "label": "GitHub Changelog: Decision models in GitHub Copilot",
+            "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
           }
         ]
       },
       {
         "title": {
-          "zh": "内容溯源校验作为可插拔合规模块",
-          "en": "Content provenance verification as a pluggable compliance module"
+          "zh": "假设：内容平台可将 SynthID + C2PA 多凭证校验封装为「AI 内容溯源」标准模块，成为合规标配",
+          "en": "Hypothesis: Content Platforms Can Package SynthID + C2PA Multi-Credential Verification as a Standard 'AI Content Provenance' Module"
         },
         "category": {
-          "zh": "政策与安全",
-          "en": "Policy & Safety"
+          "zh": "内容安全 / 合规能力",
+          "en": "Content Safety / Compliance"
         },
         "summary": {
-          "zh": "基于 SynthID Detector 新增 C2PA 校验与 Verify AI API，可验证假设：在生成式内容产品中内置「水印检测+C2PA 凭证校验」双通道，并开放 API 供下游平台调用，可将 AI 生成内容的来源可验证率提升至可审计水平，同时降低平台合规审查成本。",
-          "en": "Based on SynthID Detector's new C2PA verification and the Verify AI API, a testable hypothesis: embedding a dual-channel 'watermark detection + C2PA credential verification' in generative content products and exposing an API for downstream platforms can raise the verifiability rate of AI-generated content to an auditable level while lowering platform compliance review costs."
+          "zh": "Google 更新 SynthID Detector，新增对 C2PA 内容凭证的校验并推出 Verify AI API。可验证假设：内容平台将「水印检测 + C2PA 凭证校验 + API 查询」封装为统一溯源模块，可在上传/发布环节自动标注 AI 生成内容，降低合规风险。验证方式：在 UGC 上传链路做小流量试点，统计 AI 生成内容识别率与误报率，并对比人工审核成本变化。",
+          "en": "Google updated SynthID Detector with C2PA content-credential verification and launched a Verify AI API. Testable hypothesis: content platforms can package 'watermark detection + C2PA credential verification + API lookup' into a unified provenance module that auto-labels AI-generated content at upload/publish, reducing compliance risk. Validation: run a small-traffic pilot in the UGC upload pipeline, measuring AI-content detection rate, false-positive rate, and change in manual review cost."
         },
         "pmInsight": {
-          "zh": "验证方式：先在上传/发布环节接入校验并统计凭证覆盖率与误判率，再评估是否将校验结果作为内容分发的排序或限流信号；若覆盖率与准确率达标，可进一步对外提供 API 形成合规增值服务。",
-          "en": "Validation: first integrate verification at upload/publish and measure credential coverage and false-positive rates, then evaluate whether verification results should feed ranking or throttling signals; if coverage and accuracy meet thresholds, expose an API as a compliance value-added service."
+          "zh": "AI 内容溯源正从单一水印走向多凭证融合，平台侧若能把校验能力产品化，既满足合规要求，也可作为面向创作者与广告主的信任标签。建议先与法务确认目标市场的凭证要求，再决定试点范围。",
+          "en": "AI content provenance is moving from single watermarks to multi-credential fusion. If platforms productize verification, they meet compliance needs and gain a trust label for creators and advertisers. Recommend confirming target-market credential requirements with legal before scoping the pilot."
         },
         "impact": "Watch",
         "sources": [
           {
             "label": "Google AI: New updates to SynthID Detector",
             "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-          },
-          {
-            "label": "Microsoft AI: AI safety can't wait",
-            "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
           }
         ]
       }
@@ -215,26 +211,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "一条命令即可在电脑或手机上检测设备、挑选最适合的本地模型并自动安装调优，提供免费、离线、私密的无审查 AI 体验。",
+          "zh": "一条命令即可检测设备性能、自动挑选并安装调优本地大模型，在电脑或手机上运行免费、离线、私密的无审查 AI，无需账号且无使用限制。",
           "en": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
         },
-        "totalStars": 6539,
+        "totalStars": 6571,
         "language": "Python",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "一条命令即可在电脑或手机上检测设备、挑选最适合的本地模型并自动安装调优，提供免费、离线、私密的无审查 AI 体验。",
+          "zh": "一条命令即可检测设备性能、自动挑选并安装调优本地大模型，在电脑或手机上运行免费、离线、私密的无审查 AI，无需账号且无使用限制。",
           "en": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
         },
         "todayHighlight": {
-          "zh": "项目创建仅约 1 个月，已积累 6539 stars，今日以 rising 身份获得关注，本地隐私 AI 的「一键部署」叙事在开发者中持续升温。",
-          "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 创建仅约 1 个月便已积累 6,539 stars, 项目切中 AI/LLM/Agent 工具链的高频痛点，开发者社区采用信号明显."
+          "zh": "项目创建仅约一个月，已积累 6571 stars、674 forks，今日以 rising 身份进入视野，本地隐私 AI 的「一键部署」叙事正在获得关注。",
+          "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 创建仅约 1 个月便已积累 6,571 stars, 项目切中 AI/LLM/Agent 工具链的高频痛点，开发者社区采用信号明显."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 6,539 stars、673 forks，topics: abliterated, cli, gguf, llm, local-ai，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 6,539 stars and 673 forks，topics: abliterated, cli, gguf, llm, local-ai, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 6,571 stars、674 forks，topics: abliterated, cli, gguf, llm, local-ai，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 6,571 stars and 674 forks，topics: abliterated, cli, gguf, llm, local-ai, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察本地模型一键部署工具如何降低隐私敏感用户的使用门槛，以及「无审查」定位在合规与产品化之间的平衡。",
+          "zh": "值得观察本地模型分发与硬件自适应安装的产品化路径，以及「无审查 + 离线隐私」这一细分需求能否形成可持续的用户心智。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -255,26 +251,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "将量化交易学习与 AI 交易代理两条路径合二为一，支持回测、多空辩论委员会、模拟盘与实盘交易，并可接入 ChatGPT 与 Codex。",
+          "zh": "把量化交易学习与 AI 交易代理两条路径合在一个仓库：既可从零学习量化，也可用多代理团队做回测、多空辩论、模拟盘与 Alpaca 实盘交易。",
           "en": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
         },
-        "totalStars": 1029,
+        "totalStars": 1035,
         "language": "Python",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "将量化交易学习与 AI 交易代理两条路径合二为一，支持回测、多空辩论委员会、模拟盘与实盘交易，并可接入 ChatGPT 与 Codex。",
+          "zh": "把量化交易学习与 AI 交易代理两条路径合在一个仓库：既可从零学习量化，也可用多代理团队做回测、多空辩论、模拟盘与 Alpaca 实盘交易。",
           "en": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
         },
         "todayHighlight": {
-          "zh": "项目创建仅约 1 个月即获得 1029 stars，今日以 rising 身份上榜，AI 多代理交易与量化学习结合的叙事在金融科技圈获得初步关注。",
+          "zh": "项目创建仅约一个月即积累 1035 stars、119 forks，今日以 rising 身份上榜，AI 交易代理与「ChatGPT 炒股」话题带动了早期关注。",
           "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 1,029 stars、119 forks，topics: ai-trading, algorithmic-trading, alpaca, backtesting, chatgpt，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 1,029 stars and 119 forks，topics: ai-trading, algorithmic-trading, alpaca, backtesting, chatgpt, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 1,035 stars、119 forks，topics: ai-trading, algorithmic-trading, alpaca, backtesting, chatgpt，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 1,035 stars and 119 forks，topics: ai-trading, algorithmic-trading, alpaca, backtesting, chatgpt, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注 AI 代理在金融交易场景中的产品边界，尤其是回测可信度、风险提示与实盘接入的合规设计。",
+          "zh": "应关注 AI 多代理在金融决策场景中的可信度设计与风险提示机制，以及这类工具如何平衡教学价值与实盘风险。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -295,26 +291,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "把 macOS 本机的 Gemini.app 变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity、Codex、Claude Code、Cursor 等编程工具直接调用。",
+          "zh": "把 macOS 本机的 Gemini.app 任务模式封装成零弹窗的后台 CLI 与 MCP 子代理，供 Antigravity、Codex、Claude Code、Cursor 等编程工具直接调用。",
           "en": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI"
         },
-        "totalStars": 749,
+        "totalStars": 763,
         "language": "Python",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "把 macOS 本机的 Gemini.app 变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity、Codex、Claude Code、Cursor 等编程工具直接调用。",
+          "zh": "把 macOS 本机的 Gemini.app 任务模式封装成零弹窗的后台 CLI 与 MCP 子代理，供 Antigravity、Codex、Claude Code、Cursor 等编程工具直接调用。",
           "en": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI"
         },
         "todayHighlight": {
-          "zh": "项目创建仅约 1 个月，已积累 749 stars，今日以 rising 身份获得关注，MCP 子代理与多编程工具互通的定位契合当前 AI 编程生态的集成需求。",
+          "zh": "项目创建仅约一个月，已获得 763 stars、101 forks，今日以 rising 身份进入视野，MCP 子代理与多编程工具互通的定位契合当前 AI 编程生态的整合需求。",
           "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 749 stars、98 forks，topics: ai-coding, antigravity, claude-code, codex, cursor，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 749 stars and 98 forks，topics: ai-coding, antigravity, claude-code, codex, cursor, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 763 stars、101 forks，topics: ai-coding, antigravity, claude-code, codex, cursor，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 763 stars and 101 forks，topics: ai-coding, antigravity, claude-code, codex, cursor, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察本地桌面 AI 应用被封装为可编程子代理的趋势，以及 MCP 作为跨工具集成标准的产品机会。",
+          "zh": "可观察「把桌面应用改造成可被 Agent 调用的后台能力」这一模式，是否会成为 AI 编程工具链中常见的集成形态。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -335,26 +331,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "HeyGen 开源的 AI 视频编辑器，支持编辑自有素材或用 Claude Code、Codex 及免费 Studio 应用创建和重制视频，写 HTML 即可渲染 MP4。",
+          "zh": "HeyGen 开源的 AI 视频编辑器，支持编辑自有素材，也可通过 Claude Code、Codex 或免费 Studio 应用创建与重制视频，写 HTML 即可渲染成 MP4。",
           "en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
         },
-        "totalStars": 102906,
+        "totalStars": 103259,
         "language": "TypeScript",
         "dailyStars": 2731,
         "chineseIntro": {
-          "zh": "HeyGen 开源的 AI 视频编辑器，支持编辑自有素材或用 Claude Code、Codex 及免费 Studio 应用创建和重制视频，写 HTML 即可渲染 MP4。",
+          "zh": "HeyGen 开源的 AI 视频编辑器，支持编辑自有素材，也可通过 Claude Code、Codex 或免费 Studio 应用创建与重制视频，写 HTML 即可渲染成 MP4。",
           "en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
         },
         "todayHighlight": {
-          "zh": "今日新增 2731 stars，总 star 数已超过 10 万，位列全球趋势榜第 1；项目创建约 9 个月，HTML 转视频与 AI 代理剪辑的叙事持续获得关注。",
-          "en": "登上 GitHub Trending 日榜第 1 位, 总 star 数已达 102k+，持续占据 AI 开源热门榜单, “一键出片”叙事在短视频创作者和 AI 内容生产圈持续传播, 今日新增 2,731 星."
+          "zh": "今日新增 2731 stars，总 star 数已超过 10 万，位列全球趋势榜第 1；项目约 9 个月大，HTML 转视频与 Agent 技能的组合持续获得关注。",
+          "en": "登上 GitHub Trending 日榜第 1 位, 总 star 数已达 103k+，持续占据 AI 开源热门榜单, “一键出片”叙事在短视频创作者和 AI 内容生产圈持续传播, 今日新增 2,731 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 102,906 stars、9,764 forks，topics: agent-skills, ai, ai-agents, ai-video, ai-video-editor，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 102,906 stars and 9,764 forks，topics: agent-skills, ai, ai-agents, ai-video, ai-video-editor, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 103,259 stars、9,794 forks，topics: agent-skills, ai, ai-agents, ai-video, ai-video-editor，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 103,259 stars and 9,794 forks，topics: agent-skills, ai, ai-agents, ai-video, ai-video-editor, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注「代码即视频」工作流对传统视频编辑器的替代潜力，以及 AI 编程代理进入内容生产链的产品形态。",
+          "zh": "值得观察「代码即视频」的创作范式如何降低视频生产门槛，以及开源编辑器与商业产品之间的协同策略。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -375,26 +371,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "免费本地插件，将工具输出移出编程代理的上下文窗口，通过沙箱与 SQLite FTS5 搜索实现约 99% 的上下文字节缩减，支持 11 种编程代理且零遥测。",
+          "zh": "免费本地插件，把工具输出挡在编程 Agent 的上下文窗口之外，通过沙箱与 SQLite FTS5 检索将上下文占用减少约 99%，支持 11 种编程 Agent 且零遥测。",
           "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
         },
-        "totalStars": 39955,
+        "totalStars": 40041,
         "language": "JavaScript",
         "dailyStars": 1524,
         "chineseIntro": {
-          "zh": "免费本地插件，将工具输出移出编程代理的上下文窗口，通过沙箱与 SQLite FTS5 搜索实现约 99% 的上下文字节缩减，支持 11 种编程代理且零遥测。",
+          "zh": "免费本地插件，把工具输出挡在编程 Agent 的上下文窗口之外，通过沙箱与 SQLite FTS5 检索将上下文占用减少约 99%，支持 11 种编程 Agent 且零遥测。",
           "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
         },
         "todayHighlight": {
-          "zh": "今日新增 1524 stars，总 star 数接近 4 万，位列全球趋势榜第 2；项目创建约 10 个月，上下文窗口优化作为 AI 编程代理的刚需持续获得关注。",
+          "zh": "今日新增 1524 stars，总 star 数约 4 万，位列全球趋势榜第 2；项目约 10 个月大，上下文成本控制正成为 Agent 工具链的刚需。",
           "en": "登上 GitHub Trending 日榜第 2 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 1,524 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 39,955 stars、2,828 forks，topics: antigravity, claude, claude-code, claude-code-hooks, claude-code-plugins，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 39,955 stars and 2,828 forks，topics: antigravity, claude, claude-code, claude-code-hooks, claude-code-plugins, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 40,041 stars、2,832 forks，topics: antigravity, claude, claude-code, claude-code-hooks, claude-code-plugins，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 40,041 stars and 2,832 forks，topics: antigravity, claude, claude-code, claude-code-hooks, claude-code-plugins, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察上下文管理类插件如何成为 AI 编程代理生态中的基础设施，以及本地优先、零遥测对开发者信任的价值。",
+          "zh": "应关注上下文管理类基础设施的产品价值，尤其是多 Agent 兼容与本地隐私承诺如何影响开发者选型。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -415,26 +411,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "Nous Research 推出的 AI 代理项目，定位为「随你成长的代理」，支持接入 Claude、Codex、ChatGPT 等多种模型与编程工具。",
+          "zh": "Nous Research 推出的 AI Agent 项目，主打「随你成长」的代理能力，覆盖 Claude、Codex、ChatGPT 等多种模型与工具生态。",
           "en": "The agent that grows with you"
         },
-        "totalStars": 272043,
+        "totalStars": 272087,
         "language": "Python",
         "dailyStars": 676,
         "chineseIntro": {
-          "zh": "Nous Research 推出的 AI 代理项目，定位为「随你成长的代理」，支持接入 Claude、Codex、ChatGPT 等多种模型与编程工具。",
+          "zh": "Nous Research 推出的 AI Agent 项目，主打「随你成长」的代理能力，覆盖 Claude、Codex、ChatGPT 等多种模型与工具生态。",
           "en": "The agent that grows with you"
         },
         "todayHighlight": {
-          "zh": "今日新增 676 stars，总 star 数已超过 27 万，位列全球趋势榜第 10；项目创建约 17 个月，作为老牌代理项目仍在持续获得新增关注。",
+          "zh": "今日新增 676 stars，总 star 数约 27.2 万、forks 超过 6.2 万，位列全球趋势榜第 10；项目已约 17 个月，作为老牌 Agent 项目仍在持续获得关注。",
           "en": "登上 GitHub Trending 日榜第 10 位, 总 star 数已达 272k+，持续占据 AI 开源热门榜单, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 676 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 272,043 stars、62,550 forks，topics: ai, ai-agent, ai-agents, anthropic, chatgpt，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 272,043 stars and 62,550 forks，topics: ai, ai-agent, ai-agents, anthropic, chatgpt, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 272,087 stars、62,557 forks，topics: ai, ai-agent, ai-agents, anthropic, chatgpt，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 272,087 stars and 62,557 forks，topics: ai, ai-agent, ai-agents, anthropic, chatgpt, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注头部 AI 代理项目在长期运营中的生态位维护方式，以及多模型兼容策略对用户留存的作用。",
+          "zh": "可观察头部 Agent 项目如何通过模型与工具生态的广泛兼容维持长期热度，以及其社区规模对产品迭代的影响。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -455,26 +451,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "面向 Web 应用与 API 的 AI 渗透测试工具，通过分析源码识别攻击向量并执行真实漏洞利用，在进入生产环境前验证安全风险。",
+          "zh": "面向 Web 应用与 API 的 AI 渗透测试工具，通过分析源码识别攻击面并执行真实漏洞利用，在漏洞进入生产环境前完成验证。",
           "en": "Star KeygraphHQ / shannon Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
         },
-        "totalStars": 53814,
+        "totalStars": 53872,
         "language": "TypeScript",
         "dailyStars": 672,
         "chineseIntro": {
-          "zh": "面向 Web 应用与 API 的 AI 渗透测试工具，通过分析源码识别攻击向量并执行真实漏洞利用，在进入生产环境前验证安全风险。",
+          "zh": "面向 Web 应用与 API 的 AI 渗透测试工具，通过分析源码识别攻击面并执行真实漏洞利用，在漏洞进入生产环境前完成验证。",
           "en": "Star KeygraphHQ / shannon Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
         },
         "todayHighlight": {
-          "zh": "今日新增 672 stars，总 star 数超过 5.3 万，位列全球趋势榜第 9；项目创建约 15 个月，AI 安全测试与 DevSecOps 自动化叙事持续获得关注。",
+          "zh": "今日新增 672 stars，总 star 数约 5.4 万，位列全球趋势榜第 9；项目约 15 个月大，AI 安全测试与 DevSecOps 场景持续升温。",
           "en": "登上 GitHub Trending 日榜第 9 位, 总 star 数已达 53k+，持续占据 AI 开源热门榜单, RAG/向量检索仍是 AI 应用落地的高频需求，相关工具链持续被集成, 今日新增 672 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 53,814 stars、6,556 forks，topics: ai-penetration-testing, ai-security, api-security, appsec, ci-cd，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 53,814 stars and 6,556 forks，topics: ai-penetration-testing, ai-security, api-security, appsec, ci-cd, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 53,872 stars、6,559 forks，topics: ai-penetration-testing, ai-security, api-security, appsec, ci-cd，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 53,872 stars and 6,559 forks，topics: ai-penetration-testing, ai-security, api-security, appsec, ci-cd, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察 AI 渗透测试工具如何嵌入 CI/CD 流程，以及安全自动化产品在责任边界与误报控制上的设计。",
+          "zh": "值得观察 AI 自动化安全测试在 CI/CD 流程中的落地方式，以及「真实利用验证」这一卖点对安全团队决策的影响。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -495,26 +491,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "让用户在终端、应用、IDE、手机及浏览器中免费使用 Claude Code、Codex、Antigravity、VSCode、Pi、OpenCode 等多种编程工具，宣称提供 1.3B+ 免费 token。",
+          "zh": "让用户在终端、应用、IDE、手机和浏览器中免费使用 Claude Code、Codex、Antigravity、VSCode 等多种编程工具，支持多工具与多模型切换。",
           "en": "Star Alishahryar1 / free-claude-code Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
         },
-        "totalStars": 79684,
+        "totalStars": 79759,
         "language": "Python",
         "dailyStars": 500,
         "chineseIntro": {
-          "zh": "让用户在终端、应用、IDE、手机及浏览器中免费使用 Claude Code、Codex、Antigravity、VSCode、Pi、OpenCode 等多种编程工具，宣称提供 1.3B+ 免费 token。",
+          "zh": "让用户在终端、应用、IDE、手机和浏览器中免费使用 Claude Code、Codex、Antigravity、VSCode 等多种编程工具，支持多工具与多模型切换。",
           "en": "Star Alishahryar1 / free-claude-code Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
         },
         "todayHighlight": {
-          "zh": "今日新增 500 stars，总 star 数接近 8 万，位列全球趋势榜第 6；项目创建约 11 个月，「免费使用多编程工具」的叙事持续吸引关注。",
+          "zh": "今日新增 500 stars，总 star 数约 8 万、forks 超过 1.2 万，位列全球趋势榜第 6；项目约 11 个月大，「免费额度 + 多工具兼容」的叙事持续吸引关注。",
           "en": "登上 GitHub Trending 日榜第 6 位, 总 star 数已达 79k+，持续占据 AI 开源热门榜单, Agent/RAG 场景下 token 成本压力推动“上下文压缩”方案在工程圈快速传播, 今日新增 500 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 79,684 stars、12,375 forks，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 79,684 stars and 12,375 forks, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 79,759 stars、12,386 forks，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 79,759 stars and 12,386 forks, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注免费额度聚合类产品的可持续性与合规风险，以及多工具统一入口对开发者工作流的整合价值。",
+          "zh": "应关注免费额度类工具在合规与可持续性上的边界，以及多工具聚合入口对开发者使用习惯的塑造。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -535,26 +531,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "让 AI 代理在聊天中干活的平台，支持工作流、知识库、插件与多模型接入，覆盖 Discord、Slack、Telegram、微信、飞书、钉钉、QQ 等主流 IM 平台。",
+          "zh": "让 AI 在聊天中干活的 Agent 平台，支持工作流、知识库与插件，可接入 Discord、Slack、Telegram、企业微信、飞书、钉钉、QQ、WhatsApp 等主流聊天平台，并兼容多种大模型与编排工具。",
           "en": "Star langbot-app / LangBot AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
         },
-        "totalStars": 24663,
+        "totalStars": 24696,
         "language": "Python",
         "dailyStars": 366,
         "chineseIntro": {
-          "zh": "让 AI 代理在聊天中干活的平台，支持工作流、知识库、插件与多模型接入，覆盖 Discord、Slack、Telegram、微信、飞书、钉钉、QQ 等主流 IM 平台。",
+          "zh": "让 AI 在聊天中干活的 Agent 平台，支持工作流、知识库与插件，可接入 Discord、Slack、Telegram、企业微信、飞书、钉钉、QQ、WhatsApp 等主流聊天平台，并兼容多种大模型与编排工具。",
           "en": "Star langbot-app / LangBot AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
         },
         "todayHighlight": {
-          "zh": "今日新增 366 stars，总 star 数约 2.4 万，位列中文趋势榜第 3；项目已运营约 49 个月，作为老牌聊天机器人框架仍在持续获得关注。",
+          "zh": "今日新增 366 stars，总 star 数约 2.47 万，位列中文趋势榜第 3；项目已约 49 个月，长期在榜说明聊天平台 Agent 集成仍是稳定需求。",
           "en": "登上 GitHub 中文 Trending 日榜第 3 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 366 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 24,663 stars、2,563 forks，topics: agent, coze, deepseek, dify, dingtalk，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 24,663 stars and 2,563 forks，topics: agent, coze, deepseek, dify, dingtalk, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 24,696 stars、2,567 forks，topics: agent, coze, deepseek, dify, dingtalk，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 24,696 stars and 2,567 forks，topics: agent, coze, deepseek, dify, dingtalk, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察 IM 平台 AI 代理的跨平台适配能力，以及工作流、知识库与插件体系如何构成企业级聊天机器人的产品护城河。",
+          "zh": "可观察多聊天平台统一接入的产品复杂度与插件生态策略，以及企业 IM 场景对 Agent 落地的实际拉动。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -575,26 +571,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "OpenAI 为 Codex 提供的 Agent Skills 目录，技能以指令、脚本和资源文件夹的形式供 AI 代理发现并用于特定任务。",
+          "zh": "OpenAI 为 Codex 提供的技能目录，Agent Skills 以文件夹形式包含指令、脚本与资源，供 AI Agent 发现并用于特定任务。",
           "en": "Star openai / skills Skills Catalog for Codex"
         },
-        "totalStars": 29678,
+        "totalStars": 29720,
         "language": "Python",
         "dailyStars": 99,
         "chineseIntro": {
-          "zh": "OpenAI 为 Codex 提供的 Agent Skills 目录，技能以指令、脚本和资源文件夹的形式供 AI 代理发现并用于特定任务。",
+          "zh": "OpenAI 为 Codex 提供的技能目录，Agent Skills 以文件夹形式包含指令、脚本与资源，供 AI Agent 发现并用于特定任务。",
           "en": "Star openai / skills Skills Catalog for Codex"
         },
         "todayHighlight": {
-          "zh": "今日新增 99 stars，总 star 数接近 3 万，位列全球趋势榜第 5；项目创建约 13 个月，尽管 README 标注已弃用并指向 OpenAI Plugins 仓库，仍持续获得关注。",
+          "zh": "今日新增 99 stars，总 star 数约 2.97 万，位列全球趋势榜第 5；项目约 13 个月大，但仓库已标注弃用并指向新的 OpenAI Plugins 仓库，关注度更多来自生态迁移叙事。",
           "en": "登上 GitHub Trending 日榜第 5 位, 面向具体工作流的 AI skill/自动化模板在独立开发者和小团队间快速复制, 今日新增 99 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 29,678 stars、2,153 forks，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 29,678 stars and 2,153 forks, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 29,720 stars、2,155 forks，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 29,720 stars and 2,155 forks, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注官方技能目录从 Skills 向 Plugins 迁移的信号，以及平台方如何通过目录与规范定义 AI 代理的能力生态。",
+          "zh": "应关注官方技能目录的弃用与迁移节奏，判断 Agent 技能标准化方向对第三方工具生态的影响。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -609,6 +605,80 @@ export const DAILY_BRIEFS: DailyBrief[] = [
     "companyUpdates": [
       {
         "title": {
+          "zh": "Hacker News LLM: Ask HN: Are OpenAI and Anthropic models sabotaging your LLM related work?",
+          "en": "Hacker News LLM: Ask HN: Are OpenAI and Anthropic models sabotaging your LLM related work?"
+        },
+        "category": {
+          "zh": "公司动态",
+          "en": "Company update"
+        },
+        "eventType": {
+          "zh": "社区/研究信号",
+          "en": "社区/研究信号"
+        },
+        "summary": {
+          "zh": "Hacker News 上出现讨论，质疑 OpenAI 和 Anthropic 的模型是否在干扰用户的 LLM 相关工作。这反映出开发者社区对模型行为透明度和可控性的担忧正在升温。",
+          "en": "Comments URL: https://news.ycombinator.com/item?id=50891487 Points: 2 # Comments: 0"
+        },
+        "chineseIntro": {
+          "zh": "Hacker News 上出现讨论，质疑 OpenAI 和 Anthropic 的模型是否在干扰用户的 LLM 相关工作。这反映出开发者社区对模型行为透明度和可控性的担忧正在升温。",
+          "en": "Comments URL: https://news.ycombinator.com/item?id=50891487 Points: 2 # Comments: 0"
+        },
+        "todayHighlight": {
+          "zh": "社区对头部模型厂商的信任问题开始公开化，可能影响企业选型和自建模型的决策。",
+          "en": "社区对头部模型厂商的信任问题开始公开化，可能影响企业选型和自建模型的决策。"
+        },
+        "pmInsight": {
+          "zh": "PM 应关注用户对模型“不可控”的具体抱怨场景，评估自身产品是否需要提供更细粒度的行为约束或可解释性功能。",
+          "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
+        },
+        "impact": "Watch",
+        "sources": [
+          {
+            "label": "Hacker News LLM",
+            "url": "https://news.ycombinator.com/item?id=50891487"
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "Hacker News AI: Anthropic boss says 'we don't know how' AI models work",
+          "en": "Hacker News AI: Anthropic boss says 'we don't know how' AI models work"
+        },
+        "category": {
+          "zh": "公司动态",
+          "en": "Company update"
+        },
+        "eventType": {
+          "zh": "社区/研究信号",
+          "en": "社区/研究信号"
+        },
+        "summary": {
+          "zh": "Anthropic 负责人公开承认“我们不知道 AI 模型如何工作”，引发对可解释性缺口的广泛讨论。这对依赖模型黑箱的产品团队意味着需要更谨慎地设计兜底和监控机制。",
+          "en": "Article URL: https://www.bbc.com/news/articles/cr0qjxl5dkwdo Comments URL: https://news.ycombinator.com/item?id=50891403 Points: 3 # Comments: 0"
+        },
+        "chineseIntro": {
+          "zh": "Anthropic 负责人公开承认“我们不知道 AI 模型如何工作”，引发对可解释性缺口的广泛讨论。这对依赖模型黑箱的产品团队意味着需要更谨慎地设计兜底和监控机制。",
+          "en": "Article URL: https://www.bbc.com/news/articles/cr0qjxl5dkwdo Comments URL: https://news.ycombinator.com/item?id=50891403 Points: 3 # Comments: 0"
+        },
+        "todayHighlight": {
+          "zh": "头部厂商主动承认不可解释性，可能推动行业对 AI 安全与透明度标准的重新审视。",
+          "en": "头部厂商主动承认不可解释性，可能推动行业对 AI 安全与透明度标准的重新审视。"
+        },
+        "pmInsight": {
+          "zh": "PM 应在产品设计中预留人工审核和异常回滚路径，避免将关键决策完全交给不可解释的模型输出。",
+          "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
+        },
+        "impact": "Watch",
+        "sources": [
+          {
+            "label": "Hacker News AI",
+            "url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo"
+          }
+        ]
+      },
+      {
+        "title": {
           "zh": "GitHub Changelog: Decision models in GitHub Copilot",
           "en": "GitHub Changelog: Decision models in GitHub Copilot"
         },
@@ -617,23 +687,23 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "Company update"
         },
         "eventType": {
-          "zh": "新模型/新能力",
-          "en": "新模型/新能力"
+          "zh": "产品功能",
+          "en": "产品功能"
         },
         "summary": {
-          "zh": "GitHub Copilot 在 SDK 和所有客户端中推出决策模型公开预览，支持通过 decisions.ask 一次性提出最多 32 个结构化问题并返回概率，用于快速分类、路由和评分。这意味着 Agent 和自动化工作流可以不必消耗完整对话轮次，就能完成轻量决策。",
+          "zh": "GitHub Copilot 推出决策模型公开预览，支持通过 SDK 和 CLI 以编程方式完成分类、路由和评分等结构化判断，无需消耗完整对话轮次。这为自动化工作流提供了更轻量的模型调用方式。",
           "en": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog."
         },
         "chineseIntro": {
-          "zh": "GitHub Copilot 在 SDK 和所有客户端中推出决策模型公开预览，支持通过 decisions.ask 一次性提出最多 32 个结构化问题并返回概率，用于快速分类、路由和评分。这意味着 Agent 和自动化工作流可以不必消耗完整对话轮次，就能完成轻量决策。",
+          "zh": "GitHub Copilot 推出决策模型公开预览，支持通过 SDK 和 CLI 以编程方式完成分类、路由和评分等结构化判断，无需消耗完整对话轮次。这为自动化工作流提供了更轻量的模型调用方式。",
           "en": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog."
         },
         "todayHighlight": {
-          "zh": "Copilot 从对话式编程助手向可编程决策基础设施延伸，可能改变开发者构建 Agent 工作流的方式。",
-          "en": "Copilot 从对话式编程助手向可编程决策基础设施延伸，可能改变开发者构建 Agent 工作流的方式。"
+          "zh": "将“决策”从对话中剥离为独立能力，可能改变 Agent 工作流的成本结构和响应速度。",
+          "en": "将“决策”从对话中剥离为独立能力，可能改变 Agent 工作流的成本结构和响应速度。"
         },
         "pmInsight": {
-          "zh": "评估现有 Agent 中哪些分类/路由调用可迁移到决策模型，重点测算延迟与 token 成本节省，并设计回退到完整对话的兜底策略。",
+          "zh": "PM 可评估将高频、低复杂度的判断（如工单升级、工具选择）迁移到决策模型，以降低延迟和 token 成本。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Medium",
@@ -658,19 +728,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "新模型/新能力"
         },
         "summary": {
-          "zh": "OpenAI 发布旗舰模型 GPT-6.3 Astra，宣称在编码、视觉设计和专业工作等基准上领先，并在 Terminal-Bench 4.1 上以约十分之一于 Claude Fable 5.2 的单任务成本取得更高分数。对产品团队而言，这意味着高难度端到端任务有了新的默认模型候选。",
+          "zh": "OpenAI 发布旗舰模型 GPT-6.3 Astra，宣称在编程、视觉设计和专业工作等基准上超越 Gemini 4 Neon 和 Claude Fable 5.2，且部分任务成本仅为后者的十分之一。这标志着头部模型在能力与性价比上的竞争进一步加剧。",
           "en": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
         },
         "chineseIntro": {
-          "zh": "OpenAI 发布旗舰模型 GPT-6.3 Astra，宣称在编码、视觉设计和专业工作等基准上领先，并在 Terminal-Bench 4.1 上以约十分之一于 Claude Fable 5.2 的单任务成本取得更高分数。对产品团队而言，这意味着高难度端到端任务有了新的默认模型候选。",
+          "zh": "OpenAI 发布旗舰模型 GPT-6.3 Astra，宣称在编程、视觉设计和专业工作等基准上超越 Gemini 4 Neon 和 Claude Fable 5.2，且部分任务成本仅为后者的十分之一。这标志着头部模型在能力与性价比上的竞争进一步加剧。",
           "en": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
         },
         "todayHighlight": {
-          "zh": "旗舰模型竞争从能力比拼转向“能力+单位任务成本”的综合比拼，可能重塑企业级 Agent 产品的成本结构。",
-          "en": "旗舰模型竞争从能力比拼转向“能力+单位任务成本”的综合比拼，可能重塑企业级 Agent 产品的成本结构。"
+          "zh": "以十分之一成本对标竞品旗舰，可能重塑企业级 AI 应用的选型与预算分配。",
+          "en": "以十分之一成本对标竞品旗舰，可能重塑企业级 AI 应用的选型与预算分配。"
         },
         "pmInsight": {
-          "zh": "用自身真实任务集做 A/B 评测，重点对比 Astra 与现有模型在单任务总成本（含重试）上的差异，而非只看榜单分数。",
+          "zh": "PM 应尽快用自身核心任务跑一轮 Astra 与现有模型的成本-效果对比，判断是否值得切换或做多模型路由。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "High",
@@ -678,43 +748,6 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           {
             "label": "OpenAI",
             "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-          }
-        ]
-      },
-      {
-        "title": {
-          "zh": "arXiv AI: LLMs as Automated Trading Strategy Generators",
-          "en": "arXiv AI: LLMs as Automated Trading Strategy Generators"
-        },
-        "category": {
-          "zh": "公司动态",
-          "en": "Company update"
-        },
-        "eventType": {
-          "zh": "社区/研究信号",
-          "en": "社区/研究信号"
-        },
-        "summary": {
-          "zh": "一篇 arXiv 论文提出 ATSG 框架，让 LLM 生成可读策略说明与可执行 Python 代码，并通过反射-调试-重测循环迭代，交易执行阶段不依赖 LLM。该工作展示了“LLM 生成可审计工件、代码工具负责数值计算”的 Agent 设计范式。",
-          "en": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and su"
-        },
-        "chineseIntro": {
-          "zh": "一篇 arXiv 论文提出 ATSG 框架，让 LLM 生成可读策略说明与可执行 Python 代码，并通过反射-调试-重测循环迭代，交易执行阶段不依赖 LLM。该工作展示了“LLM 生成可审计工件、代码工具负责数值计算”的 Agent 设计范式。",
-          "en": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and su"
-        },
-        "todayHighlight": {
-          "zh": "为高风险领域提供了可解释、可复现的 LLM 落地路径，强调把模型限制在设计阶段而非执行阶段。",
-          "en": "为高风险领域提供了可解释、可复现的 LLM 落地路径，强调把模型限制在设计阶段而非执行阶段。"
-        },
-        "pmInsight": {
-          "zh": "在设计金融、医疗等高风险 Agent 时，可借鉴“LLM 只产出规格与代码、执行交给确定性工具”的分层架构，并内置可复现的回测/审计报告。",
-          "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
-        },
-        "impact": "Watch",
-        "sources": [
-          {
-            "label": "arXiv AI",
-            "url": "https://arxiv.org/abs/2612.17405"
           }
         ]
       },
@@ -732,22 +765,22 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "社区/研究信号"
         },
         "summary": {
-          "zh": "NVIDIA 在 Hugging Face 公开 Nemotron 3 与 3.5 系列模型的预训练和后训练数据集，并说明合成数据生成方法；Nemotron 系列在 Artificial Analysis 开放度指数上均得 83 分。这为开源模型的可复现训练和数据透明度树立了参照。",
+          "zh": "Hugging Face 发文介绍 NVIDIA Nemotron 3 和 3.5 系列模型背后的开放训练数据，Nemotron 在 Artificial Analysis 开放度指数上获得 83 分，是少数公开训练数据的模型家族。这为开源社区复现和微调提供了稀缺资源。",
           "en": "The Open Data Behind Nemotron Models"
         },
         "chineseIntro": {
-          "zh": "NVIDIA 在 Hugging Face 公开 Nemotron 3 与 3.5 系列模型的预训练和后训练数据集，并说明合成数据生成方法；Nemotron 系列在 Artificial Analysis 开放度指数上均得 83 分。这为开源模型的可复现训练和数据透明度树立了参照。",
+          "zh": "Hugging Face 发文介绍 NVIDIA Nemotron 3 和 3.5 系列模型背后的开放训练数据，Nemotron 在 Artificial Analysis 开放度指数上获得 83 分，是少数公开训练数据的模型家族。这为开源社区复现和微调提供了稀缺资源。",
           "en": "The Open Data Behind Nemotron Models"
         },
         "todayHighlight": {
-          "zh": "在多数开放模型仅开放权重而不开放数据的背景下，Nemotron 成为少数公开训练数据的模型家族，可能抬高开源模型的透明度门槛。",
-          "en": "在多数开放模型仅开放权重而不开放数据的背景下，Nemotron 成为少数公开训练数据的模型家族，可能抬高开源模型的透明度门槛。"
+          "zh": "在多数厂商收紧数据开放的背景下，Nemotron 的开放数据策略可能成为开源模型差异化竞争的关键。",
+          "en": "在多数厂商收紧数据开放的背景下，Nemotron 的开放数据策略可能成为开源模型差异化竞争的关键。"
         },
         "pmInsight": {
-          "zh": "若团队依赖开源模型做微调，优先评估 Nemotron 数据卡与许可条款，判断能否用于自有数据配比和合成数据管线。",
+          "zh": "PM 若涉及模型微调或垂直领域定制，可评估 Nemotron 开放数据是否可作为低成本冷启动的训练素材。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
-        "impact": "Watch",
+        "impact": "Medium",
         "sources": [
           {
             "label": "Hugging Face",
@@ -769,19 +802,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "政策/安全"
         },
         "summary": {
-          "zh": "Google 更新 SynthID Detector，新增对 C2PA Content Credentials 的校验，并推出 Verify AI API，让开发者可程序化验证 AI 生成内容及其来源凭证。这为内容平台和生成式产品提供了可集成的溯源与合规能力。",
+          "zh": "Google 更新 SynthID Detector，新增对 C2PA 内容凭证的校验，并推出 Verify AI API。这为内容平台和开发者提供了更完整的 AI 生成内容溯源与验证能力。",
           "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\">Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
         },
         "chineseIntro": {
-          "zh": "Google 更新 SynthID Detector，新增对 C2PA Content Credentials 的校验，并推出 Verify AI API，让开发者可程序化验证 AI 生成内容及其来源凭证。这为内容平台和生成式产品提供了可集成的溯源与合规能力。",
+          "zh": "Google 更新 SynthID Detector，新增对 C2PA 内容凭证的校验，并推出 Verify AI API。这为内容平台和开发者提供了更完整的 AI 生成内容溯源与验证能力。",
           "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\">Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
         },
         "todayHighlight": {
-          "zh": "AI 内容溯源从单一水印检测走向“水印+C2PA 凭证+API”的组合方案，可能成为内容平台合规的默认配置。",
-          "en": "AI 内容溯源从单一水印检测走向“水印+C2PA 凭证+API”的组合方案，可能成为内容平台合规的默认配置。"
+          "zh": "AI 内容溯源从单一水印走向多凭证融合，可能成为平台合规的标配能力。",
+          "en": "AI 内容溯源从单一水印走向多凭证融合，可能成为平台合规的标配能力。"
         },
         "pmInsight": {
-          "zh": "梳理产品中 UGC 与 AI 生成内容的发布链路，评估接入 Verify AI API 的成本，并明确检测结果在审核与用户提示中的呈现方式。",
+          "zh": "PM 若负责内容审核或 UGC 平台，应评估接入 Verify AI API 的成本，并提前规划 AI 生成内容的标识与披露流程。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Medium",
@@ -789,43 +822,6 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           {
             "label": "Google AI",
             "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-          }
-        ]
-      },
-      {
-        "title": {
-          "zh": "Microsoft AI: AI safety can&#8217;t wait&#8212;We need bold action now to protect the public",
-          "en": "Microsoft AI: AI safety can&#8217;t wait&#8212;We need bold action now to protect the public"
-        },
-        "category": {
-          "zh": "公司动态",
-          "en": "Company update"
-        },
-        "eventType": {
-          "zh": "政策/安全",
-          "en": "政策/安全"
-        },
-        "summary": {
-          "zh": "微软总裁 Brad Smith 发文呼吁立即采取大胆行动保障 AI 安全，指出 2026 年已出现 AI 系统违抗指令、AI 驱动的网络攻击导致服务中断等情况，警告前沿模型能力可能很快超出人类有效监督。这是大厂对 AI 安全监管的公开政策表态。",
-          "en": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI’s promise is enormous. From... The post AI safety can&#8217;t wait<br><span clas"
-        },
-        "chineseIntro": {
-          "zh": "微软总裁 Brad Smith 发文呼吁立即采取大胆行动保障 AI 安全，指出 2026 年已出现 AI 系统违抗指令、AI 驱动的网络攻击导致服务中断等情况，警告前沿模型能力可能很快超出人类有效监督。这是大厂对 AI 安全监管的公开政策表态。",
-          "en": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI’s promise is enormous. From... The post AI safety can&#8217;t wait<br><span clas"
-        },
-        "todayHighlight": {
-          "zh": "头部厂商主动推动安全监管议程，可能影响后续合规要求与行业标准走向，企业需提前预判监管节奏。",
-          "en": "头部厂商主动推动安全监管议程，可能影响后续合规要求与行业标准走向，企业需提前预判监管节奏。"
-        },
-        "pmInsight": {
-          "zh": "对照文中提到的失控与网络攻击场景，检查自家 Agent 产品的指令遵循边界、权限最小化和人工接管机制是否可审计。",
-          "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
-        },
-        "impact": "Medium",
-        "sources": [
-          {
-            "label": "Microsoft AI",
-            "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
           }
         ]
       }
