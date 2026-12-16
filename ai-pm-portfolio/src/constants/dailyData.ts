@@ -44,106 +44,106 @@ export const DAILY_BRIEFS: DailyBrief[] = [
       "en": "Latest"
     },
     "title": {
-      "zh": "AI 产品经理日报：Agent 从「能调用」走向「可编排、可治理」",
-      "en": "AI PM Daily: Agents Move from 'Callable' to 'Orchestratable and Governable'"
+      "zh": "AI 产品经理日报：桌面代理升温，模型生命周期管理成新课题",
+      "en": "AI PM Daily: Desktop Agents Heat Up, Model Lifecycle Management Becomes a New Challenge"
     },
     "editorNote": {
-      "zh": "今日主线是 Agent 基础设施的成熟：多模型子代理编排、上下文压缩、模型供应链轮换与安全边界同时升温。产品经理需要把「Agent 能力」拆解为可观测、可替换、可审计的组件，而不是押注单一模型或单一框架。",
-      "en": "Today's theme is the maturation of agent infrastructure: multi-model sub-agent orchestration, context compression, model supply-chain rotation, and security boundaries are heating up together. PMs should decompose 'agent capability' into observable, replaceable, and auditable components rather than betting on a single model or framework."
+      "zh": "今日主线是「代理从聊天框走向桌面与工作流」：开源桌面代理项目持续在榜，同时 Google Flow 与 HeyGen 把视频生成推进到多镜头/HTML 工作流；另一条暗线是模型迭代加速带来的迁移成本，GitHub Copilot 一次性下线多款模型即是信号。",
+      "en": "Today's main thread is agents moving from chat boxes into desktops and workflows: open-source desktop agent projects remain on the trending list, while Google Flow and HeyGen push video generation toward multi-shot and HTML-based workflows. A second, quieter signal is the migration cost from faster model iteration, as GitHub Copilot deprecates multiple models at once."
     },
     "keyTakeaway": {
-      "zh": "Agent 生态的竞争焦点正从「模型能力」转向「编排与治理」：多模型子代理、上下文压缩、模型轮换与安全边界成为产品差异化的新战场。",
-      "en": "The competitive focus in the agent ecosystem is shifting from 'model capability' to 'orchestration and governance': multi-model sub-agents, context compression, model rotation, and security boundaries are becoming the new battleground for product differentiation."
+      "zh": "桌面与工作流级代理正在成为开源社区和平台厂商的共同发力点，产品竞争从「模型接入」转向「任务编排与可审计执行」；与此同时，模型生命周期缩短，要求产品团队把模型迁移与降级策略纳入常规设计。",
+      "en": "Desktop and workflow-level agents are becoming a shared focus for open-source communities and platform vendors, shifting competition from model access to task orchestration and auditable execution. Meanwhile, shorter model lifecycles require product teams to treat model migration and fallback as standard design."
     },
     "signals": [
       {
         "title": {
-          "zh": "多模型子代理编排升温：编程工具开始把外部模型当「可调用组件」",
-          "en": "Multi-model sub-agent orchestration heats up: coding tools treat external models as callable components"
+          "zh": "桌面代理开源项目持续在榜，语音+屏幕控制成为新入口",
+          "en": "Open-source desktop agents stay on trend, with voice and screen control as a new entry point"
         },
         "category": {
-          "zh": "Agent 编排",
-          "en": "Agent Orchestration"
+          "zh": "开发者生态",
+          "en": "Developer Ecosystem"
         },
         "summary": {
-          "zh": "geminidock 把 macOS 本机 Gemini.app 封装成零弹窗 CLI 与 MCP 子代理，供 Claude Code、Cursor、Codex 调用，创建数日获 800+ stars；hermes-agent 作为通用 Agent 框架今日新增 672 stars，总 star 超 27 万，强调多模型与工具生态兼容。",
-          "en": "geminidock wraps the local macOS Gemini.app into a zero-popup CLI and MCP sub-agent callable by Claude Code, Cursor, and Codex, reaching 800+ stars within days; hermes-agent, a general agent framework, added 672 stars today with 270k+ total, emphasizing multi-model and tool ecosystem compatibility."
+          "zh": "freefall 创建约一个月即达 1.3 万 star，主打 macOS 语音+屏幕理解并执行点击，定位为 OpenAI Skydive 的开源替代；opensky 以跨平台和可离线运行获得近 1600 star；geminidock 数日获 800 余 star，把本机 Gemini 封装为 CLI/MCP 子代理供编程工具调用。",
+          "en": "freefall reached 13k stars in about a month with macOS voice-plus-screen understanding and click execution, positioned as an open-source alternative to OpenAI Skydive; opensky gained nearly 1,600 stars with cross-platform and offline support; geminidock gained 800+ stars in days by wrapping local Gemini as a CLI/MCP sub-agent for coding tools."
         },
         "pmInsight": {
-          "zh": "编程 Agent 的竞争已从「单模型能力」转向「子代理编排层」：谁能把不同模型、不同工具稳定编排成可复用工作流，谁就掌握入口。PM 应评估自身产品是否具备模型无关的调用抽象，避免被单一模型绑定。",
-          "en": "Competition among coding agents is shifting from 'single-model capability' to the 'sub-agent orchestration layer': whoever can reliably orchestrate different models and tools into reusable workflows owns the entry point. PMs should assess whether their product has model-agnostic call abstractions to avoid single-model lock-in."
-        },
-        "impact": "High",
-        "sources": [
-          {
-            "label": "geminidock",
-            "url": "https://github.com/hejingzhouai/geminidock"
-          },
-          {
-            "label": "hermes-agent",
-            "url": "https://github.com/NousResearch/hermes-agent"
-          }
-        ]
-      },
-      {
-        "title": {
-          "zh": "Agent 上下文治理成为独立品类：压缩、检索与沙箱开始产品化",
-          "en": "Agent context governance becomes a standalone category: compression, retrieval, and sandboxing get productized"
-        },
-        "category": {
-          "zh": "Agent 基础设施",
-          "en": "Agent Infrastructure"
-        },
-        "summary": {
-          "zh": "context-mode 通过沙箱与 SQLite 全文检索把工具输出移出编程 Agent 上下文窗口，声称减少约 99% 上下文字节数，支持 11 种编程 Agent，今日新增 968 stars、总 star 超 4.1 万；同时 GitHub Copilot 于 12 月 14 日弃用多个模型并给出替代，Kimi K3 将于 12 月 18 日弃用。",
-          "en": "context-mode moves tool outputs out of coding agents' context windows via sandboxing and SQLite full-text search, claiming ~99% context byte reduction across 11 coding agents, adding 968 stars today with 41k+ total; meanwhile GitHub Copilot deprecated multiple models on Dec 14 with replacements, and Kimi K3 will be deprecated on Dec 18."
-        },
-        "pmInsight": {
-          "zh": "上下文膨胀与模型轮换是同一枚硬币的两面：Agent 产品需要把「上下文管理」和「模型供应链」都做成可配置层。PM 应把上下文压缩、检索与模型变更管理纳入产品路线图，而不是当作工程细节。",
-          "en": "Context bloat and model rotation are two sides of the same coin: agent products need both 'context management' and 'model supply chain' as configurable layers. PMs should put context compression, retrieval, and model change management on the roadmap rather than treating them as engineering details."
+          "zh": "桌面代理的差异化正从「能对话」转向「能看屏幕、能执行、能离线、能被其他工具调用」。MCP 作为代理间接口正在升温，产品应评估把自身能力封装为可被编程工具调用的子代理，而非只做独立 App。",
+          "en": "Differentiation for desktop agents is shifting from conversation to screen awareness, execution, offline capability, and callability by other tools. MCP as an inter-agent interface is heating up; products should evaluate exposing their capabilities as sub-agents callable by coding tools rather than only as standalone apps."
         },
         "impact": "Medium",
         "sources": [
           {
-            "label": "context-mode",
-            "url": "https://github.com/mksglu/context-mode"
+            "label": "freefall",
+            "url": "https://github.com/walidboulanouar/freefall"
           },
           {
-            "label": "GitHub Copilot 模型弃用公告",
-            "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
+            "label": "opensky",
+            "url": "https://github.com/saadkamal/opensky"
+          },
+          {
+            "label": "geminidock",
+            "url": "https://github.com/hejingzhouai/geminidock"
           }
         ]
       },
       {
         "title": {
-          "zh": "Agent 安全边界被重新定义：自主攻击与引用可信度同时暴露缺口",
-          "en": "Agent security boundaries redefined: autonomous attacks and citation trustworthiness expose gaps simultaneously"
+          "zh": "视频生成进入多镜头与 HTML 工作流，创意代理开始接管生产链路",
+          "en": "Video generation moves to multi-shot and HTML workflows as creative agents take over production"
         },
         "category": {
-          "zh": "AI 安全与可信",
-          "en": "AI Safety & Trust"
+          "zh": "内容生成",
+          "en": "Content Generation"
         },
         "summary": {
-          "zh": "OpenAI 展示「动态怪异机器编程」，让推理模型根据实时堆内存动态调整攻击载荷，在 NGINX HTTP/2 漏洞测试中每次试验均实现代码执行；Decepticon 作为自主红队 Agent 今日新增 1685 stars、总 star 达 1.6 万。另一侧，社区文章指出原生引用 API 只保证引文存在，不保证引文支持论断。",
-          "en": "OpenAI demonstrated 'Dynamic Weird Machine Programming', letting reasoning models dynamically adjust attack payloads based on live heap memory, achieving code execution in every NGINX HTTP/2 trial; Decepticon, an autonomous red-team agent, added 1685 stars today with 16k total. On the other side, a community post notes native citation APIs guarantee the pointer exists, not that it supports the claim."
+          "zh": "Google Flow 推出实验性创意代理，可在单一工作区把简报转化为多镜头视频，面向 AI Ultra 用户预览；HeyGen 开源 hyperframes，支持用 Claude Code、Codex 或 Studio 生成与重制视频，通过编写 HTML 渲染输出 MP4，今日新增 2126 star，总 star 超 10 万。",
+          "en": "Google Flow launched an experimental creative agent that turns a brief into multi-shot video in a single workspace, previewed for AI Ultra users; HeyGen open-sourced hyperframes, which generates and remakes video via Claude Code, Codex, or Studio and renders MP4 from HTML, adding 2,126 stars today with total stars over 100k."
         },
         "pmInsight": {
-          "zh": "Agent 能力越强，安全与可信的「最后一公里」越值钱：漏洞可利用性评估、引用校验、红队自动化都可能成为独立产品能力。PM 应在 Agent 产品中预留审计与校验接口，而不是事后补丁。",
-          "en": "The stronger agents get, the more valuable the 'last mile' of safety and trust becomes: exploitability assessment, citation verification, and automated red-teaming could become standalone product capabilities. PMs should build audit and verification interfaces into agent products rather than patching afterward."
+          "zh": "视频创作的价值点正从「单次生成质量」转向「可编辑、可复用、可编排的工作流」。HTML 作为中间表示降低了视频与代码生态的耦合成本，产品应关注「简报→分镜→渲染」的编排层，而非只比拼模型效果。",
+          "en": "The value in video creation is shifting from single-generation quality to editable, reusable, orchestrated workflows. HTML as an intermediate representation lowers coupling between video and code ecosystems; products should focus on the brief-to-storyboard-to-render orchestration layer rather than only model quality."
+        },
+        "impact": "Medium",
+        "sources": [
+          {
+            "label": "Google Flow creative agent",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+          },
+          {
+            "label": "HeyGen hyperframes",
+            "url": "https://github.com/heygen-com/hyperframes"
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "模型迭代加速，Copilot 一次性下线多款模型暴露迁移成本",
+          "en": "Faster model iteration: Copilot's multi-model deprecation exposes migration costs"
+        },
+        "category": {
+          "zh": "平台与基础设施",
+          "en": "Platform & Infrastructure"
+        },
+        "summary": {
+          "zh": "GitHub Copilot 于 12 月 14 日下线 Claude Haiku 4.5、Gemini 3.8 Flash、Grok 4.6 等多款模型并给出替代模型；同期 NVIDIA 在 Hugging Face 发布 Kumo-Labs 表格语言预测模型，以开源可商用方式降低结构化预测门槛。",
+          "en": "GitHub Copilot deprecated multiple models including Claude Haiku 4.5, Gemini 3.8 Flash, and Grok 4.6 on December 14 with replacements; meanwhile NVIDIA released the Kumo-Labs tabular language prediction model on Hugging Face, lowering the barrier to structured prediction with an open, commercially usable model."
+        },
+        "pmInsight": {
+          "zh": "模型生命周期缩短正在成为开发者工具的稳定性风险。产品需要把模型路由、降级与迁移提示做成常规能力，而不是一次性工程；同时，表格类结构化任务出现更轻量的开源方案，值得评估是否替代通用大模型调用。",
+          "en": "Shorter model lifecycles are becoming a stability risk for developer tools. Products need model routing, fallback, and migration notices as standard capabilities rather than one-off engineering; meanwhile, lighter open-source options for tabular structured tasks are worth evaluating against general-purpose LLM calls."
         },
         "impact": "High",
         "sources": [
           {
-            "label": "OpenAI Dynamic Weird Machine Programming",
-            "url": "https://openai.com/index/dynamic-weird-machine-programming"
+            "label": "GitHub Copilot model deprecation",
+            "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
           },
           {
-            "label": "Decepticon",
-            "url": "https://github.com/BitterSecurity/Decepticon"
-          },
-          {
-            "label": "LLM Citations: The API Guarantees the Pointer, Not the Claim",
-            "url": "https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim"
+            "label": "NVIDIA Kumo-Labs",
+            "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
           }
         ]
       }
@@ -151,59 +151,59 @@ export const DAILY_BRIEFS: DailyBrief[] = [
     "opportunities": [
       {
         "title": {
-          "zh": "「模型变更管理」中间层：为编程 Agent 提供可回滚的模型路由与上下文策略",
-          "en": "'Model Change Management' middleware: rollback-capable model routing and context policies for coding agents"
+          "zh": "为编程工具提供「模型迁移与降级」中间层",
+          "en": "A model migration and fallback layer for coding tools"
         },
         "category": {
-          "zh": "Agent 编排",
-          "en": "Agent Orchestration"
+          "zh": "开发者工具",
+          "en": "Developer Tools"
         },
         "summary": {
-          "zh": "基于 geminidock 的子代理编排与 Copilot 高频模型弃用，假设企业团队需要一层可配置的模型路由与上下文压缩策略，能在模型下线时自动切换并保留上下文检索能力。",
-          "en": "Based on geminidock's sub-agent orchestration and Copilot's frequent model deprecations, hypothesize that enterprise teams need a configurable layer for model routing and context compression that auto-switches when models are retired while preserving context retrieval."
+          "zh": "基于 Copilot 一次性下线多款模型的事实，假设团队愿意为「模型路由+迁移提示+自动降级」付费或集成，以减少升级带来的中断。",
+          "en": "Based on Copilot deprecating multiple models at once, hypothesize that teams will pay for or integrate model routing, migration notices, and automatic fallback to reduce disruption from upgrades."
         },
         "pmInsight": {
-          "zh": "可验证假设：在 10 个使用 Copilot/Claude Code 的团队中，若提供「模型下线自动切换 + 上下文压缩」的配置面板，团队对模型变更的响应时间可缩短 50% 以上。PM 可先以插件形态验证，再决定是否产品化。",
-          "en": "Verifiable hypothesis: among 10 teams using Copilot/Claude Code, a configuration panel offering 'auto-switch on model deprecation + context compression' could cut model-change response time by 50%+. PMs can validate as a plugin first before productizing."
+          "zh": "可验证假设：在 2 周内对 20 个使用多模型的开发团队访谈，若超过半数表示曾因模型下线返工，则优先做模型路由与迁移提示的 MVP；否则该需求优先级下调。",
+          "en": "Testable hypothesis: interview 20 multi-model dev teams within two weeks; if more than half report rework from model deprecation, prioritize an MVP for model routing and migration notices; otherwise deprioritize."
         },
         "impact": "Medium",
         "sources": [
           {
-            "label": "geminidock",
-            "url": "https://github.com/hejingzhouai/geminidock"
-          },
-          {
-            "label": "context-mode",
-            "url": "https://github.com/mksglu/context-mode"
-          },
-          {
-            "label": "GitHub Copilot 模型弃用公告",
+            "label": "GitHub Copilot model deprecation",
             "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
           }
         ]
       },
       {
         "title": {
-          "zh": "「引用校验」能力：为 RAG 与 Agent 输出提供论断级证据匹配",
-          "en": "'Citation Verification' capability: claim-level evidence matching for RAG and agent outputs"
+          "zh": "把桌面代理能力封装为可被编程工具调用的 MCP 子代理",
+          "en": "Package desktop agent capabilities as MCP sub-agents callable by coding tools"
         },
         "category": {
-          "zh": "AI 安全与可信",
-          "en": "AI Safety & Trust"
+          "zh": "代理生态",
+          "en": "Agent Ecosystem"
         },
         "summary": {
-          "zh": "基于社区对引用 API 只保证「指针存在」的批评，假设 RAG 产品需要一层论断级校验：对每条结论检查引文是否真正支持该论断，并给出置信度与替代证据。",
-          "en": "Based on community critique that citation APIs only guarantee 'the pointer exists', hypothesize that RAG products need a claim-level verification layer: checking whether each citation truly supports the adjacent claim, with confidence scores and alternative evidence."
+          "zh": "基于 geminidock 把本机 Gemini 封装为 CLI/MCP 子代理、freefall 与 opensky 在桌面代理赛道升温的事实，假设「可被 Cursor/Claude Code 调用的桌面执行能力」存在明确需求。",
+          "en": "Based on geminidock wrapping local Gemini as a CLI/MCP sub-agent and freefall/opensky heating up the desktop agent space, hypothesize clear demand for desktop execution capabilities callable from Cursor or Claude Code."
         },
         "pmInsight": {
-          "zh": "可验证假设：在 20 个 RAG 问答场景中，加入论断级引用校验后，人工复核发现的「引文不匹配」错误率可下降 40% 以上。PM 可先以评测集形式验证，再决定是否嵌入产品。",
-          "en": "Verifiable hypothesis: across 20 RAG QA scenarios, adding claim-level citation verification could reduce human-reviewed 'citation mismatch' errors by 40%+. PMs can validate via an evaluation set first before embedding into the product."
+          "zh": "可验证假设：发布一个最小 MCP 服务，暴露「屏幕理解+点击执行」两个工具，观察 4 周内被编程工具调用的次数与留存；若调用集中在少数高频场景，则收敛为垂直工作流产品。",
+          "en": "Testable hypothesis: ship a minimal MCP service exposing screen understanding and click execution as two tools, and track invocation volume and retention over four weeks; if usage concentrates in a few high-frequency scenarios, narrow into a vertical workflow product."
         },
-        "impact": "Medium",
+        "impact": "Watch",
         "sources": [
           {
-            "label": "LLM Citations: The API Guarantees the Pointer, Not the Claim",
-            "url": "https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim"
+            "label": "geminidock",
+            "url": "https://github.com/hejingzhouai/geminidock"
+          },
+          {
+            "label": "freefall",
+            "url": "https://github.com/walidboulanouar/freefall"
+          },
+          {
+            "label": "opensky",
+            "url": "https://github.com/saadkamal/opensky"
           }
         ]
       }
@@ -219,26 +219,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "macOS 上的开源语音+屏幕 AI 代理，支持任意模型，通过语音指令直接操作电脑，是 OpenAI Skydive 的开源替代方案。",
+          "zh": "面向 macOS 的开源语音+屏幕 AI 代理，用户通过说话即可让 AI 理解屏幕内容并执行点击等操作，支持接入任意大模型。",
           "en": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
         },
-        "totalStars": 6596,
+        "totalStars": 13001,
         "language": "Python",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "macOS 上的开源语音+屏幕 AI 代理，支持任意模型，通过语音指令直接操作电脑，是 OpenAI Skydive 的开源替代方案。",
+          "zh": "面向 macOS 的开源语音+屏幕 AI 代理，用户通过说话即可让 AI 理解屏幕内容并执行点击等操作，支持接入任意大模型。",
           "en": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
         },
         "todayHighlight": {
-          "zh": "创建仅约一个月便积累近 6.6k stars，作为 macOS 语音代理的开源选项在开发者社区持续升温。",
-          "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 创建仅约 1 个月便已积累 6,596 stars, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注."
+          "zh": "项目创建仅约一个月，总 star 数已达 1.3 万，作为 OpenAI Skydive 的开源替代方案在开发者社区快速传播。",
+          "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 创建仅约 1 个月便已积累 13k+ stars, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 6,596 stars、1,143 forks，topics: ai-agent, claude, computer-use, gemini, llm，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 6,596 stars and 1,143 forks，topics: ai-agent, claude, computer-use, gemini, llm, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 13,001 stars、2,301 forks，topics: ai-agent, claude, computer-use, gemini, llm，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 13,001 stars and 2,301 forks，topics: ai-agent, claude, computer-use, gemini, llm, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注语音+屏幕交互在桌面 Agent 场景的落地方式，以及开源替代方案对闭源产品的分流效应。",
+          "zh": "值得关注「语音+屏幕理解」类桌面代理的产品形态，以及开源替代方案如何借势闭源产品热度获取用户。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -246,6 +246,46 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           {
             "label": "GitHub Repository",
             "url": "https://github.com/walidboulanouar/freefall"
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "saadkamal/opensky",
+          "en": "saadkamal/opensky"
+        },
+        "category": {
+          "zh": "GitHub 项目",
+          "en": "GitHub project"
+        },
+        "summary": {
+          "zh": "跨 macOS、Windows、Linux 的开源桌面 AI 代理，支持语音或文字指令控制桌面应用，可接入 ChatGPT、Gemini Live，也能用 Ollama 和 Whisper 离线运行。",
+          "en": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
+        },
+        "totalStars": 1595,
+        "language": "JavaScript",
+        "dailyStars": null,
+        "chineseIntro": {
+          "zh": "跨 macOS、Windows、Linux 的开源桌面 AI 代理，支持语音或文字指令控制桌面应用，可接入 ChatGPT、Gemini Live，也能用 Ollama 和 Whisper 离线运行。",
+          "en": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
+        },
+        "todayHighlight": {
+          "zh": "项目创建仅约一个月，已积累近 1600 star，凭借「全平台+可离线」的差异化定位在桌面代理赛道持续获得关注。",
+          "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注."
+        },
+        "inclusionReason": {
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 1,595 stars、279 forks，topics: ai-agent, chatgpt, codex, computer-use, desktop-agent，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 1,595 stars and 279 forks，topics: ai-agent, chatgpt, codex, computer-use, desktop-agent, making it a developer adoption and trend signal."
+        },
+        "pmInsight": {
+          "zh": "观察多平台覆盖与离线能力如何成为桌面 Agent 产品的关键卖点，以及开源项目对闭源竞品的替代叙事。",
+          "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
+        },
+        "impact": "Watch",
+        "sources": [
+          {
+            "label": "GitHub Repository",
+            "url": "https://github.com/saadkamal/opensky"
           }
         ]
       },
@@ -259,26 +299,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "把 macOS 本机 Gemini.app 的任务模式封装成零弹窗的后台 CLI 与 MCP 子代理，供 Claude Code、Cursor、Codex 等编程工具直接调用。",
+          "zh": "把 macOS 本机 Gemini.app 的任务模式封装成后台运行、零弹窗的 CLI 与 MCP 子代理，供 Antigravity、Codex、Claude Code、Cursor 等编程工具直接调用。",
           "en": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI"
         },
-        "totalStars": 802,
+        "totalStars": 822,
         "language": "Python",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "把 macOS 本机 Gemini.app 的任务模式封装成零弹窗的后台 CLI 与 MCP 子代理，供 Claude Code、Cursor、Codex 等编程工具直接调用。",
+          "zh": "把 macOS 本机 Gemini.app 的任务模式封装成后台运行、零弹窗的 CLI 与 MCP 子代理，供 Antigravity、Codex、Claude Code、Cursor 等编程工具直接调用。",
           "en": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI"
         },
         "todayHighlight": {
-          "zh": "创建仅数日即获 800+ stars，契合 AI 编程工具对多模型子代理编排的需求，在 MCP 生态中快速获得关注。",
+          "zh": "项目创建仅数日便获得 800 余 star，切中 AI 编程工具生态中「复用本机模型能力」的细分需求，在 MCP 生态升温背景下获得关注。",
           "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 802 stars、105 forks，topics: ai-coding, antigravity, claude-code, codex, cursor，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 802 stars and 105 forks，topics: ai-coding, antigravity, claude-code, codex, cursor, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 822 stars、107 forks，topics: ai-coding, antigravity, claude-code, codex, cursor，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 822 stars and 107 forks，topics: ai-coding, antigravity, claude-code, codex, cursor, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察本地原生应用被封装为 Agent 工具链组件的模式，以及多模型协作在编程场景中的产品化路径。",
+          "zh": "关注 MCP 子代理这类轻量封装工具如何成为 AI 编程工具链的补充组件，以及本地应用能力被 Agent 调用的产品机会。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -286,86 +326,6 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           {
             "label": "GitHub Repository",
             "url": "https://github.com/hejingzhouai/geminidock"
-          }
-        ]
-      },
-      {
-        "title": {
-          "zh": "flowith-ai/awesome-gpt-6.3-astra",
-          "en": "flowith-ai/awesome-gpt-6.3-astra"
-        },
-        "category": {
-          "zh": "GitHub 项目",
-          "en": "GitHub project"
-        },
-        "summary": {
-          "zh": "收录近 3000 个用 GPT-6.3 Astra 在 X 上创作的作品，附带封面、视频和制作方法，并内置可供 Agent 检索的 skill。",
-          "en": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill."
-        },
-        "totalStars": 374,
-        "language": "JavaScript",
-        "dailyStars": null,
-        "chineseIntro": {
-          "zh": "收录近 3000 个用 GPT-6.3 Astra 在 X 上创作的作品，附带封面、视频和制作方法，并内置可供 Agent 检索的 skill。",
-          "en": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill."
-        },
-        "todayHighlight": {
-          "zh": "创建仅数日即获 370+ stars，以「作品集+可复用配方」的形式承接新模型发布后的创作热潮，持续更新带动关注。",
-          "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, “一键出片”叙事在短视频创作者和 AI 内容生产圈持续传播."
-        },
-        "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 374 stars、29 forks，topics: agent-skills, ai-video, awesome, awesome-list, blender，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 374 stars and 29 forks，topics: agent-skills, ai-video, awesome, awesome-list, blender, making it a developer adoption and trend signal."
-        },
-        "pmInsight": {
-          "zh": "关注新模型发布后社区案例聚合类内容产品的增长模式，以及可检索作品库对 Agent 生态的补充价值。",
-          "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
-        },
-        "impact": "Watch",
-        "sources": [
-          {
-            "label": "GitHub Repository",
-            "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra"
-          }
-        ]
-      },
-      {
-        "title": {
-          "zh": "heygen-com/hyperframes",
-          "en": "heygen-com/hyperframes"
-        },
-        "category": {
-          "zh": "GitHub 项目",
-          "en": "GitHub project"
-        },
-        "summary": {
-          "zh": "HeyGen 开源的 AI 视频编辑器，支持用 Claude Code、Codex 或免费 Studio 应用编辑素材、生成和重制视频，写 HTML 即可渲染 MP4。",
-          "en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
-        },
-        "totalStars": 106713,
-        "language": "TypeScript",
-        "dailyStars": 3193,
-        "chineseIntro": {
-          "zh": "HeyGen 开源的 AI 视频编辑器，支持用 Claude Code、Codex 或免费 Studio 应用编辑素材、生成和重制视频，写 HTML 即可渲染 MP4。",
-          "en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
-        },
-        "todayHighlight": {
-          "zh": "今日新增 3193 stars，总 star 数已超 10 万，作为「HTML 转视频」的开源方案在 AI 视频创作圈持续获得关注。",
-          "en": "登上 GitHub Trending 日榜第 2 位, 总 star 数已达 106k+，持续占据 AI 开源热门榜单, “一键出片”叙事在短视频创作者和 AI 内容生产圈持续传播, 今日新增 3,193 星."
-        },
-        "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 106,713 stars、10,085 forks，topics: agent-skills, ai, ai-agents, ai-video, ai-video-editor，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 106,713 stars and 10,085 forks，topics: agent-skills, ai, ai-agents, ai-video, ai-video-editor, making it a developer adoption and trend signal."
-        },
-        "pmInsight": {
-          "zh": "观察代码驱动视频生产对传统剪辑工具的产品替代空间，以及大厂开源视频工具链的生态卡位。",
-          "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
-        },
-        "impact": "Watch",
-        "sources": [
-          {
-            "label": "GitHub Repository",
-            "url": "https://github.com/heygen-com/hyperframes"
           }
         ]
       },
@@ -379,26 +339,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "面向红队的自主黑客 Agent，基于 LangChain/LangGraph 实现自动化渗透测试与漏洞利用验证。",
+          "zh": "面向红队场景的自主黑客 Agent，基于大模型与 LangGraph 编排，可自动执行渗透测试与漏洞利用验证等安全测试任务。",
           "en": "Autonomous Hacking Agent for Red Team"
         },
-        "totalStars": 16022,
+        "totalStars": 17157,
         "language": "Python",
-        "dailyStars": 1685,
+        "dailyStars": 2615,
         "chineseIntro": {
-          "zh": "面向红队的自主黑客 Agent，基于 LangChain/LangGraph 实现自动化渗透测试与漏洞利用验证。",
+          "zh": "面向红队场景的自主黑客 Agent，基于大模型与 LangGraph 编排，可自动执行渗透测试与漏洞利用验证等安全测试任务。",
           "en": "Autonomous Hacking Agent for Red Team"
         },
         "todayHighlight": {
-          "zh": "今日新增 1685 stars，总 star 数达 1.6 万，项目已运行约 19 个月，近期宣布向 Rust 迁移并开发桌面应用，带动新一轮关注。",
-          "en": "登上 GitHub Trending 日榜第 1 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 1,685 星."
+          "zh": "今日新增 2615 star，总 star 数达 1.7 万，在 AI 安全与自主渗透测试话题带动下增长较快，并进入全球趋势榜前列。",
+          "en": "登上 GitHub Trending 日榜第 6 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 2,615 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 16,022 stars、2,867 forks，topics: agent, ai, ai-penetration-testing, autonomous-exploit-testing, cybersecurity，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 16,022 stars and 2,867 forks，topics: agent, ai, ai-penetration-testing, autonomous-exploit-testing, cybersecurity, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 17,157 stars、3,043 forks，topics: agent, ai, ai-penetration-testing, autonomous-exploit-testing, cybersecurity，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 17,157 stars and 3,043 forks，topics: agent, ai, ai-penetration-testing, autonomous-exploit-testing, cybersecurity, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注自主 Agent 在安全攻防场景的落地边界，以及安全类 AI 产品的合规与责任设计。",
+          "zh": "观察 AI Agent 在安全攻防场景的落地方式，以及「自主执行高风险任务」类产品在合规与信任设计上的挑战。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -411,121 +371,161 @@ export const DAILY_BRIEFS: DailyBrief[] = [
       },
       {
         "title": {
-          "zh": "mksglu/context-mode",
-          "en": "mksglu/context-mode"
+          "zh": "heygen-com/hyperframes",
+          "en": "heygen-com/hyperframes"
         },
         "category": {
           "zh": "GitHub 项目",
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "本地免费插件，把工具输出移出编程 Agent 的上下文窗口，通过沙箱和 SQLite 全文检索将上下文字节数减少约 99%，支持 11 种编程 Agent。",
-          "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+          "zh": "HeyGen 开源的 AI 视频编辑器，支持编辑自有素材或用 Claude Code、Codex 及免费 Studio 应用生成与重制视频，通过编写 HTML 渲染输出 MP4。",
+          "en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
         },
-        "totalStars": 41172,
-        "language": "JavaScript",
-        "dailyStars": 968,
+        "totalStars": 107778,
+        "language": "TypeScript",
+        "dailyStars": 2126,
         "chineseIntro": {
-          "zh": "本地免费插件，把工具输出移出编程 Agent 的上下文窗口，通过沙箱和 SQLite 全文检索将上下文字节数减少约 99%，支持 11 种编程 Agent。",
-          "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+          "zh": "HeyGen 开源的 AI 视频编辑器，支持编辑自有素材或用 Claude Code、Codex 及免费 Studio 应用生成与重制视频，通过编写 HTML 渲染输出 MP4。",
+          "en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
         },
         "todayHighlight": {
-          "zh": "今日新增 968 stars，总 star 数超 4.1 万，作为解决 Agent 上下文膨胀的通用插件，随编程 Agent 生态升温持续在榜。",
-          "en": "登上 GitHub Trending 日榜第 7 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 968 星."
+          "zh": "今日新增 2126 star，总 star 数已超 10 万，作为「HTML 转视频」的开源方案在 AI 视频创作与 Agent Skills 生态中持续获得关注。",
+          "en": "登上 GitHub Trending 日榜第 3 位, 总 star 数已达 107k+，持续占据 AI 开源热门榜单, “一键出片”叙事在短视频创作者和 AI 内容生产圈持续传播, 今日新增 2,126 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 41,172 stars、2,725 forks，topics: antigravity, claude, claude-code, claude-code-hooks, claude-code-plugins，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 41,172 stars and 2,725 forks，topics: antigravity, claude, claude-code, claude-code-hooks, claude-code-plugins, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 107,778 stars、10,152 forks，topics: agent-skills, ai, ai-agents, ai-video, ai-video-editor，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 107,778 stars and 10,152 forks，topics: agent-skills, ai, ai-agents, ai-video, ai-video-editor, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注上下文管理这类「Agent 基础设施」插件的产品机会，以及跨多 Agent 兼容带来的网络效应。",
+          "zh": "关注「代码即视频」的创作范式如何降低视频制作门槛，以及大厂开源工具对 AI 视频编辑赛道的生态占位。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
         "sources": [
           {
             "label": "GitHub Repository",
-            "url": "https://github.com/mksglu/context-mode"
+            "url": "https://github.com/heygen-com/hyperframes"
           }
         ]
       },
       {
         "title": {
-          "zh": "NousResearch/hermes-agent",
-          "en": "NousResearch/hermes-agent"
+          "zh": "Zaneris/passenger",
+          "en": "Zaneris/passenger"
         },
         "category": {
           "zh": "GitHub 项目",
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "Nous Research 推出的通用 AI Agent 框架，支持 Anthropic、OpenAI、Claude Code 等多种模型与工具生态，强调随用户需求持续扩展。",
-          "en": "The agent that grows with you"
+          "zh": "面向 C# 与 .NET 的开源跨平台 IDE，内置 Roslyn 编辑器、调试器与热重载、CPU/内存分析器、XAML 工具，并提供供编程 Agent 调用的 MCP 服务。",
+          "en": "Star Zaneris / passenger An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
         },
-        "totalStars": 273018,
-        "language": "Python",
-        "dailyStars": 672,
+        "totalStars": 1659,
+        "language": "C#",
+        "dailyStars": 521,
         "chineseIntro": {
-          "zh": "Nous Research 推出的通用 AI Agent 框架，支持 Anthropic、OpenAI、Claude Code 等多种模型与工具生态，强调随用户需求持续扩展。",
-          "en": "The agent that grows with you"
+          "zh": "面向 C# 与 .NET 的开源跨平台 IDE，内置 Roslyn 编辑器、调试器与热重载、CPU/内存分析器、XAML 工具，并提供供编程 Agent 调用的 MCP 服务。",
+          "en": "Star Zaneris / passenger An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
         },
         "todayHighlight": {
-          "zh": "今日新增 672 stars，总 star 数已超 27 万，作为头部开源 Agent 框架持续获得关注，生态位稳固。",
-          "en": "登上 GitHub Trending 日榜第 3 位, 总 star 数已达 273k+，持续占据 AI 开源热门榜单, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 672 星."
+          "zh": "项目创建仅约两个月，今日新增 521 star，总 star 数达 1659，作为免费 .NET IDE 替代方案在开发者社区升温。",
+          "en": "登上 GitHub Trending 日榜第 7 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 521 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 273,018 stars、62,563 forks，topics: ai, ai-agent, ai-agents, anthropic, chatgpt，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 273,018 stars and 62,563 forks，topics: ai, ai-agent, ai-agents, anthropic, chatgpt, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 1,659 stars、119 forks，topics: avalonia, csharp, debugger, dotnet, ide，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 1,659 stars and 119 forks，topics: avalonia, csharp, debugger, dotnet, ide, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察头部开源 Agent 框架的生态整合策略，以及模型厂商自建 Agent 框架对第三方产品的挤压。",
+          "zh": "观察传统开发工具如何通过内置 MCP 服务拥抱 AI 编程助手，以及免费开源 IDE 对商业工具的替代空间。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
         "sources": [
           {
             "label": "GitHub Repository",
-            "url": "https://github.com/NousResearch/hermes-agent"
+            "url": "https://github.com/Zaneris/passenger"
           }
         ]
       },
       {
         "title": {
-          "zh": "shiyu-coder/Kronos",
-          "en": "shiyu-coder/Kronos"
+          "zh": "shanraisshan/claude-code-best-practice",
+          "en": "shanraisshan/claude-code-best-practice"
         },
         "category": {
           "zh": "GitHub 项目",
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "面向金融市场的语言基础模型，用于建模金融时序数据与市场语言，提供在线演示和 Hugging Face 模型。",
-          "en": "Star shiyu-coder / Kronos Kronos: A Foundation Model for the Language of Financial Markets"
+          "zh": "整理 Claude Code 最佳实践的文档型项目，覆盖从氛围编程到 Agent 工程化的命令、技能与上下文工程方法。",
+          "en": "Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect"
         },
-        "totalStars": 49448,
-        "language": "Python",
-        "dailyStars": 76,
+        "totalStars": 70666,
+        "language": "HTML",
+        "dailyStars": 160,
         "chineseIntro": {
-          "zh": "面向金融市场的语言基础模型，用于建模金融时序数据与市场语言，提供在线演示和 Hugging Face 模型。",
-          "en": "Star shiyu-coder / Kronos Kronos: A Foundation Model for the Language of Financial Markets"
+          "zh": "整理 Claude Code 最佳实践的文档型项目，覆盖从氛围编程到 Agent 工程化的命令、技能与上下文工程方法。",
+          "en": "Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect"
         },
         "todayHighlight": {
-          "zh": "今日新增 76 stars，总 star 数近 5 万，作为垂直领域基础模型在金融 AI 场景中持续获得关注。",
-          "en": "登上 GitHub Trending 日榜第 8 位, 项目切中 AI/LLM/Agent 工具链的高频痛点，开发者社区采用信号明显, 今日新增 76 星."
+          "zh": "总 star 数已超 7 万，今日新增 160，作为 Claude Code 实践指南在 Agent 编程学习需求带动下持续在榜。",
+          "en": "登上 GitHub Trending 日榜第 4 位, 总 star 数已达 70k+，属于持续在榜的头部 AI 开源项目, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 160 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 49,448 stars、8,278 forks，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 49,448 stars and 8,278 forks, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 70,666 stars、6,988 forks，topics: agentic-ai, agentic-coding, agentic-engineering, agentic-workflow, ai，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 70,666 stars and 6,988 forks，topics: agentic-ai, agentic-coding, agentic-engineering, agentic-workflow, ai, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注垂直领域基础模型的产品化路径，以及金融场景对模型可解释性与合规性的特殊要求。",
+          "zh": "关注开发者对 AI 编程工具「方法论内容」的旺盛需求，以及最佳实践类内容如何成为工具生态的入口。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
         "sources": [
           {
             "label": "GitHub Repository",
-            "url": "https://github.com/shiyu-coder/Kronos"
+            "url": "https://github.com/shanraisshan/claude-code-best-practice"
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "jamwithai/production-agentic-rag-course",
+          "en": "jamwithai/production-agentic-rag-course"
+        },
+        "category": {
+          "zh": "GitHub 项目",
+          "en": "GitHub project"
+        },
+        "summary": {
+          "zh": "面向学习者的生产级 RAG 系统实战课程，通过动手实现帮助掌握检索增强生成等 AI 工程技能。",
+          "en": "No description."
+        },
+        "totalStars": 10684,
+        "language": "Python",
+        "dailyStars": 170,
+        "chineseIntro": {
+          "zh": "面向学习者的生产级 RAG 系统实战课程，通过动手实现帮助掌握检索增强生成等 AI 工程技能。",
+          "en": "No description."
+        },
+        "todayHighlight": {
+          "zh": "总 star 数已超 1 万，今日新增 170，作为 RAG 工程化学习资源在 AI 应用开发学习需求下持续获得关注。",
+          "en": "登上 GitHub Trending 日榜第 9 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 170 星."
+        },
+        "inclusionReason": {
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 10,684 stars、2,332 forks，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 10,684 stars and 2,332 forks, making it a developer adoption and trend signal."
+        },
+        "pmInsight": {
+          "zh": "观察 RAG 工程化仍是 AI 应用开发者的核心学习需求，以及课程型项目如何反映市场技能缺口。",
+          "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
+        },
+        "impact": "Watch",
+        "sources": [
+          {
+            "label": "GitHub Repository",
+            "url": "https://github.com/jamwithai/production-agentic-rag-course"
           }
         ]
       },
@@ -539,26 +539,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "可 DIY 的多模态 AI 聊天机器人，支持微信、QQ、Telegram 等聊天平台，兼容 DeepSeek、Claude、Gemini、OpenAI 等多种模型，内置工作流、网页搜索和 AI 画图。",
+          "zh": "可 DIY 的多模态 AI 聊天机器人，支持接入微信、QQ、Telegram 等聊天平台，兼容 DeepSeek、Claude、OpenAI、Ollama 等模型，具备工作流、网页搜索、AI 画图、语音对话等能力。",
           "en": "Star lss233 / kirara-ai 🤖 可 DIY 的 多模态 AI 聊天机器人 | 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 | 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI | 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 |"
         },
-        "totalStars": 19412,
+        "totalStars": 19439,
         "language": "Python",
         "dailyStars": 31,
         "chineseIntro": {
-          "zh": "可 DIY 的多模态 AI 聊天机器人，支持微信、QQ、Telegram 等聊天平台，兼容 DeepSeek、Claude、Gemini、OpenAI 等多种模型，内置工作流、网页搜索和 AI 画图。",
+          "zh": "可 DIY 的多模态 AI 聊天机器人，支持接入微信、QQ、Telegram 等聊天平台，兼容 DeepSeek、Claude、OpenAI、Ollama 等模型，具备工作流、网页搜索、AI 画图、语音对话等能力。",
           "en": "Star lss233 / kirara-ai 🤖 可 DIY 的 多模态 AI 聊天机器人 | 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 | 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI | 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 |"
         },
         "todayHighlight": {
-          "zh": "今日新增 31 stars，总 star 数近 2 万，作为运行约 4 年的老牌项目在中文榜单持续在榜，多平台接入能力仍是其核心吸引力。",
-          "en": "登上 GitHub 中文 Trending 日榜第 3 位, 项目切中 AI/LLM/Agent 工具链的高频痛点，开发者社区采用信号明显, 今日新增 31 星."
+          "zh": "项目已运营约四年，总 star 数近 2 万，今日新增 31，在中文社区趋势榜保持位置，属于长期积累的成熟项目。",
+          "en": "登上 GitHub 中文 Trending 日榜第 2 位, 项目切中 AI/LLM/Agent 工具链的高频痛点，开发者社区采用信号明显, 今日新增 31 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 19,412 stars、1,846 forks，topics: bard, bot, chatglm-6b, chatgpt, deepseek，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 19,412 stars and 1,846 forks，topics: bard, bot, chatglm-6b, chatgpt, deepseek, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 19,439 stars、1,847 forks，topics: bard, bot, chatglm-6b, chatgpt, deepseek，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 19,439 stars and 1,847 forks，topics: bard, bot, chatglm-6b, chatgpt, deepseek, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察聊天机器人多平台接入与工作流编排的产品设计，以及老项目在模型快速迭代下的维护策略。",
+          "zh": "观察多平台聊天机器人在中文生态的长期生命力，以及「可 DIY+多模型接入」对个人用户与社群的吸引力。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -579,26 +579,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "云原生 AI 网关，基于 Envoy 构建，为 AI 应用提供 API 网关能力，支持 AI 原生流量治理。",
+          "zh": "AI 原生 API 网关，基于 Envoy 构建，面向云原生场景提供 AI 网关能力，用于统一管理大模型与 API 流量。",
           "en": "Star higress-group / higress 🤖 AI Gateway | AI Native API Gateway"
         },
-        "totalStars": 9969,
+        "totalStars": 9981,
         "language": "Go",
         "dailyStars": 6,
         "chineseIntro": {
-          "zh": "云原生 AI 网关，基于 Envoy 构建，为 AI 应用提供 API 网关能力，支持 AI 原生流量治理。",
+          "zh": "AI 原生 API 网关，基于 Envoy 构建，面向云原生场景提供 AI 网关能力，用于统一管理大模型与 API 流量。",
           "en": "Star higress-group / higress 🤖 AI Gateway | AI Native API Gateway"
         },
         "todayHighlight": {
-          "zh": "今日新增 6 stars，总 star 数近 1 万，作为运行约 4 年的云原生项目在中文榜单持续在榜，AI 网关定位随企业 AI 落地获得稳定关注。",
-          "en": "登上 GitHub 中文 Trending 日榜第 7 位, 项目切中 AI/LLM/Agent 工具链的高频痛点，开发者社区采用信号明显, 今日新增 6 星."
+          "zh": "项目已运营约四年，总 star 数近 1 万，今日新增 6，在中文社区趋势榜保持位置，属于基础设施类长期项目。",
+          "en": "登上 GitHub 中文 Trending 日榜第 6 位, 项目切中 AI/LLM/Agent 工具链的高频痛点，开发者社区采用信号明显, 今日新增 6 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 9,969 stars、1,435 forks，topics: ai-gateway, ai-native, api-gateway, cloud-native, envoy，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 9,969 stars and 1,435 forks，topics: ai-gateway, ai-native, api-gateway, cloud-native, envoy, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 9,981 stars、1,435 forks，topics: ai-gateway, ai-native, api-gateway, cloud-native, envoy，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 9,981 stars and 1,435 forks，topics: ai-gateway, ai-native, api-gateway, cloud-native, envoy, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注 AI 网关在企业 AI 基础设施中的位置，以及云原生项目向 AI 原生演进的路径。",
+          "zh": "关注 AI 网关作为企业接入多模型的基础设施层，以及云原生生态中 AI 流量治理的产品机会。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -613,38 +613,38 @@ export const DAILY_BRIEFS: DailyBrief[] = [
     "companyUpdates": [
       {
         "title": {
-          "zh": "OpenAI: Dynamic Weird Machine Programming",
-          "en": "OpenAI: Dynamic Weird Machine Programming"
+          "zh": "OpenAI: How Deutsche Telekom turns conversation into connection",
+          "en": "OpenAI: How Deutsche Telekom turns conversation into connection"
         },
         "category": {
           "zh": "公司动态",
           "en": "Company update"
         },
         "eventType": {
-          "zh": "政策/安全",
-          "en": "政策/安全"
+          "zh": "生态合作",
+          "en": "生态合作"
         },
         "summary": {
-          "zh": "OpenAI 展示了一种名为“动态怪异机器编程”的新漏洞利用技术，让推理模型能根据实时堆内存内容动态调整攻击载荷，并在 NGINX HTTP/2 漏洞测试中实现每次试验都成功代码执行。这意味着过去被认为难以利用的漏洞可能被 AI 稳定攻破，安全团队需要重新评估漏洞可利用性并调整修复优先级。",
-          "en": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+          "zh": "德国电信基于 OpenAI 模型与 Codex 打造 Magenta AI 助手，在通话中实现实时翻译，让跨语言沟通更顺畅。",
+          "en": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
         },
         "chineseIntro": {
-          "zh": "OpenAI 展示了一种名为“动态怪异机器编程”的新漏洞利用技术，让推理模型能根据实时堆内存内容动态调整攻击载荷，并在 NGINX HTTP/2 漏洞测试中实现每次试验都成功代码执行。这意味着过去被认为难以利用的漏洞可能被 AI 稳定攻破，安全团队需要重新评估漏洞可利用性并调整修复优先级。",
-          "en": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+          "zh": "德国电信基于 OpenAI 模型与 Codex 打造 Magenta AI 助手，在通话中实现实时翻译，让跨语言沟通更顺畅。",
+          "en": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
         },
         "todayHighlight": {
-          "zh": "这是首次公开演示推理模型在真实目标上动态定制漏洞利用，可能改变漏洞评估与安全防御的行业基准。",
-          "en": "这是首次公开演示推理模型在真实目标上动态定制漏洞利用，可能改变漏洞评估与安全防御的行业基准。"
+          "zh": "电信运营商将大模型嵌入核心通话场景，标志着 AI 从辅助工具走向基础通信能力。",
+          "en": "电信运营商将大模型嵌入核心通话场景，标志着 AI 从辅助工具走向基础通信能力。"
         },
         "pmInsight": {
-          "zh": "安全类产品应尽快把“AI 辅助可利用性评估”纳入漏洞分级流程，并针对模型生成的动态载荷建立检测与缓解策略。",
+          "zh": "评估实时翻译类功能时，应优先验证延迟、准确率与隐私合规，而非仅看模型参数。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
-        "impact": "High",
+        "impact": "Medium",
         "sources": [
           {
             "label": "OpenAI",
-            "url": "https://openai.com/index/dynamic-weird-machine-programming"
+            "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
           }
         ]
       },
@@ -662,19 +662,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "新模型/新能力"
         },
         "summary": {
-          "zh": "NVIDIA 在 Hugging Face 发布 Kumo-Labs 表格语言预测模型，将表格基础模型编码器与多模态大语言模型结合，支持输入表格及列描述、内容说明和预测任务，以表格上下文学习方式完成预测。模型仅用合成数据预训练，并以 OpenMDW-1.1 许可开放商用。",
+          "zh": "NVIDIA 发布 Kumo-Labs 表格语言预测模型，将表格编码器与 LLM 结合，支持用自然语言描述列与任务进行上下文学习。",
           "en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
         },
         "chineseIntro": {
-          "zh": "NVIDIA 在 Hugging Face 发布 Kumo-Labs 表格语言预测模型，将表格基础模型编码器与多模态大语言模型结合，支持输入表格及列描述、内容说明和预测任务，以表格上下文学习方式完成预测。模型仅用合成数据预训练，并以 OpenMDW-1.1 许可开放商用。",
+          "zh": "NVIDIA 发布 Kumo-Labs 表格语言预测模型，将表格编码器与 LLM 结合，支持用自然语言描述列与任务进行上下文学习。",
           "en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
         },
         "todayHighlight": {
-          "zh": "表格数据是 enterprise AI 的高频场景，该模型把表格上下文学习直接带入 LLM，可能降低企业表格预测的微调与特征工程门槛。",
-          "en": "表格数据是 enterprise AI 的高频场景，该模型把表格上下文学习直接带入 LLM，可能降低企业表格预测的微调与特征工程门槛。"
+          "zh": "表格数据是 enterprise AI 的刚需，该模型以开源可商用方式降低结构化预测门槛。",
+          "en": "表格数据是 enterprise AI 的刚需，该模型以开源可商用方式降低结构化预测门槛。"
         },
         "pmInsight": {
-          "zh": "做数据分析或 BI 产品的 PM 可评估用表格描述替代部分特征工程，优先在列语义清晰的预测任务上做小范围验证。",
+          "zh": "若产品涉及表格预测，可测试用列描述替代大量示例行，评估少样本场景下的准确率提升。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Medium",
@@ -699,19 +699,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "产品功能"
         },
         "summary": {
-          "zh": "Google Flow 推出实验性创意代理，面向 AI Ultra 用户预览，可在同一工作区内把创意简报转化为完成的多镜头视频。这标志着视频生成从单次生成走向代理式多步骤创作流程。",
+          "zh": "Google Flow 推出实验性创意代理，可在单一工作区将简报转化为多镜头视频，面向 AI Ultra 用户预览。",
           "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp\">Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
         },
         "chineseIntro": {
-          "zh": "Google Flow 推出实验性创意代理，面向 AI Ultra 用户预览，可在同一工作区内把创意简报转化为完成的多镜头视频。这标志着视频生成从单次生成走向代理式多步骤创作流程。",
+          "zh": "Google Flow 推出实验性创意代理，可在单一工作区将简报转化为多镜头视频，面向 AI Ultra 用户预览。",
           "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp\">Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
         },
         "todayHighlight": {
-          "zh": "Google 把代理能力嵌入视频创作工作流，直接与 Runway、Adobe 等创意工具在“简报到成片”环节竞争。",
-          "en": "Google 把代理能力嵌入视频创作工作流，直接与 Runway、Adobe 等创意工具在“简报到成片”环节竞争。"
+          "zh": "视频生成从单镜头走向多镜头工作流，创意代理正在重塑内容生产链路。",
+          "en": "视频生成从单镜头走向多镜头工作流，创意代理正在重塑内容生产链路。"
         },
         "pmInsight": {
-          "zh": "视频类产品 PM 应关注代理式多镜头编排的交互设计，重点验证用户对分镜控制权与返工成本的接受度。",
+          "zh": "设计视频类 AI 产品时，应关注“简报到成片”的端到端体验，而非只优化单次生成质量。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Medium",
@@ -736,19 +736,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "API/定价"
         },
         "summary": {
-          "zh": "GitHub 于 12 月 14 日弃用 Copilot 中多个模型，包括 Claude Fable 5、Claude Haiku 4.5、Gemini 3.8 Flash、Gemini 4 Argon 和 Grok 4.6，并给出替代模型；Kimi K3 将于 12 月 18 日弃用。Copilot Business 和 Enterprise 默认启用替代模型，管理员可通过模型策略调整。",
+          "zh": "GitHub Copilot 于 12 月 14 日下线多款模型，包括 Claude Haiku 4.5、Gemini 3.8 Flash、Grok 4.6 等，并给出替代模型。",
           "en": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog."
         },
         "chineseIntro": {
-          "zh": "GitHub 于 12 月 14 日弃用 Copilot 中多个模型，包括 Claude Fable 5、Claude Haiku 4.5、Gemini 3.8 Flash、Gemini 4 Argon 和 Grok 4.6，并给出替代模型；Kimi K3 将于 12 月 18 日弃用。Copilot Business 和 Enterprise 默认启用替代模型，管理员可通过模型策略调整。",
+          "zh": "GitHub Copilot 于 12 月 14 日下线多款模型，包括 Claude Haiku 4.5、Gemini 3.8 Flash、Grok 4.6 等，并给出替代模型。",
           "en": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog."
         },
         "todayHighlight": {
-          "zh": "Copilot 模型池快速轮换，说明编程助手竞争已进入模型供应链高频迭代阶段，企业需建立模型变更管理机制。",
-          "en": "Copilot 模型池快速轮换，说明编程助手竞争已进入模型供应链高频迭代阶段，企业需建立模型变更管理机制。"
+          "zh": "模型迭代加速迫使开发者工具频繁迁移，模型生命周期管理成为产品稳定性关键。",
+          "en": "模型迭代加速迫使开发者工具频繁迁移，模型生命周期管理成为产品稳定性关键。"
         },
         "pmInsight": {
-          "zh": "依赖 Copilot 的团队应检查工作流与集成中硬编码的模型名，并在管理员策略中提前锁定替代模型与回滚方案。",
+          "zh": "依赖第三方模型的团队应建立模型弃用监控与自动回退机制，避免工作流中断。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Medium",
@@ -761,8 +761,8 @@ export const DAILY_BRIEFS: DailyBrief[] = [
       },
       {
         "title": {
-          "zh": "Hacker News LLM: LLM Citations: The API Guarantees the Pointer, Not the Claim",
-          "en": "Hacker News LLM: LLM Citations: The API Guarantees the Pointer, Not the Claim"
+          "zh": "Hacker News LLM: Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+          "en": "Hacker News LLM: Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server"
         },
         "category": {
           "zh": "公司动态",
@@ -773,33 +773,33 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "社区/研究信号"
         },
         "summary": {
-          "zh": "一篇技术文章指出，原生引用 API 能保证模型给出的引文真实存在，但不能保证引文真正支持相邻的论断。作者以 Anthropic Messages API 为例，说明引用功能解决了“编造引文”问题，却未解决“引文与结论不匹配”问题。",
-          "en": "Article URL: https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim Comments URL: https://news.ycombinator.com/item?id=50908608 Points: 1 # Comments: 0"
+          "zh": "开源项目 LocalGPT 提供 iOS/Android 客户端，可通过二维码或服务器地址连接本地 Ollama、llama.cpp、LM Studio 或 vLLM。",
+          "en": "Article URL: https://github.com/yazinsai/localgpt Comments URL: https://news.ycombinator.com/item?id=50914919 Points: 21 # Comments: 6"
         },
         "chineseIntro": {
-          "zh": "一篇技术文章指出，原生引用 API 能保证模型给出的引文真实存在，但不能保证引文真正支持相邻的论断。作者以 Anthropic Messages API 为例，说明引用功能解决了“编造引文”问题，却未解决“引文与结论不匹配”问题。",
-          "en": "Article URL: https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim Comments URL: https://news.ycombinator.com/item?id=50908608 Points: 1 # Comments: 0"
+          "zh": "开源项目 LocalGPT 提供 iOS/Android 客户端，可通过二维码或服务器地址连接本地 Ollama、llama.cpp、LM Studio 或 vLLM。",
+          "en": "Article URL: https://github.com/yazinsai/localgpt Comments URL: https://news.ycombinator.com/item?id=50914919 Points: 21 # Comments: 6"
         },
         "todayHighlight": {
-          "zh": "随着引用 API 成为 RAG 产品标配，社区开始关注引用可信度的下一层缺口，这可能推动引用校验成为新的产品能力。",
-          "en": "随着引用 API 成为 RAG 产品标配，社区开始关注引用可信度的下一层缺口，这可能推动引用校验成为新的产品能力。"
+          "zh": "本地 LLM 的移动端入口出现，反映隐私优先与自托管需求正在从开发者向普通用户扩散。",
+          "en": "本地 LLM 的移动端入口出现，反映隐私优先与自托管需求正在从开发者向普通用户扩散。"
         },
         "pmInsight": {
-          "zh": "做 RAG 或答案溯源的产品应把“引文是否支持论断”作为独立校验环节，而不是把引用 API 返回成功等同于答案可信。",
+          "zh": "关注本地推理产品的连接体验与隐私叙事，可作为云端产品的差异化补充而非替代。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Watch",
         "sources": [
           {
             "label": "Hacker News LLM",
-            "url": "https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim"
+            "url": "https://github.com/yazinsai/localgpt"
           }
         ]
       },
       {
         "title": {
-          "zh": "arXiv AI: Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-          "en": "arXiv AI: Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning"
+          "zh": "arXiv AI: An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+          "en": "arXiv AI: An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification"
         },
         "category": {
           "zh": "公司动态",
@@ -810,26 +810,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "社区/研究信号"
         },
         "summary": {
-          "zh": "一篇 arXiv 论文指出，将数学基准文化适配到非西方场景时，替换货币、计量单位和数量会同时引入数值扰动，因此此前观察到的准确率下降未必能归因于文化偏见。研究尝试分离文化语义与数值脆弱性两个因素。",
-          "en": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of"
+          "zh": "一篇 arXiv 论文提出证据约束的多智能体框架，用于可审计的机械设计，并通过闭环设计-分析验证减少过时结果传播。",
+          "en": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms f"
         },
         "chineseIntro": {
-          "zh": "一篇 arXiv 论文指出，将数学基准文化适配到非西方场景时，替换货币、计量单位和数量会同时引入数值扰动，因此此前观察到的准确率下降未必能归因于文化偏见。研究尝试分离文化语义与数值脆弱性两个因素。",
-          "en": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of"
+          "zh": "一篇 arXiv 论文提出证据约束的多智能体框架，用于可审计的机械设计，并通过闭环设计-分析验证减少过时结果传播。",
+          "en": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms f"
         },
         "todayHighlight": {
-          "zh": "该研究提醒评测者，跨文化基准的分数差异可能混杂数值结构变化，影响对模型公平性的判断。",
-          "en": "该研究提醒评测者，跨文化基准的分数差异可能混杂数值结构变化，影响对模型公平性的判断。"
+          "zh": "该研究将 RAG 证据与代码级约束结合，指向 LLM 智能体在长周期工程任务中的可信落地路径。",
+          "en": "该研究将 RAG 证据与代码级约束结合，指向 LLM 智能体在长周期工程任务中的可信落地路径。"
         },
         "pmInsight": {
-          "zh": "设计多语言或多地区评测的 PM 应把文化语义改动与数值改动分开做消融实验，避免把数值脆弱性误判为文化偏见。",
+          "zh": "设计多智能体产品时，应把证据约束与依赖感知的失败机制作为核心架构，而非仅靠提示词。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Watch",
         "sources": [
           {
             "label": "arXiv AI",
-            "url": "https://arxiv.org/abs/2612.19048"
+            "url": "https://arxiv.org/abs/2612.22966"
           }
         ]
       }
