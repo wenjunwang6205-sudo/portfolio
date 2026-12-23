@@ -44,34 +44,34 @@ export const DAILY_BRIEFS: DailyBrief[] = [
       "en": "Latest"
     },
     "title": {
-      "zh": "Agent 从单点能力走向系统编排：桌面操作、技能复用与安全评估同步升温",
-      "en": "Agents Move from Point Capabilities to System Orchestration: Desktop Control, Skill Reuse, and Safety Evaluation Heat Up Together"
+      "zh": "AI 产品经理日报：Agent 能力从模型走向工作流与技能生态",
+      "en": "AI PM Daily: Agent Capabilities Move from Models to Workflows and Skill Ecosystems"
     },
     "editorNote": {
-      "zh": "今日主线不是某个模型发布，而是 Agent 基础设施的补齐：桌面/手机 computer-use 开源项目密集出现，Agent Skills 库持续在榜，NVIDIA 同时推进操作 Agent 与安全扫描器，Anthropic 内部 agent 间协作信号进一步说明编排层正在成为竞争焦点。",
-      "en": "Today's main thread is not a single model launch but the filling-in of agent infrastructure: open-source desktop/mobile computer-use projects are clustering, Agent Skills libraries stay on the trending list, NVIDIA is advancing both operation agents and safety scanners, and signals of Anthropic's internal agent-to-agent collaboration suggest orchestration is becoming the competitive focus."
+      "zh": "今日主线是 Agent 能力的工程化与场景化：GitHub 上计算机操作 Agent、Agent Skills 集合与垂直交易 Agent 持续升温，同时 OpenAI 将前沿模型封装进金融工作流、GitHub Copilot 接入 Claude 新模型、Vercel 在网关层统一批处理。对 PM 而言，竞争焦点正从“模型能力”转向“工作流入口 + 可复用技能 + 成本编排”。",
+      "en": "Today's main thread is the engineering and scenarioization of agent capabilities: computer-use agents, agent skill collections, and vertical trading agents are gaining traction on GitHub, while OpenAI packages frontier models into financial workflows, GitHub Copilot adds new Claude models, and Vercel unifies batch processing at the gateway layer. For PMs, the competitive focus is shifting from raw model capability to workflow entry points, reusable skills, and cost orchestration."
     },
     "keyTakeaway": {
-      "zh": "Agent 竞争正从「单模型能力」转向「可编排、可复用、可评估」的系统层：桌面与手机操作 Agent 密集升温，Agent Skills 库持续在榜，安全扫描与批处理网关同步补齐，产品路线需要把技能复用、权限隔离与成本可控的推理预算纳入核心设计。",
-      "en": "Agent competition is shifting from single-model capability to an orchestration layer that is composable, reusable, and evaluable: desktop and mobile operation agents are heating up, Agent Skills libraries stay on the trending list, and safety scanners plus batch gateways are filling in. Product roadmaps need to treat skill reuse, permission isolation, and cost-controlled inference budgets as core design."
+      "zh": "Agent 竞争正在从“模型能不能做”转向“能否嵌入具体工作流并被复用”：NVIDIA NOCA 与 freefall 推动桌面/手机操作 Agent 升温，Agent Skills 生态持续扩张，而 OpenAI 金融版 ChatGPT 与 Vercel 批处理网关则分别从垂直工作流和基础设施层卡位。PM 本周应重点评估自身产品在 Agent 技能接入、异步批处理成本优化和垂直场景封装上的机会。",
+      "en": "Agent competition is shifting from 'can the model do it' to 'can it be embedded into specific workflows and reused': NVIDIA NOCA and freefall are heating up desktop/mobile computer-use agents, the Agent Skills ecosystem keeps expanding, while OpenAI's financial ChatGPT and Vercel's batch gateway stake out vertical workflow and infrastructure positions. PMs should assess opportunities in agent skill integration, async batch cost optimization, and vertical scenario packaging this week."
     },
     "signals": [
       {
         "title": {
-          "zh": "Computer-use Agent 密集升温：桌面与手机操作成为开源主战场",
-          "en": "Computer-use agents heat up: desktop and mobile operation become the open-source battleground"
+          "zh": "计算机操作 Agent 升温：桌面与移动端同时被接入",
+          "en": "Computer-Use Agents Heat Up: Desktop and Mobile Both Being Connected"
         },
         "category": {
           "zh": "Agent 基础设施",
           "en": "Agent Infrastructure"
         },
         "summary": {
-          "zh": "NVIDIA/NOCA 今日新增 2518 stars、位列全球趋势榜第 1，定位为隔离目标机器上执行桌面、浏览器与终端工作流的操作 Agent；walidboulanouar/freefall 以 40558 stars 持续获得关注，定位为 macOS 语音与屏幕操作 Agent、OpenAI Skydive 的开源替代；qybaihe/skyphone 通过 WebRTC 将 Android 屏幕串流到 computer-use 引擎，已获 849 stars。三者共同指向「让 Agent 直接操作真实设备」的工程化需求。",
-          "en": "NVIDIA/NOCA added 2,518 stars today and ranks #1 globally, positioned as an operation agent executing desktop, browser, and terminal workflows on isolated target machines; walidboulanouar/freefall continues to attract attention with 40,558 stars as a macOS voice-and-screen operation agent and open-source alternative to OpenAI Skydive; qybaihe/skyphone streams Android screens to a computer-use engine via WebRTC with 849 stars. Together they point to engineering demand for letting agents directly operate real devices."
+          "zh": "NVIDIA 开源的 NOCA 今日新增 2518 stars、位列全球趋势榜第 1，支持在隔离目标机器上执行桌面、浏览器和终端工作流；freefall 以 40679 stars 提供 macOS 语音/屏幕控制 Agent，定位为 OpenAI Skydive 的开源替代；skyphone 则通过 WebRTC 将 Android 屏幕串流到 ChatGPT Skydive 的计算机操作引擎。三者共同指向“Agent 直接操作真实设备”的工程化升温。",
+          "en": "NVIDIA's open-source NOCA added 2,518 stars today and ranks #1 on the global trending list, executing desktop, browser, and terminal workflows on isolated target machines; freefall offers a macOS voice/screen control agent with 40,679 stars as an open-source alternative to OpenAI Skydive; skyphone streams Android screens via WebRTC into ChatGPT Skydive's computer-use engine. Together they point to engineering momentum in agents directly operating real devices."
         },
         "pmInsight": {
-          "zh": "操作 Agent 的竞争点已从「能不能点」转向「隔离、权限、可回放与多设备并行」。NVIDIA 强调隔离目标机器，说明企业场景对安全边界的要求正在前置；产品若涉及 computer-use，应优先设计权限沙箱、操作审计与失败回滚，而不是只堆叠动作能力。",
-          "en": "The competition in operation agents has moved from 'can it click' to isolation, permissions, replayability, and multi-device parallelism. NVIDIA's emphasis on isolated target machines shows enterprise safety boundaries are moving to the front; products involving computer-use should prioritize permission sandboxes, action auditing, and failure rollback rather than stacking action capabilities."
+          "zh": "计算机操作 Agent 正从演示走向可隔离、可管理的工程形态，桌面与移动端同时被接入意味着“Agent 操作层”可能成为新的产品入口。PM 应评估自身产品是否暴露可被 Agent 调用的操作接口，以及隔离执行、权限边界和审计日志是否成为企业采购的必选项。",
+          "en": "Computer-use agents are moving from demos to isolatable, manageable engineering forms; simultaneous desktop and mobile access suggests the 'agent operation layer' could become a new product entry point. PMs should assess whether their products expose agent-callable operation interfaces, and whether isolated execution, permission boundaries, and audit logs become enterprise purchase requirements."
         },
         "impact": "High",
         "sources": [
@@ -91,20 +91,20 @@ export const DAILY_BRIEFS: DailyBrief[] = [
       },
       {
         "title": {
-          "zh": "Agent Skills 生态持续在榜：技能复用与发现层正在形成",
-          "en": "Agent Skills ecosystem stays on the trending list: a reuse and discovery layer is forming"
+          "zh": "Agent Skills 生态持续扩张，技能文件成为可分发资产",
+          "en": "Agent Skills Ecosystem Keeps Expanding; Skill Files Become Distributable Assets"
         },
         "category": {
-          "zh": "Agent 技能生态",
-          "en": "Agent Skills Ecosystem"
+          "zh": "开发者生态",
+          "en": "Developer Ecosystem"
         },
         "summary": {
-          "zh": "sickn33/agentic-awesome-skills 收录 3913 个以上可复用技能，覆盖 Claude Code、Codex、Cursor、Gemini CLI，今日新增 828 stars、总 star 达 54322，位列趋势榜第 5；MengTo/Skills 提供可直接交给编程代理的 SKILL.md，今日新增 920 stars；Leonxlnx/cinetic 让编程 Agent 用代码生成发布影片，今日新增 1949 stars。技能库、技能文件与技能产出物三条线同时升温。",
-          "en": "sickn33/agentic-awesome-skills catalogs 3,913+ reusable skills across Claude Code, Codex, Cursor, and Gemini CLI, adding 828 stars today to reach 54,322 and rank #5; MengTo/Skills provides SKILL.md files directly usable by coding agents, adding 920 stars; Leonxlnx/cinetic lets coding agents generate launch videos from code, adding 1,949 stars. Skill libraries, skill files, and skill outputs are heating up simultaneously."
+          "zh": "sickn33/agentic-awesome-skills 收录 3913 个以上可复用 Agent 技能，今日新增 828 stars、总 star 达 54365，支持 Claude Code、Codex、Cursor 和 Gemini CLI 等工具；MengTo/Skills 今日新增 920 stars，提供来自落地页、游戏和影片项目的可复用技能文件；Leonxlnx/cinetic 今日新增 1949 stars，让编程 Agent 通过代码生成产品发布影片。技能正从零散提示词演变为可发现、可复用、可组合的资产。",
+          "en": "sickn33/agentic-awesome-skills catalogs 3,913+ reusable agent skills, adding 828 stars today for 54,365 total, supporting Claude Code, Codex, Cursor, and Gemini CLI; MengTo/Skills added 920 stars today with reusable skill files from landing page, game, and film projects; Leonxlnx/cinetic added 1,949 stars today, letting coding agents generate product launch videos via code. Skills are evolving from scattered prompts into discoverable, reusable, composable assets."
         },
         "pmInsight": {
-          "zh": "技能正在成为 Agent 时代的「应用包」，但当前生态以社区聚合为主，缺少版本管理、质量评级与权限声明。产品机会在于做技能的发现、验证与治理层，而非再建一个技能清单；同时需关注技能来源可信度与执行权限，避免技能库变成新的供应链风险面。",
-          "en": "Skills are becoming the 'app packages' of the agent era, but the current ecosystem is mostly community aggregation without versioning, quality ratings, or permission declarations. The product opportunity is a discovery, validation, and governance layer for skills rather than yet another skill list; also watch skill provenance and execution permissions so skill libraries do not become a new supply-chain risk surface."
+          "zh": "当技能文件可以跨 Agent 工具复用，产品差异化将部分转移到“技能库质量 + 发现机制 + 权限治理”。PM 应关注技能目录的本地发现、Agent 自主选择和计划预览能力，并思考自身产品是否应提供官方技能包或技能市场，以占据开发者工作流入口。",
+          "en": "As skill files become reusable across agent tools, product differentiation partially shifts to 'skill library quality + discovery mechanism + permission governance.' PMs should watch local discovery, agent autonomous selection, and plan preview in skill catalogs, and consider whether their products should offer official skill packs or marketplaces to capture developer workflow entry points."
         },
         "impact": "Medium",
         "sources": [
@@ -124,33 +124,33 @@ export const DAILY_BRIEFS: DailyBrief[] = [
       },
       {
         "title": {
-          "zh": "Agent 安全评估与推理预算成为产品决策变量",
-          "en": "Agent safety evaluation and inference budgets become product decision variables"
+          "zh": "模型分发与成本编排成为基础设施竞争点",
+          "en": "Model Distribution and Cost Orchestration Become Infrastructure Battlegrounds"
         },
         "category": {
-          "zh": "安全与成本治理",
-          "en": "Safety and Cost Governance"
+          "zh": "模型平台与基础设施",
+          "en": "Model Platform & Infrastructure"
         },
         "summary": {
-          "zh": "NVIDIA/garak 作为 LLM 漏洞扫描器今日新增 1025 stars、位列趋势榜第 7，内置 190 多个探针覆盖提示注入、数据泄露与越狱；独立评测显示 Claude Opus 5.6 在 18–19 世纪俄语手写识别中中等档位漏检最少且成本更低，说明同一模型不同 effort 档位差异显著；Vercel AI Gateway 上线批处理 beta，按供应商批量折扣计费且不存储提示词与响应。",
-          "en": "NVIDIA/garak, an LLM vulnerability scanner, added 1,025 stars today and ranks #7, with 190+ probes covering prompt injection, data leakage, and jailbreaks; an independent evaluation shows Claude Opus 5.6 at a medium effort level has the fewest missed detections at lower cost on 18th–19th century Russian handwriting, indicating significant differences across effort tiers; Vercel AI Gateway launched batch processing in beta, billed at vendor batch discounts and without storing prompts or responses."
+          "zh": "OpenAI 为金融版 ChatGPT 接入 GPT-6.3 Astra，新增公司筛选器、更精准金融搜索，并引入 LSEG 共识预期与 Grata 私营公司数据，把前沿模型封装成垂直行业工作流；GitHub Copilot 上线 Claude Opus 5.6 与 Sonnet 5.6，按任务复杂度选择模型；Vercel AI Gateway 推出批处理测试版，按提供商折扣批处理价格计费且不存储提示词与响应。模型分发入口与异步成本优化正在同时被卡位。",
+          "en": "OpenAI adds GPT-6.3 Astra to ChatGPT for Financial Services with company filters, sharper financial search, and LSEG consensus estimates plus Grata private-company data, packaging frontier models into vertical workflows; GitHub Copilot launches Claude Opus 5.6 and Sonnet 5.6 for task-complexity-based model selection; Vercel AI Gateway launches batch processing in beta, billed at provider batch discount rates without storing prompts or responses. Model distribution entry points and async cost optimization are being staked out simultaneously."
         },
         "pmInsight": {
-          "zh": "安全扫描、推理档位与批处理定价三者共同说明：Agent 产品的成本与风险不再由模型单价单独决定，而由「探针覆盖 + effort 配置 + 批处理策略」共同决定。产品应把红队评估纳入发布流程，并为不同任务设置可配置的推理预算档位。",
-          "en": "Safety scanning, effort tiers, and batch pricing together show that agent cost and risk are no longer determined by model unit price alone but by probe coverage, effort configuration, and batching strategy. Products should embed red-team evaluation into release processes and offer configurable inference budget tiers per task."
+          "zh": "垂直工作流封装与网关层批处理分别代表“向上做场景”和“向下做成本”两条路径。PM 应评估自身产品是否具备按任务复杂度路由模型的能力，以及评估、分类、批量抽取等异步任务是否可通过批处理显著降本；同时关注金融等高价值垂直场景的封装节奏，判断是否值得跟进。",
+          "en": "Vertical workflow packaging and gateway-layer batch processing represent two paths: 'up into scenarios' and 'down into cost.' PMs should assess whether their products can route models by task complexity, and whether async tasks like evaluation, classification, and batch extraction can be significantly cost-reduced via batch processing; also watch the pace of packaging in high-value verticals like finance to decide whether to follow."
         },
         "impact": "Medium",
         "sources": [
           {
-            "label": "NVIDIA/garak",
-            "url": "https://github.com/NVIDIA/garak"
+            "label": "OpenAI: ChatGPT for Financial Services",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates"
           },
           {
-            "label": "Hacker News LLM: Which LLM reads 18th–19th century Russian handwriting best",
-            "url": "https://verso-genealogy.github.io/articles/en/december/"
+            "label": "GitHub Changelog: Claude Opus 5.6 and Sonnet 5.6 in Copilot",
+            "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
           },
           {
-            "label": "Vercel AI: Batch processing now available in beta on AI Gateway",
+            "label": "Vercel AI: Batch processing on AI Gateway",
             "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway"
           }
         ]
@@ -159,20 +159,20 @@ export const DAILY_BRIEFS: DailyBrief[] = [
     "opportunities": [
       {
         "title": {
-          "zh": "面向 computer-use Agent 的权限沙箱与操作审计层",
-          "en": "A permission sandbox and action audit layer for computer-use agents"
+          "zh": "面向企业工作流的“Agent 操作层”治理面板假设",
+          "en": "Hypothesis: An 'Agent Operation Layer' Governance Panel for Enterprise Workflows"
         },
         "category": {
-          "zh": "Agent 安全基础设施",
-          "en": "Agent Safety Infrastructure"
+          "zh": "产品机会",
+          "en": "Product Opportunity"
         },
         "summary": {
-          "zh": "基于 NVIDIA/NOCA 的隔离目标机器设计、freefall 的桌面操作与 skyphone 的手机串流，可假设企业团队在引入操作 Agent 时最缺的不是动作能力，而是权限边界与可回放审计。可验证假设：提供「按应用/按设备授权 + 操作日志回放 + 失败回滚」的中间层，能在 4 周内获得 10 个以上团队试用。",
-          "en": "Building on NVIDIA/NOCA's isolated target machine design, freefall's desktop operation, and skyphone's phone streaming, the hypothesis is that enterprise teams adopting operation agents lack permission boundaries and replayable audits more than action capabilities. Testable hypothesis: an intermediary layer offering per-app/per-device authorization, action log replay, and failure rollback can secure 10+ team trials within four weeks."
+          "zh": "基于 NOCA、freefall、skyphone 所代表的计算机操作 Agent 升温，假设企业客户在引入桌面/移动端操作 Agent 时，首要障碍不是能力而是隔离执行、权限边界与审计。可验证假设：提供统一的操作 Agent 治理面板（隔离环境管理、操作审计、权限策略、多桌面编排），在 4 周内以 10 家试点企业验证其是否为采购必选项。",
+          "en": "Based on the momentum of computer-use agents represented by NOCA, freefall, and skyphone, hypothesize that when enterprises adopt desktop/mobile operation agents, the primary barrier is not capability but isolated execution, permission boundaries, and auditing. Testable hypothesis: a unified operation-agent governance panel (isolated environment management, operation audit, permission policies, multi-desktop orchestration) can be validated with 10 pilot enterprises within 4 weeks as a mandatory purchase requirement."
         },
         "pmInsight": {
-          "zh": "该机会直接由「操作 Agent 密集升温 + 隔离设计前置」推导，验证指标应看试用团队的授权配置完成率与审计日志调用频次，而非单纯安装量。",
-          "en": "This opportunity follows directly from the clustering of operation agents and the move toward isolation-first design; validation metrics should be trial teams' authorization setup completion rate and audit log call frequency, not install counts alone."
+          "zh": "若试点企业将治理能力列为采购前置条件，则产品应从“Agent 能力”转向“Agent 可控性”定价；若否，则优先做技能接入与场景封装。建议以试点转化率和治理功能使用频次作为验证指标。",
+          "en": "If pilot enterprises list governance as a purchase prerequisite, pricing should shift from 'agent capability' to 'agent controllability'; if not, prioritize skill integration and scenario packaging. Use pilot conversion rate and governance feature usage frequency as validation metrics."
         },
         "impact": "Medium",
         "sources": [
@@ -192,20 +192,20 @@ export const DAILY_BRIEFS: DailyBrief[] = [
       },
       {
         "title": {
-          "zh": "Agent Skills 的质量评级与权限声明规范",
-          "en": "A quality rating and permission declaration standard for Agent Skills"
+          "zh": "“技能包 + 批处理成本路由”组合的开发者工具假设",
+          "en": "Hypothesis: Developer Tool Combining Skill Packs with Batch Cost Routing"
         },
         "category": {
-          "zh": "Agent 技能治理",
-          "en": "Agent Skill Governance"
+          "zh": "产品机会",
+          "en": "Product Opportunity"
         },
         "summary": {
-          "zh": "基于 agentic-awesome-skills 的 3913+ 技能规模与 MengTo/Skills 的 SKILL.md 形态，可假设技能库扩张后，用户选择成本与安全风险同步上升。可验证假设：为技能增加「来源可信度 + 所需权限 + 最近验证时间」三项元数据，能使技能调用成功率或用户采纳率提升可测量幅度。",
-          "en": "Given agentic-awesome-skills' 3,913+ skill scale and MengTo/Skills' SKILL.md format, the hypothesis is that as skill libraries expand, selection cost and safety risk rise together. Testable hypothesis: adding three metadata fields—source credibility, required permissions, and last verified time—to skills can measurably improve skill invocation success or user adoption."
+          "zh": "基于 Agent Skills 生态扩张（agentic-awesome-skills、MengTo/Skills）与 Vercel 批处理网关，假设开发者需要一种把可复用技能与异步批处理成本优化结合的工具：技能定义任务，网关按任务类型自动选择批处理或实时模型。可验证假设：在 2 周内对 20 个开发者团队测试“技能包 + 批处理路由”原型，观察其是否愿意替换现有零散脚本。",
+          "en": "Based on the Agent Skills ecosystem expansion (agentic-awesome-skills, MengTo/Skills) and Vercel's batch gateway, hypothesize developers need a tool combining reusable skills with async batch cost optimization: skills define tasks, and the gateway auto-selects batch or real-time models by task type. Testable hypothesis: test a 'skill pack + batch routing' prototype with 20 developer teams within 2 weeks to see if they would replace existing ad-hoc scripts."
         },
         "pmInsight": {
-          "zh": "该机会由「技能库持续在榜 + 安全评估升温」交叉推导，验证时应对比带元数据与不带元数据的技能采纳率差异，避免只做静态清单。",
-          "en": "This opportunity is derived from the intersection of skill libraries staying on the trending list and rising safety evaluation; validation should compare adoption rates of skills with and without metadata rather than building another static list."
+          "zh": "验证重点在于技能复用率与批处理带来的成本下降是否足以驱动迁移；若开发者更看重技能发现而非成本，则产品重心应放在技能目录与 Agent 自主选择机制上。",
+          "en": "Validation should focus on whether skill reuse rate and batch-driven cost reduction are sufficient to drive migration; if developers value skill discovery more than cost, the product focus should shift to skill catalogs and agent autonomous selection mechanisms."
         },
         "impact": "Watch",
         "sources": [
@@ -218,8 +218,8 @@ export const DAILY_BRIEFS: DailyBrief[] = [
             "url": "https://github.com/MengTo/Skills"
           },
           {
-            "label": "NVIDIA/garak",
-            "url": "https://github.com/NVIDIA/garak"
+            "label": "Vercel AI: Batch processing on AI Gateway",
+            "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway"
           }
         ]
       }
@@ -235,26 +235,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "一个以 Markdown 为核心、面向大模型预训练的知识库与轻量图谱，收录 354 份规格、1450 条关系边和 1104 个实时验证来源，并提供 REST/Scalar API 与 MCP 接口。适合 AI Agent 在预训练、模型选型和多模态资料检索场景中快速获取结构化知识。",
+          "zh": "一个以 Markdown 为核心、面向大模型预训练的知识库与轻量图谱，收录 354 份规格、1450 条关系边和 1104 个实时验证来源，并提供 REST/Scalar API 与 MCP 接口，方便 AI Agent 直接检索预训练相关知识。",
           "en": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
         },
-        "totalStars": 1741,
+        "totalStars": 1743,
         "language": "TypeScript",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "一个以 Markdown 为核心、面向大模型预训练的知识库与轻量图谱，收录 354 份规格、1450 条关系边和 1104 个实时验证来源，并提供 REST/Scalar API 与 MCP 接口。适合 AI Agent 在预训练、模型选型和多模态资料检索场景中快速获取结构化知识。",
+          "zh": "一个以 Markdown 为核心、面向大模型预训练的知识库与轻量图谱，收录 354 份规格、1450 条关系边和 1104 个实时验证来源，并提供 REST/Scalar API 与 MCP 接口，方便 AI Agent 直接检索预训练相关知识。",
           "en": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
         },
         "todayHighlight": {
-          "zh": "项目创建仅约 1 个月，已积累 1741 stars 和 461 forks，今日在 rising 发现源中获得关注，MCP 与 Agent 知识库的定位契合当前 Agent 生态升温趋势。",
+          "zh": "项目创建仅约 1 个月，已积累 1743 stars 和 461 forks，今日在 rising 发现源中获得关注，MCP 与 Agent 生态的升温为其带来新增曝光。",
           "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 1,741 stars、461 forks，topics: ai-agents, cloudflare-pages, foundation-models, knowledge-base, llm，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 1,741 stars and 461 forks，topics: ai-agents, cloudflare-pages, foundation-models, knowledge-base, llm, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 1,743 stars、461 forks，topics: ai-agents, cloudflare-pages, foundation-models, knowledge-base, llm，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 1,743 stars and 461 forks，topics: ai-agents, cloudflare-pages, foundation-models, knowledge-base, llm, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注 MCP 知识库类项目如何把分散的模型与预训练资料变成 Agent 可直接调用的结构化资产。",
+          "zh": "可观察 AI Agent 如何通过 MCP 接入结构化预训练知识库，以及知识图谱与实时来源验证在产品化中的价值。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -275,26 +275,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "面向 macOS 的开源语音与屏幕操作 Agent，用户通过说话即可让 AI 点击、操作桌面应用，并支持接入任意模型。定位为 OpenAI Skydive 的开源替代方案，覆盖语音助手、桌面自动化和 computer-use 场景。",
+          "zh": "面向 macOS 的开源语音与屏幕控制 Agent，用户通过语音指令即可让 AI 操作电脑，支持接入任意模型，定位为 OpenAI Skydive 的开源替代方案。",
           "en": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
         },
-        "totalStars": 40558,
+        "totalStars": 40679,
         "language": "Python",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "面向 macOS 的开源语音与屏幕操作 Agent，用户通过说话即可让 AI 点击、操作桌面应用，并支持接入任意模型。定位为 OpenAI Skydive 的开源替代方案，覆盖语音助手、桌面自动化和 computer-use 场景。",
+          "zh": "面向 macOS 的开源语音与屏幕控制 Agent，用户通过语音指令即可让 AI 操作电脑，支持接入任意模型，定位为 OpenAI Skydive 的开源替代方案。",
           "en": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
         },
         "todayHighlight": {
-          "zh": "项目创建仅约 1 个月，总 star 数已达 40558、forks 6783，今日在搜索发现源中持续获得关注，开源替代 Skydive 的叙事带动了桌面 Agent 讨论。",
+          "zh": "项目创建仅约 1 个月，总 star 数已达 40679、forks 6803，今日在搜索发现源中持续获得关注，开源桌面 Agent 的替代叙事带动了传播。",
           "en": "创建仅约 1 个月便已积累 40k+ stars, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 40,558 stars、6,783 forks，topics: ai-agent, claude, computer-use, desktop-agent, gemini，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 40,558 stars and 6,783 forks，topics: ai-agent, claude, computer-use, desktop-agent, gemini, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 40,679 stars、6,803 forks，topics: ai-agent, claude, computer-use, desktop-agent, gemini，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 40,679 stars and 6,803 forks，topics: ai-agent, claude, computer-use, desktop-agent, gemini, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察桌面 computer-use Agent 如何用“语音+屏幕”降低操作门槛，以及开源替代方案对闭源产品生态的挤压。",
+          "zh": "关注桌面级 Computer Use 产品的开源替代路径，以及语音交互与多模型兼容对用户采用的影响。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -315,26 +315,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "一个单文件 Rust CLI 工具，通过 WebRTC 将 Android 手机屏幕实时串流到 ChatGPT Skydive 的 computer-use 引擎，并执行语音或文本指令。适合用自然语言远程控制安卓手机的自动化场景。",
+          "zh": "一个单文件 Rust CLI 工具，通过 WebRTC 将 Android 手机屏幕实时串流到 ChatGPT Skydive 的计算机操作引擎，支持用语音或文本指令实时控制手机。",
           "en": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time."
         },
-        "totalStars": 849,
+        "totalStars": 869,
         "language": "Rust",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "一个单文件 Rust CLI 工具，通过 WebRTC 将 Android 手机屏幕实时串流到 ChatGPT Skydive 的 computer-use 引擎，并执行语音或文本指令。适合用自然语言远程控制安卓手机的自动化场景。",
+          "zh": "一个单文件 Rust CLI 工具，通过 WebRTC 将 Android 手机屏幕实时串流到 ChatGPT Skydive 的计算机操作引擎，支持用语音或文本指令实时控制手机。",
           "en": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time."
         },
         "todayHighlight": {
-          "zh": "项目创建仅约 1 个月，已获得 849 stars 和 135 forks，今日在 rising 发现源中升温，多语言 README 与“一句话配置”叙事降低了传播门槛。",
+          "zh": "项目创建仅约 1 个月，已获得 869 stars 和 135 forks，今日在 rising 发现源中升温，移动端接入实时 Computer Use 引擎的定位吸引了开发者关注。",
           "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 849 stars、135 forks，topics: adb, ai-agent, android, chatgpt, cli，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 849 stars and 135 forks，topics: adb, ai-agent, android, chatgpt, cli, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 869 stars、135 forks，topics: adb, ai-agent, android, chatgpt, cli，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 869 stars and 135 forks，topics: adb, ai-agent, android, chatgpt, cli, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注手机端 computer-use 工具如何把通用大模型能力接入移动设备，以及 CLI 轻量方案的产品化空间。",
+          "zh": "观察手机端 Agent 控制的产品形态，以及 CLI 工具如何降低实时屏幕串流与语音控制的接入门槛。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -355,26 +355,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "NVIDIA 开源的计算机操作 Agent 与 CLI，可在隔离的目标机器上执行桌面、浏览器和终端工作流。面向需要多桌面并行自动化的 Agent 场景，提供统一的终端入口。",
+          "zh": "NVIDIA 开源的计算机操作 Agent 与 CLI，可在隔离的目标机器上执行桌面、浏览器和终端工作流，支持从单一终端管理多个桌面环境。",
           "en": "Star NVIDIA / NOCA NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
         },
-        "totalStars": 9397,
+        "totalStars": 9574,
         "language": "Python",
         "dailyStars": 2518,
         "chineseIntro": {
-          "zh": "NVIDIA 开源的计算机操作 Agent 与 CLI，可在隔离的目标机器上执行桌面、浏览器和终端工作流。面向需要多桌面并行自动化的 Agent 场景，提供统一的终端入口。",
+          "zh": "NVIDIA 开源的计算机操作 Agent 与 CLI，可在隔离的目标机器上执行桌面、浏览器和终端工作流，支持从单一终端管理多个桌面环境。",
           "en": "Star NVIDIA / NOCA NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
         },
         "todayHighlight": {
-          "zh": "今日新增 2518 stars，总 star 数达 9397，位列全球趋势榜第 1；项目创建约 5 个月，NVIDIA 品牌与 computer-use Agent 方向共同推动其快速升温。",
+          "zh": "今日新增 2518 stars，总 star 数达 9574，位列全球趋势榜第 1；项目创建约 5 个月，NVIDIA 品牌与多桌面 Agent 叙事共同推动其快速升温。",
           "en": "登上 GitHub Trending 日榜第 1 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 2,518 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 9,397 stars、809 forks，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 9,397 stars and 809 forks, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 9,574 stars、814 forks，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 9,574 stars and 814 forks, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察大厂如何把 computer-use Agent 做成可隔离、可并行的基础设施，以及终端入口对 Agent 工作流标准化的影响。",
+          "zh": "关注大厂在 Computer Use Agent 基础设施上的布局，以及隔离执行环境对 Agent 安全落地的重要性。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -395,26 +395,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "让编程 Agent 通过代码生成电影感发布影片与动态设计，基于 Remotion 输出可播放的 launch video。适合产品发布、品牌短片和 motion design 的自动化制作场景。",
+          "zh": "让编程 Agent 通过代码生成电影级产品发布影片与动态设计，基于 Remotion 将脚本转化为可播放的动效视频，适合产品发布和品牌展示场景。",
           "en": "Cinematic launch films and motion design from code, directed by your coding agent."
         },
-        "totalStars": 10735,
+        "totalStars": 10824,
         "language": "TypeScript",
         "dailyStars": 1949,
         "chineseIntro": {
-          "zh": "让编程 Agent 通过代码生成电影感发布影片与动态设计，基于 Remotion 输出可播放的 launch video。适合产品发布、品牌短片和 motion design 的自动化制作场景。",
+          "zh": "让编程 Agent 通过代码生成电影级产品发布影片与动态设计，基于 Remotion 将脚本转化为可播放的动效视频，适合产品发布和品牌展示场景。",
           "en": "Cinematic launch films and motion design from code, directed by your coding agent."
         },
         "todayHighlight": {
-          "zh": "今日新增 1949 stars，总 star 数达 10735，位列全球趋势榜第 19；项目创建约 3 个月，Agent Skills 与“用代码做影片”的叙事在开发者圈快速传播。",
+          "zh": "今日新增 1949 stars，总 star 数达 10824，位列全球趋势榜第 19；项目创建约 3 个月，Agent Skills 与代码生成视频的结合持续获得关注。",
           "en": "登上 GitHub Trending 日榜第 19 位, 创建仅约 3 个月便已积累 10k+ stars, “一键出片”叙事在短视频创作者和 AI 内容生产圈持续传播, 今日新增 1,949 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 10,735 stars、664 forks，topics: agent-skills, claude-code, claude-skills, launch-video, motion-design，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 10,735 stars and 664 forks，topics: agent-skills, claude-code, claude-skills, launch-video, motion-design, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 10,824 stars、670 forks，topics: agent-skills, claude-code, claude-skills, launch-video, motion-design，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 10,824 stars and 670 forks，topics: agent-skills, claude-code, claude-skills, launch-video, motion-design, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注 Agent Skills 如何从代码生成延伸到视频与动效生产，评估其对营销素材工作流的替代潜力。",
+          "zh": "观察 AI 编程 Agent 从代码生成延伸到创意内容生产的边界，以及动效视频自动化对营销团队工作流的影响。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -435,26 +435,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "NVIDIA 开源的 LLM 漏洞扫描器，内置 190 多个探针，覆盖幻觉、数据泄露、提示注入、错误信息、毒性生成和越狱等风险。可对裸模型或完整应用做生成式 AI 红队评估，类似 LLM 领域的 nmap。",
+          "zh": "NVIDIA 开源的 LLM 漏洞扫描器，内置 190 多个探测项，覆盖幻觉、数据泄露、提示注入、错误信息、毒性生成和越狱等风险，可对模型或完整应用进行红队评估。",
           "en": "Star NVIDIA / garak the LLM vulnerability scanner"
         },
-        "totalStars": 12631,
+        "totalStars": 12653,
         "language": "Python",
         "dailyStars": 1025,
         "chineseIntro": {
-          "zh": "NVIDIA 开源的 LLM 漏洞扫描器，内置 190 多个探针，覆盖幻觉、数据泄露、提示注入、错误信息、毒性生成和越狱等风险。可对裸模型或完整应用做生成式 AI 红队评估，类似 LLM 领域的 nmap。",
+          "zh": "NVIDIA 开源的 LLM 漏洞扫描器，内置 190 多个探测项，覆盖幻觉、数据泄露、提示注入、错误信息、毒性生成和越狱等风险，可对模型或完整应用进行红队评估。",
           "en": "Star NVIDIA / garak the LLM vulnerability scanner"
         },
         "todayHighlight": {
-          "zh": "今日新增 1025 stars，总 star 数达 12631，位列全球趋势榜第 7；项目已创建约 44 个月，属于持续在榜的成熟安全工具，随 LLM 安全评估需求升温再次获得关注。",
+          "zh": "今日新增 1025 stars，总 star 数达 12653，位列全球趋势榜第 7；项目已创建约 44 个月，作为 LLM 安全评估工具在 AI 安全议题升温下持续获得关注。",
           "en": "登上 GitHub Trending 日榜第 7 位, 项目切中 AI/LLM/Agent 工具链的高频痛点，开发者社区采用信号明显, 今日新增 1,025 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 12,631 stars、1,883 forks，topics: ai, llm-evaluation, llm-security, security-scanners, vulnerability-assessment，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 12,631 stars and 1,883 forks，topics: ai, llm-evaluation, llm-security, security-scanners, vulnerability-assessment, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 12,653 stars、1,883 forks，topics: ai, llm-evaluation, llm-security, security-scanners, vulnerability-assessment，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 12,653 stars and 1,883 forks，topics: ai, llm-evaluation, llm-security, security-scanners, vulnerability-assessment, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注 LLM 安全扫描从研究工具走向常规评估流程，产品团队应把红队测试纳入上线前检查。",
+          "zh": "关注 LLM 应用上线前的安全评估工具链，以及红队测试如何成为 AI 产品合规与风险管理的标准环节。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -475,26 +475,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "面向设计师和开发者的 Agent Skills 合集，提供可直接交给 Codex、Claude Code、Cursor 等 AI 编程代理的 SKILL.md，用于复现落地页、游戏和影片中的页面与场景。适合用 AI 工具快速搭建应用和游戏原型的场景。",
+          "zh": "面向设计师和开发者的 Agent Skills 集合，提供来自落地页、游戏和影片项目的可复用技能文件，可交给 Codex、Claude Code、Cursor 等 AI 编程 Agent 直接使用。",
           "en": "Star MengTo / Skills Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games."
         },
-        "totalStars": 13275,
+        "totalStars": 13308,
         "language": "HTML",
         "dailyStars": 920,
         "chineseIntro": {
-          "zh": "面向设计师和开发者的 Agent Skills 合集，提供可直接交给 Codex、Claude Code、Cursor 等 AI 编程代理的 SKILL.md，用于复现落地页、游戏和影片中的页面与场景。适合用 AI 工具快速搭建应用和游戏原型的场景。",
+          "zh": "面向设计师和开发者的 Agent Skills 集合，提供来自落地页、游戏和影片项目的可复用技能文件，可交给 Codex、Claude Code、Cursor 等 AI 编程 Agent 直接使用。",
           "en": "Star MengTo / Skills Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games."
         },
         "todayHighlight": {
-          "zh": "今日新增 920 stars，总 star 数达 13275，位列全球趋势榜第 11；项目创建约 11 个月，DesignCode 课程与开源技能结合的内容叙事持续带来关注。",
+          "zh": "今日新增 920 stars，总 star 数达 13308，位列全球趋势榜第 11；项目创建约 11 个月，设计教育背景与 Agent Skills 生态的结合带来持续关注。",
           "en": "登上 GitHub Trending 日榜第 11 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 920 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 13,275 stars、1,399 forks，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 13,275 stars and 1,399 forks, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 13,308 stars、1,401 forks，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 13,308 stars and 1,401 forks, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察设计教育者如何把课程资产封装成 Agent Skills，形成“内容+工具”的产品化路径。",
+          "zh": "观察设计类 Agent Skills 如何被产品化复用，以及教育内容与开源技能库结合对开发者采用的影响。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -515,26 +515,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "收录 3913 个以上可复用 AI Agent 技能，覆盖 Claude Code、Codex、Cursor 和 Gemini CLI 等工具，并提供本地目录发现、Agent 自主选择与计划预览能力。支持 CLI、MCP 和插件接入，适合构建可复用的 Agent 工作流。",
+          "zh": "收录 3913 个以上可复用 AI Agent 技能，覆盖 Claude Code、Codex、Cursor 和 Gemini CLI 等工具，并提供本地目录发现、Agent 自主选择、计划预览以及 CLI、MCP 和插件接入能力。",
           "en": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
         },
-        "totalStars": 54322,
+        "totalStars": 54365,
         "language": "Python",
         "dailyStars": 828,
         "chineseIntro": {
-          "zh": "收录 3913 个以上可复用 AI Agent 技能，覆盖 Claude Code、Codex、Cursor 和 Gemini CLI 等工具，并提供本地目录发现、Agent 自主选择与计划预览能力。支持 CLI、MCP 和插件接入，适合构建可复用的 Agent 工作流。",
+          "zh": "收录 3913 个以上可复用 AI Agent 技能，覆盖 Claude Code、Codex、Cursor 和 Gemini CLI 等工具，并提供本地目录发现、Agent 自主选择、计划预览以及 CLI、MCP 和插件接入能力。",
           "en": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
         },
         "todayHighlight": {
-          "zh": "今日新增 828 stars，总 star 数达 54322，位列全球趋势榜第 5；项目创建约 11 个月，技能库规模与多工具兼容性使其在 Agent Skills 生态中持续获得关注。",
+          "zh": "今日新增 828 stars，总 star 数达 54365，位列全球趋势榜第 5；项目创建约 11 个月，Agent Skills 生态的快速扩张使其持续获得新增关注。",
           "en": "登上 GitHub Trending 日榜第 5 位, 总 star 数已达 54k+，持续占据 AI 开源热门榜单, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 828 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 54,322 stars、7,783 forks，topics: agent-skills, agentic-skills, ai-agent-skills, ai-agents, ai-coding，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 54,322 stars and 7,783 forks，topics: agent-skills, agentic-skills, ai-agent-skills, ai-agents, ai-coding, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 54,365 stars、7,789 forks，topics: agent-skills, agentic-skills, ai-agent-skills, ai-agents, ai-coding，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 54,365 stars and 7,789 forks，topics: agent-skills, agentic-skills, ai-agent-skills, ai-agents, ai-coding, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注 Agent Skills 从零散提示词走向可发现、可选择、可预览的技能市场，评估其作为 Agent 能力分发层的价值。",
+          "zh": "关注 Agent 技能库的规模化组织方式，以及技能发现、选择与计划预览对 Agent 工作流产品化的意义。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -555,26 +555,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "一个个人交易 Agent，支持用一条命令为 Agent 注入交易能力，覆盖算法交易、回测、多 Agent 协作和量化金融场景。适合希望用自然语言和 Agent 方式探索交易策略的用户。",
+          "zh": "个人交易 Agent 项目，通过一条命令为 AI Agent 注入交易能力，支持算法交易、回测、多 Agent 协作和 MCP 接入，面向量化金融与个人投资场景。",
           "en": "\"Vibe-Trading: Your Personal Trading Agent\""
         },
-        "totalStars": 42615,
+        "totalStars": 42672,
         "language": "Python",
         "dailyStars": 838,
         "chineseIntro": {
-          "zh": "一个个人交易 Agent，支持用一条命令为 Agent 注入交易能力，覆盖算法交易、回测、多 Agent 协作和量化金融场景。适合希望用自然语言和 Agent 方式探索交易策略的用户。",
+          "zh": "个人交易 Agent 项目，通过一条命令为 AI Agent 注入交易能力，支持算法交易、回测、多 Agent 协作和 MCP 接入，面向量化金融与个人投资场景。",
           "en": "\"Vibe-Trading: Your Personal Trading Agent\""
         },
         "todayHighlight": {
-          "zh": "今日新增 838 stars，总 star 数达 42615，位列全球趋势榜第 6；项目创建约 9 个月，多语言 README 与“个人交易 Agent”叙事在金融科技和 Agent 社区持续传播。",
+          "zh": "今日新增 838 stars，总 star 数达 42672，位列全球趋势榜第 6；项目创建约 9 个月，AI Agent 与金融交易结合的话题持续获得关注。",
           "en": "登上 GitHub Trending 日榜第 6 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 838 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 42,615 stars、6,762 forks，topics: ai-agent, algorithmic-trading, backtesting, fintech, llm，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 42,615 stars and 6,762 forks，topics: ai-agent, algorithmic-trading, backtesting, fintech, llm, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 42,672 stars、6,763 forks，topics: ai-agent, algorithmic-trading, backtesting, fintech, llm，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 42,672 stars and 6,763 forks，topics: ai-agent, algorithmic-trading, backtesting, fintech, llm, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注 Agent 在金融交易场景中的能力边界与合规风险，以及“一句话接入交易能力”的产品化表达。",
+          "zh": "观察金融场景中 Agent 产品的能力边界与风险提示设计，以及回测和多 Agent 协作如何影响用户信任。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -595,26 +595,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "开源、本地优先的 AI 会议记事本，无需机器人入会，数据存储在本地 SQLite，支持自带密钥和 Whisper 转写。定位为 Granola 的原生 Rust/GPUI 替代方案，适合注重隐私的会议记录场景。",
+          "zh": "开源、本地优先的 AI 会议记事本，无需会议机器人，数据存储在本地 SQLite，支持自带 API Key，是 Granola 的原生 Rust/GPUI 替代方案，强调隐私与离线可用。",
           "en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola."
         },
-        "totalStars": 13389,
+        "totalStars": 13432,
         "language": "Rust",
         "dailyStars": 802,
         "chineseIntro": {
-          "zh": "开源、本地优先的 AI 会议记事本，无需机器人入会，数据存储在本地 SQLite，支持自带密钥和 Whisper 转写。定位为 Granola 的原生 Rust/GPUI 替代方案，适合注重隐私的会议记录场景。",
+          "zh": "开源、本地优先的 AI 会议记事本，无需会议机器人，数据存储在本地 SQLite，支持自带 API Key，是 Granola 的原生 Rust/GPUI 替代方案，强调隐私与离线可用。",
           "en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola."
         },
         "todayHighlight": {
-          "zh": "今日新增 802 stars，总 star 数达 13389，位列全球趋势榜第 15；项目创建约 25 个月，本地优先与隐私叙事在 AI 会议工具竞争中持续获得关注。",
+          "zh": "今日新增 802 stars，总 star 数达 13432，位列全球趋势榜第 15；项目已创建约 25 个月，本地优先与隐私叙事在会议记录工具中持续获得关注。",
           "en": "登上 GitHub Trending 日榜第 15 位, MCP 工具接入成为 Agent 产品标配方向，相关 server/工具项目在开发者社区快速扩散, 今日新增 802 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 13,389 stars、1,013 forks，topics: ai-notetaker, byok, gpui, local-first, mcp，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 13,389 stars and 1,013 forks，topics: ai-notetaker, byok, gpui, local-first, mcp, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 13,432 stars、1,013 forks，topics: ai-notetaker, byok, gpui, local-first, mcp，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 13,432 stars and 1,013 forks，topics: ai-notetaker, byok, gpui, local-first, mcp, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察本地优先和 BYOK 如何成为 AI 会议工具差异化卖点，以及隐私诉求对产品架构的影响。",
+          "zh": "关注隐私敏感场景下本地优先 AI 工具的产品设计，以及 BYOK 模式对用户信任和成本控制的影响。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -641,19 +641,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "产品功能"
         },
         "summary": {
-          "zh": "OpenAI 为金融版 ChatGPT 接入 GPT-6.3 Astra，新增公司筛选器、更精准的金融搜索，并引入 LSEG 共识预期与 Grata 私营公司数据。这意味着金融专业人士可以在同一工作流中完成更深的标的评估与信息综合。",
+          "zh": "OpenAI 为金融版 ChatGPT 接入 GPT-6.3 Astra，新增公司筛选器、更精准的金融搜索，并引入 LSEG 共识预期与 Grata 私营公司数据。这意味着金融专业人士可以在同一工作流中完成更深的公司研究与投资判断。",
           "en": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
         },
         "chineseIntro": {
-          "zh": "OpenAI 为金融版 ChatGPT 接入 GPT-6.3 Astra，新增公司筛选器、更精准的金融搜索，并引入 LSEG 共识预期与 Grata 私营公司数据。这意味着金融专业人士可以在同一工作流中完成更深的标的评估与信息综合。",
+          "zh": "OpenAI 为金融版 ChatGPT 接入 GPT-6.3 Astra，新增公司筛选器、更精准的金融搜索，并引入 LSEG 共识预期与 Grata 私营公司数据。这意味着金融专业人士可以在同一工作流中完成更深的公司研究与投资判断。",
           "en": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
         },
         "todayHighlight": {
-          "zh": "OpenAI 正把前沿模型能力封装成垂直行业工作流，金融场景成为其向高价值专业服务渗透的关键切口。",
-          "en": "OpenAI 正把前沿模型能力封装成垂直行业工作流，金融场景成为其向高价值专业服务渗透的关键切口。"
+          "zh": "OpenAI 正把前沿模型能力封装成垂直行业工作流，金融场景成为其向高价值企业市场渗透的关键切口。",
+          "en": "OpenAI 正把前沿模型能力封装成垂直行业工作流，金融场景成为其向高价值企业市场渗透的关键切口。"
         },
         "pmInsight": {
-          "zh": "评估垂直 AI 产品时，应重点看数据源合作与工具调用深度是否形成壁垒，而非仅比较模型推理分数。",
+          "zh": "评估你的产品是否也能通过接入权威数据源和领域工具，把通用模型能力转化为可审计的行业决策闭环。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "High",
@@ -661,43 +661,6 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           {
             "label": "OpenAI",
             "url": "https://openai.com/index/chatgpt-financial-services-updates"
-          }
-        ]
-      },
-      {
-        "title": {
-          "zh": "Hacker News AI: AI agents do most of Anthropic's work, talking more to each other than to humans",
-          "en": "Hacker News AI: AI agents do most of Anthropic's work, talking more to each other than to humans"
-        },
-        "category": {
-          "zh": "公司动态",
-          "en": "Company update"
-        },
-        "eventType": {
-          "zh": "社区/研究信号",
-          "en": "社区/研究信号"
-        },
-        "summary": {
-          "zh": "社区讨论指出 Anthropic 内部大部分工作已由 AI agent 完成，且 agent 之间的交互频率高于与人类的交互。这暗示多 agent 协作正在从实验走向真实生产环境。",
-          "en": "Article URL: https://twitter.com/saprmarks/status/2135505059924656192 Comments URL: https://news.ycombinator.com/item?id=51018489 Points: 5 # Comments: 1"
-        },
-        "chineseIntro": {
-          "zh": "社区讨论指出 Anthropic 内部大部分工作已由 AI agent 完成，且 agent 之间的交互频率高于与人类的交互。这暗示多 agent 协作正在从实验走向真实生产环境。",
-          "en": "Article URL: https://twitter.com/saprmarks/status/2135505059924656192 Comments URL: https://news.ycombinator.com/item?id=51018489 Points: 5 # Comments: 1"
-        },
-        "todayHighlight": {
-          "zh": "若头部实验室自身已高度依赖 agent 间协作，说明组织内工作流编排的竞争焦点正从单模型能力转向多 agent 系统设计。",
-          "en": "若头部实验室自身已高度依赖 agent 间协作，说明组织内工作流编排的竞争焦点正从单模型能力转向多 agent 系统设计。"
-        },
-        "pmInsight": {
-          "zh": "可开始梳理团队内哪些重复性流程适合拆分为 agent 间任务交接，并优先设计可观测的协作日志。",
-          "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
-        },
-        "impact": "Watch",
-        "sources": [
-          {
-            "label": "Hacker News AI",
-            "url": "https://twitter.com/saprmarks/status/2135505059924656192"
           }
         ]
       },
@@ -715,19 +678,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "社区/研究信号"
         },
         "summary": {
-          "zh": "一篇独立评测对比了 Claude Opus 5.6、Sonnet 5.6、GPT-6.3 Astra 与 Gemini Helium 在 18–19 世纪俄语手写文档识别上的表现，Claude Opus 5.6 中等档位漏检错误最少且成本更低。这类长尾 OCR 场景正成为模型能力差异化的试金石。",
+          "zh": "一篇社区评测对比了 Claude Opus 5.6、Sonnet 5.6、GPT-6.3 Astra 和 Gemini Helium 等新模型识别 18–19 世纪俄语手写文档的表现，Opus 5.6 在静默错误上领先且成本更低。这为历史档案、家谱等长尾 OCR 场景提供了选型参考。",
           "en": "Article URL: https://verso-genealogy.github.io/articles/en/december/ Comments URL: https://news.ycombinator.com/item?id=51014871 Points: 2 # Comments: 0"
         },
         "chineseIntro": {
-          "zh": "一篇独立评测对比了 Claude Opus 5.6、Sonnet 5.6、GPT-6.3 Astra 与 Gemini Helium 在 18–19 世纪俄语手写文档识别上的表现，Claude Opus 5.6 中等档位漏检错误最少且成本更低。这类长尾 OCR 场景正成为模型能力差异化的试金石。",
+          "zh": "一篇社区评测对比了 Claude Opus 5.6、Sonnet 5.6、GPT-6.3 Astra 和 Gemini Helium 等新模型识别 18–19 世纪俄语手写文档的表现，Opus 5.6 在静默错误上领先且成本更低。这为历史档案、家谱等长尾 OCR 场景提供了选型参考。",
           "en": "Article URL: https://verso-genealogy.github.io/articles/en/december/ Comments URL: https://news.ycombinator.com/item?id=51014871 Points: 2 # Comments: 0"
         },
         "todayHighlight": {
-          "zh": "评测显示同一模型在不同 effort 档位下错误率与成本差异显著，说明推理预算配置本身已成为产品决策变量。",
-          "en": "评测显示同一模型在不同 effort 档位下错误率与成本差异显著，说明推理预算配置本身已成为产品决策变量。"
+          "zh": "该评测显示模型在专业文档识别上的差距仍显著，垂直场景的模型选型不能只看通用榜单。",
+          "en": "该评测显示模型在专业文档识别上的差距仍显著，垂直场景的模型选型不能只看通用榜单。"
         },
         "pmInsight": {
-          "zh": "在文档识别类产品中，应把模型 effort 档位与人工校对成本一起纳入默认配置策略，而非固定使用最高档。",
+          "zh": "为你的文档处理场景建立包含静默错误率和人工复核成本的内部评测集，而不是直接采用通用模型排名。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Watch",
@@ -752,19 +715,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "社区/研究信号"
         },
         "summary": {
-          "zh": "Google 汇总了 2026 年 Gemini、Gemini Notebook、搜索 AI Mode、Google Photos 等产品的 70 条实用提示词与技巧。这是官方在提示词教育层面的持续投入，意在降低用户上手门槛。",
+          "zh": "Google 汇总了 2026 年针对 Gemini、Gemini Notebook、搜索 AI 模式、Google Photos 等产品的 70 条实用提示词与技巧。这反映了 Google 正通过提示词教育来提升其 AI 产品矩阵的日常使用深度。",
           "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp\">Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
         },
         "chineseIntro": {
-          "zh": "Google 汇总了 2026 年 Gemini、Gemini Notebook、搜索 AI Mode、Google Photos 等产品的 70 条实用提示词与技巧。这是官方在提示词教育层面的持续投入，意在降低用户上手门槛。",
+          "zh": "Google 汇总了 2026 年针对 Gemini、Gemini Notebook、搜索 AI 模式、Google Photos 等产品的 70 条实用提示词与技巧。这反映了 Google 正通过提示词教育来提升其 AI 产品矩阵的日常使用深度。",
           "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp\">Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
         },
         "todayHighlight": {
-          "zh": "官方提示词合集已成为大厂争夺用户习惯的软性入口，反映产品竞争正从功能列表延伸到使用范式教育。",
-          "en": "官方提示词合集已成为大厂争夺用户习惯的软性入口，反映产品竞争正从功能列表延伸到使用范式教育。"
+          "zh": "提示词内容成为大厂推动 AI 功能采纳的轻量运营手段，也侧面暴露了各产品的能力边界与高频场景。",
+          "en": "提示词内容成为大厂推动 AI 功能采纳的轻量运营手段，也侧面暴露了各产品的能力边界与高频场景。"
         },
         "pmInsight": {
-          "zh": "可借鉴其按产品场景分类的提示词组织方式，把高频任务模板直接嵌入产品引导而非放在帮助中心。",
+          "zh": "拆解这份清单中高频出现的任务类型，判断哪些能力值得产品化内置，而不是依赖用户自行编写提示词。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Watch",
@@ -785,26 +748,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "Company update"
         },
         "eventType": {
-          "zh": "新模型/新能力",
-          "en": "新模型/新能力"
+          "zh": "生态合作",
+          "en": "生态合作"
         },
         "summary": {
-          "zh": "Claude Opus 5.6 与 Sonnet 5.6 在 GitHub Copilot 正式可用，Opus 5.6 面向 agentic 编码与长任务，Sonnet 5.6 面向日常编码，且 Opus 5.6 默认需要数据保留以运行安全分类器。这为开发者提供了更强的多步编码能力，同时带来数据合规取舍。",
+          "zh": "GitHub Copilot 正式上线 Claude Opus 5.6 与 Sonnet 5.6，Opus 5.6 面向智能体编码和长任务，Sonnet 5.6 覆盖日常编码，均按提供商列表价计费。这使 Copilot 用户可以在同一订阅内按任务复杂度选择模型。",
           "en": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitHub Blog."
         },
         "chineseIntro": {
-          "zh": "Claude Opus 5.6 与 Sonnet 5.6 在 GitHub Copilot 正式可用，Opus 5.6 面向 agentic 编码与长任务，Sonnet 5.6 面向日常编码，且 Opus 5.6 默认需要数据保留以运行安全分类器。这为开发者提供了更强的多步编码能力，同时带来数据合规取舍。",
+          "zh": "GitHub Copilot 正式上线 Claude Opus 5.6 与 Sonnet 5.6，Opus 5.6 面向智能体编码和长任务，Sonnet 5.6 覆盖日常编码，均按提供商列表价计费。这使 Copilot 用户可以在同一订阅内按任务复杂度选择模型。",
           "en": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitHub Blog."
         },
         "todayHighlight": {
-          "zh": "Anthropic 新模型同步进入 Copilot，意味着编码 agent 的模型选择权正成为开发者工具链的核心竞争维度。",
-          "en": "Anthropic 新模型同步进入 Copilot，意味着编码 agent 的模型选择权正成为开发者工具链的核心竞争维度。"
+          "zh": "Anthropic 最新模型同步进入 GitHub 分发渠道，说明编码智能体的模型竞争已转向开发者工作流入口的卡位。",
+          "en": "Anthropic 最新模型同步进入 GitHub 分发渠道，说明编码智能体的模型竞争已转向开发者工作流入口的卡位。"
         },
         "pmInsight": {
-          "zh": "面向企业客户时，应提前明确 Opus 5.6 的数据保留默认策略与 ZDR 资格条件，避免合规审查成为采用障碍。",
+          "zh": "关注 Copilot 中不同模型的默认选择与用量计费策略，评估你的编码产品是否需要提供多模型路由与成本可见性。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
-        "impact": "High",
+        "impact": "Medium",
         "sources": [
           {
             "label": "GitHub Changelog",
@@ -826,19 +789,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "API/定价"
         },
         "summary": {
-          "zh": "Vercel AI Gateway 上线批处理 beta，支持评估、分类、批量抽取等异步文本生成任务，按各供应商的批量折扣价计费，且不存储提示词与响应。这降低了开发者做大规模离线推理的成本与合规负担。",
+          "zh": "Vercel AI Gateway 推出批处理测试版，支持评估、分类、批量抽取等异步文本生成任务，按各提供商折扣批处理价格计费，且不存储提示词与响应。开发者可通过修改 baseURL 或使用 AI SDK 统一接入多家批处理 API。",
           "en": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices.Zero payload storage on Vercel: AI Gateway streams jobs straight to each provider's native batch API without storing prompts or responses.Drop-in SDKs and AI SDK: Point existing OpenAI Batch (for OpenAI mod"
         },
         "chineseIntro": {
-          "zh": "Vercel AI Gateway 上线批处理 beta，支持评估、分类、批量抽取等异步文本生成任务，按各供应商的批量折扣价计费，且不存储提示词与响应。这降低了开发者做大规模离线推理的成本与合规负担。",
+          "zh": "Vercel AI Gateway 推出批处理测试版，支持评估、分类、批量抽取等异步文本生成任务，按各提供商折扣批处理价格计费，且不存储提示词与响应。开发者可通过修改 baseURL 或使用 AI SDK 统一接入多家批处理 API。",
           "en": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices.Zero payload storage on Vercel: AI Gateway streams jobs straight to each provider's native batch API without storing prompts or responses.Drop-in SDKs and AI SDK: Point existing OpenAI Batch (for OpenAI mod"
         },
         "todayHighlight": {
-          "zh": "网关层统一批处理接口正在削弱单一模型供应商的锁定效应，开发者可在不改代码的情况下切换批量能力。",
-          "en": "网关层统一批处理接口正在削弱单一模型供应商的锁定效应，开发者可在不改代码的情况下切换批量能力。"
+          "zh": "批处理能力被统一到网关层，意味着多模型成本优化和异步任务编排正在成为 AI 基础设施的标配竞争点。",
+          "en": "批处理能力被统一到网关层，意味着多模型成本优化和异步任务编排正在成为 AI 基础设施的标配竞争点。"
         },
         "pmInsight": {
-          "zh": "若产品含离线评估或批量抽取功能，可评估通过网关批处理替代自建队列，重点核算折扣价与零存储带来的合规收益。",
+          "zh": "梳理产品中可异步化的评估、分类和抽取任务，测算批处理折扣对单位推理成本的改善空间。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Medium",
@@ -846,6 +809,43 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           {
             "label": "Vercel AI",
             "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway"
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "Product Hunt AI: Claude Opus 5.6",
+          "en": "Product Hunt AI: Claude Opus 5.6"
+        },
+        "category": {
+          "zh": "公司动态",
+          "en": "Company update"
+        },
+        "eventType": {
+          "zh": "新模型/新能力",
+          "en": "新模型/新能力"
+        },
+        "summary": {
+          "zh": "Anthropic 的 Claude Opus 5.6 在 Product Hunt 上被定位为面向编码、设计和 3D 构建的新模型。这显示新模型正通过开发者社区快速建立场景认知。",
+          "en": "<p> Anthropic's new model for coding, design and 3D builds </p> <p> <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375417?app_id=339\">Link</a> </p>"
+        },
+        "chineseIntro": {
+          "zh": "Anthropic 的 Claude Opus 5.6 在 Product Hunt 上被定位为面向编码、设计和 3D 构建的新模型。这显示新模型正通过开发者社区快速建立场景认知。",
+          "en": "<p> Anthropic's new model for coding, design and 3D builds </p> <p> <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375417?app_id=339\">Link</a> </p>"
+        },
+        "todayHighlight": {
+          "zh": "Opus 5.6 同时出现在 Copilot 与社区榜单，表明其发布节奏正与开发者工具生态紧密联动。",
+          "en": "Opus 5.6 同时出现在 Copilot 与社区榜单，表明其发布节奏正与开发者工具生态紧密联动。"
+        },
+        "pmInsight": {
+          "zh": "跟踪 Product Hunt 等社区对 Opus 5.6 在设计和 3D 场景的实际反馈，判断是否值得纳入你的多模型能力矩阵。",
+          "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
+        },
+        "impact": "Watch",
+        "sources": [
+          {
+            "label": "Product Hunt AI",
+            "url": "https://www.producthunt.com/products/claude"
           }
         ]
       }
