@@ -44,44 +44,102 @@ export const DAILY_BRIEFS: DailyBrief[] = [
       "en": "Latest"
     },
     "title": {
-      "zh": "Agent 基础设施升温：路由、数据管道与端侧能力成焦点",
-      "en": "Agent Infrastructure Heats Up: Routing, Data Pipelines, and On-Device Capabilities Take Center Stage"
+      "zh": "Agent 基础设施与垂直工作流同步升温",
+      "en": "Agent Infrastructure and Vertical Workflows Heat Up Together"
     },
     "editorNote": {
-      "zh": "今日 GitHub 与公司动态共同指向 Agent 落地的基础层：模型路由从大厂能力下沉为独立产品，跨平台数据获取与文档解析工具持续在榜，端侧语音识别与移动设备自动化也在升温。值得产品经理关注的是，成本控制与数据接入正在成为 Agent 规模化的关键瓶颈。",
-      "en": "Today's GitHub and company updates converge on the infrastructure layer for agent deployment: model routing is moving from big-tech capability to standalone products, cross-platform data access and document parsing tools remain on the trending list, and on-device speech recognition and mobile automation are warming up. The key takeaway for PMs is that cost control and data access are becoming critical bottlenecks for scaling agents."
+      "zh": "今日主线不在单一模型发布，而在 Agent 的「数据入口、执行环境、成本路由」三层基础设施同时获得关注；同时 OpenAI 与 Google 把 AI 推向金融与个人目标管理等垂直工作流。",
+      "en": "Today's main thread is not a single model launch but simultaneous attention on three layers of agent infrastructure—data access, execution environments, and cost routing—while OpenAI and Google push AI into vertical workflows such as finance and personal goal management."
     },
     "keyTakeaway": {
-      "zh": "Agent 竞争正从模型能力转向基础设施效率：路由层、数据管道和端侧能力成为新的价值捕获点，产品经理应优先评估成本优化与数据接入方案。",
-      "en": "Agent competition is shifting from model capability to infrastructure efficiency: routing layers, data pipelines, and on-device capabilities are becoming new value capture points. PMs should prioritize evaluating cost optimization and data access solutions."
+      "zh": "Agent 生态的竞争重心正从「模型能力」转向「数据管道 + 执行环境 + 成本路由」的基础设施层，同时垂直工作流（金融、个人目标管理）成为大厂抢占下一代使用习惯的入口。",
+      "en": "The competitive focus in the agent ecosystem is shifting from model capability to infrastructure—data pipelines, execution environments, and cost routing—while vertical workflows such as finance and personal goal management become entry points for incumbents to capture next-generation usage habits."
     },
     "signals": [
       {
         "title": {
-          "zh": "模型路由从大厂能力下沉为独立产品，成本优化成 Agent 规模化关键",
-          "en": "Model Routing Moves from Big-Tech Capability to Standalone Products; Cost Optimization Becomes Key to Scaling Agents"
+          "zh": "Agent 数据管道组件持续在榜，跨平台内容读取成为刚需",
+          "en": "Agent Data Pipeline Components Stay on Trend; Cross-Platform Content Access Becomes a Must-Have"
         },
         "category": {
-          "zh": "基础设施与成本",
-          "en": "Infrastructure & Cost"
+          "zh": "开源与开发者生态",
+          "en": "Open Source & Developer Ecosystem"
         },
         "summary": {
-          "zh": "Vercel AI Gateway 上线 Auto Routing 公测，按请求难度自动路由到基准评分模型并记录决策；Hacker News 上的 Relay 宣称可按任务复杂度路由请求、降低最高 75% token 成本；IBM 发布 Granite Switch 4.1.2，让小型 Switch 模型与闭源前沿模型协同工作。三源共同指向路由层正在成为独立价值层。",
-          "en": "Vercel AI Gateway launched Auto Routing in public beta, routing requests by difficulty to benchmark-scored models and logging decisions; Relay on Hacker News claims to route requests by task complexity and cut token costs by up to 75%; IBM released Granite Switch 4.1.2, enabling small Switch models to collaborate with closed frontier models. All three point to routing becoming a standalone value layer."
+          "zh": "Agent-Reach 今日新增 2,232 stars、总 star 近 13 万，提供读取 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台的统一 CLI；MinerU 今日新增 1,071 stars，负责将 PDF/Office 转为 LLM 可用格式。两者同属 Agent 数据入口层，持续获得新增关注。",
+          "en": "Agent-Reach added 2,232 stars today (nearly 130k total), offering a unified CLI to read Twitter, Reddit, YouTube, GitHub, Bilibili, and Xiaohongshu; MinerU added 1,071 stars today, converting PDF/Office files into LLM-ready formats. Both sit in the agent data-access layer and continue to gain attention."
         },
         "pmInsight": {
-          "zh": "路由层正在从大厂内置能力变为可独立采购的基础设施，这意味着 Agent 产品的成本结构可能被重新定义。产品经理应评估自身 Agent 工作流中是否存在可路由的异构任务，并测试路由方案对质量与成本的实际影响，而非默认使用单一旗舰模型。",
-          "en": "Routing is shifting from a built-in big-tech feature to independently purchasable infrastructure, which could redefine the cost structure of agent products. PMs should assess whether their agent workflows contain routable heterogeneous tasks and test the actual quality-cost impact of routing solutions rather than defaulting to a single flagship model."
+          "zh": "Agent 的能力上限越来越取决于「能读到什么数据」，而非单纯模型参数。数据接入与文档预处理正在成为可复用的基础设施，产品团队应评估自建还是接入这类组件，避免在数据管道上重复投入。",
+          "en": "An agent's ceiling increasingly depends on what data it can read rather than raw model parameters. Data access and document preprocessing are becoming reusable infrastructure; product teams should evaluate build-vs-integrate to avoid duplicating pipeline work."
         },
-        "impact": "High",
+        "impact": "Medium",
         "sources": [
           {
-            "label": "Vercel AI Gateway Auto Routing",
-            "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
+            "label": "GitHub: Panniantong/Agent-Reach",
+            "url": "https://github.com/Panniantong/Agent-Reach"
           },
           {
-            "label": "Hacker News: Relay",
-            "url": "https://trynavix.com/"
+            "label": "GitHub: opendatalab/MinerU",
+            "url": "https://github.com/opendatalab/MinerU"
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "桌面与移动端 Agent 执行环境升温，本地优先与真机部署并行",
+          "en": "Desktop and Mobile Agent Execution Environments Heat Up; Local-First and Real-Device Deployment Run in Parallel"
+        },
+        "category": {
+          "zh": "Agent 执行环境",
+          "en": "Agent Execution Environments"
+        },
+        "summary": {
+          "zh": "freefall 以语音与屏幕控制 macOS，总 star 达 46,600、fork 7,630；BUADive 用 Rust 构建跨平台 Computer Use Agent，支持任务中语音改指令；lusor 今日新增 920 stars，支持云端大规模部署真实 iPhone/Android 设备。三者分别覆盖桌面本地执行与移动真机执行。",
+          "en": "freefall controls macOS via voice and screen, with 46,600 stars and 7,630 forks; BUADive is a Rust-built cross-platform Computer Use Agent supporting mid-task voice instruction changes; lusor added 920 stars today, enabling cloud-scale deployment of real iPhone/Android devices. Together they cover desktop local execution and mobile real-device execution."
+        },
+        "pmInsight": {
+          "zh": "Agent 的「手」正在从浏览器扩展到桌面与真机，执行环境的可靠性、权限与可观测性将成为产品差异点。团队应优先明确目标执行环境（桌面/移动/云端），并提前设计权限边界与失败回滚机制。",
+          "en": "Agents' 'hands' are expanding from browsers to desktops and real devices; reliability, permissions, and observability of execution environments will become differentiators. Teams should first clarify target environments (desktop/mobile/cloud) and design permission boundaries and rollback mechanisms early."
+        },
+        "impact": "Medium",
+        "sources": [
+          {
+            "label": "GitHub: walidboulanouar/freefall",
+            "url": "https://github.com/walidboulanouar/freefall"
+          },
+          {
+            "label": "GitHub: AliSharjeell/BUADive",
+            "url": "https://github.com/AliSharjeell/BUADive"
+          },
+          {
+            "label": "GitHub: lusor-ai/lusor",
+            "url": "https://github.com/lusor-ai/lusor"
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "模型路由与模块化适配器走向平台标配，成本与质量平衡被产品化",
+          "en": "Model Routing and Modular Adapters Become Platform Defaults; Cost-Quality Balancing Gets Productized"
+        },
+        "category": {
+          "zh": "模型平台与成本治理",
+          "en": "Model Platform & Cost Governance"
+        },
+        "summary": {
+          "zh": "Vercel AI Gateway 上线 Auto Routing 公测，按请求难度在基准评分模型池中自动路由并记录决策；IBM Granite Switch 4.1.2 以 MCP 服务器形式提供查询澄清、可回答性检查、幻觉检测与引用生成等适配器，供任意模型调用。",
+          "en": "Vercel AI Gateway launched Auto Routing in public beta, routing by request difficulty across a benchmark-scored model pool and logging decisions; IBM Granite Switch 4.1.2 offers query clarification, answerability checks, hallucination detection, and citation generation as MCP-server adapters callable by any model."
+        },
+        "pmInsight": {
+          "zh": "路由与安全适配正从自建能力变成平台标配，这会降低多模型编排的门槛，也会让「成本可控的稳定输出」成为可比较的产品指标。产品团队应开始记录路由决策与质量/成本数据，为后续选型与定价提供依据。",
+          "en": "Routing and safety adapters are moving from in-house capabilities to platform defaults, lowering the barrier to multi-model orchestration and making 'stable output at controllable cost' a comparable product metric. Teams should start logging routing decisions and quality/cost data to inform future selection and pricing."
+        },
+        "impact": "Medium",
+        "sources": [
+          {
+            "label": "Vercel: Auto Routing on AI Gateway",
+            "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
           },
           {
             "label": "Hugging Face: Granite Switch 4.1.2",
@@ -91,71 +149,30 @@ export const DAILY_BRIEFS: DailyBrief[] = [
       },
       {
         "title": {
-          "zh": "Agent 数据管道与文档解析工具持续在榜，信息接入层热度上升",
-          "en": "Agent Data Pipelines and Document Parsing Tools Remain on Trending Lists; Information Access Layer Heats Up"
+          "zh": "大厂把 AI 推向垂直工作流：金融专业助手与个人目标管理",
+          "en": "Incumbents Push AI into Vertical Workflows: Professional Finance Assistants and Personal Goal Management"
         },
         "category": {
-          "zh": "数据与工具链",
-          "en": "Data & Toolchain"
+          "zh": "垂直场景与产品功能",
+          "en": "Vertical Scenarios & Product Features"
         },
         "summary": {
-          "zh": "Agent-Reach 今日新增 2232 stars、全球榜第 9，提供跨 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台的统一 CLI 数据读取能力；MinerU 今日新增 1071 stars、全球榜第 10，持续作为文档转 Markdown/JSON 的基础工具；Horizon 今日新增 1853 stars、全球榜第 2，以 LLM 过滤噪音提炼信号。三者共同构成 Agent 的信息输入层。",
-          "en": "Agent-Reach added 2,232 stars today (global #9), offering a unified CLI to read from Twitter, Reddit, YouTube, GitHub, Bilibili, Xiaohongshu and more; MinerU added 1,071 stars today (global #10), continuing as a foundational document-to-Markdown/JSON tool; Horizon added 1,853 stars today (global #2), using LLMs to filter noise and extract signals. Together they form the information input layer for agents."
+          "zh": "OpenAI 为金融服务版 ChatGPT 接入 GPT-6.3 Astra，增强金融推理与搜索，并引入 LSEG 共识预期和 Grata 私营公司数据；Google 展示用 AI Mode、Search Live、Personal Intelligence 与 Google Flights 帮助用户坚持 2027 年新年计划。",
+          "en": "OpenAI integrated GPT-6.3 Astra into ChatGPT for Financial Services, enhancing financial reasoning and search and adding LSEG consensus estimates and Grata private-company data; Google showed how AI Mode, Search Live, Personal Intelligence, and Google Flights help users stick to 2027 New Year resolutions."
         },
         "pmInsight": {
-          "zh": "Agent 的差异化越来越取决于能接入什么数据、以多低成本接入。产品经理应把数据管道视为产品能力而非工程细节，评估是否需要在自有 Agent 中集成跨平台读取与文档解析能力，并关注这些工具的许可与稳定性风险。",
-          "en": "Agent differentiation increasingly depends on what data can be accessed and at what cost. PMs should treat data pipelines as product capability rather than engineering detail, assess whether to integrate cross-platform reading and document parsing into their own agents, and watch for licensing and stability risks of these tools."
+          "zh": "两家都在用「专用模型/能力 + 专业或高频数据源」切入具体工作流，而非停留在通用问答。垂直产品团队应审视自身数据源是否构成壁垒，并评估与通用助手协作而非正面竞争。",
+          "en": "Both are entering specific workflows with dedicated models/capabilities plus professional or high-frequency data sources rather than generic Q&A. Vertical product teams should examine whether their data sources form a moat and consider collaborating with general assistants rather than competing head-on."
         },
-        "impact": "Medium",
+        "impact": "High",
         "sources": [
           {
-            "label": "Agent-Reach",
-            "url": "https://github.com/Panniantong/Agent-Reach"
+            "label": "OpenAI: ChatGPT for Financial Services",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates"
           },
           {
-            "label": "MinerU",
-            "url": "https://github.com/opendatalab/MinerU"
-          },
-          {
-            "label": "Horizon",
-            "url": "https://github.com/Thysrael/Horizon"
-          }
-        ]
-      },
-      {
-        "title": {
-          "zh": "端侧语音与移动设备 Agent 升温，桌面与手机自动化叙事扩散",
-          "en": "On-Device Speech and Mobile Device Agents Warm Up; Desktop and Phone Automation Narratives Spread"
-        },
-        "category": {
-          "zh": "端侧与交互",
-          "en": "On-Device & Interaction"
-        },
-        "summary": {
-          "zh": "Telegram 推出 TinyASR，支持 75 种语言离线语音转文字，单模型约 35MB；lusor 今日新增 920 stars、全球榜第 6，将 Agent 部署到云端真实 iPhone 和 Android 设备；freefall 总 star 超 4.6 万，定位为 OpenAI Skydive 的开源替代；BUADive 以 Rust 构建低延迟桌面代理并支持任务中语音改指令。端侧语音与设备自动化正在形成新的交互层。",
-          "en": "Telegram launched TinyASR, supporting offline speech-to-text in 75 languages with a ~35MB model; lusor added 920 stars today (global #6), deploying agents to real cloud-hosted iPhones and Android devices; freefall has over 46,000 stars and positions itself as an open-source alternative to OpenAI Skydive; BUADive is a Rust-built low-latency desktop agent supporting mid-task voice instruction changes. On-device speech and device automation are forming a new interaction layer."
-        },
-        "pmInsight": {
-          "zh": "端侧语音识别与设备自动化的组合，可能让「语音指挥 Agent 操作设备」从演示走向可用。产品经理应关注 TinyASR 这类小模型在隐私敏感与低延迟场景的可行性，并评估移动端 Agent 自动化在测试、客服或运营场景中的落地路径。",
-          "en": "The combination of on-device speech recognition and device automation could move 'voice-commanded agents operating devices' from demo to usable. PMs should watch the feasibility of small models like TinyASR in privacy-sensitive and low-latency scenarios, and evaluate deployment paths for mobile agent automation in testing, customer service, or operations."
-        },
-        "impact": "Watch",
-        "sources": [
-          {
-            "label": "Product Hunt: TinyASR by Telegram",
-            "url": "https://www.producthunt.com/products/telegram-messenger"
-          },
-          {
-            "label": "lusor",
-            "url": "https://github.com/lusor-ai/lusor"
-          },
-          {
-            "label": "freefall",
-            "url": "https://github.com/walidboulanouar/freefall"
-          },
-          {
-            "label": "BUADive",
-            "url": "https://github.com/AliSharjeell/BUADive"
+            "label": "Google: 6 ways to stick to your 2027 resolutions with Search",
+            "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
           }
         ]
       }
@@ -163,67 +180,63 @@ export const DAILY_BRIEFS: DailyBrief[] = [
     "opportunities": [
       {
         "title": {
-          "zh": "为 Agent 产品内置「任务路由 + 成本看板」的可验证假设",
-          "en": "Verifiable Hypothesis: Build 'Task Routing + Cost Dashboard' into Agent Products"
+          "zh": "假设：为 Agent 产品提供「数据管道 + 执行环境」可观测面板",
+          "en": "Hypothesis: An Observability Panel for Agent Data Pipelines and Execution Environments"
         },
         "category": {
-          "zh": "成本优化产品机会",
-          "en": "Cost Optimization Product Opportunity"
+          "zh": "产品机会",
+          "en": "Product Opportunity"
         },
         "summary": {
-          "zh": "基于 Vercel Auto Routing、Relay 与 Granite Switch 的信号，假设：在 Agent 工作流中引入按任务复杂度路由的中间层，并配套展示每次路由决策与 token 成本，可在不显著降低任务成功率的前提下将推理成本降低 30% 以上。验证方式：选取 3 类典型任务（检索、生成、校验），对比单模型与路由方案的成功率与成本。",
-          "en": "Based on signals from Vercel Auto Routing, Relay, and Granite Switch, hypothesis: introducing a complexity-based routing layer into agent workflows with per-decision and token cost visibility can cut inference cost by 30%+ without significantly reducing task success rate. Validation: pick 3 typical task types (retrieval, generation, verification) and compare success rate and cost between single-model and routed setups."
+          "zh": "基于 Agent-Reach、MinerU 等数据入口组件与 freefall、lusor 等执行环境的升温，可验证假设：团队在接入多个数据源与执行环境后，最痛的是失败定位与权限审计。可先做一个轻量面板，记录每次数据读取来源、执行动作与失败原因，观察是否提升 Agent 任务成功率与排障效率。",
+          "en": "Given the rise of data-access components like Agent-Reach and MinerU and execution environments like freefall and lusor, a testable hypothesis: after integrating multiple data sources and execution environments, teams' biggest pain is failure localization and permission auditing. Start with a lightweight panel logging each data read, action, and failure reason, and observe whether it improves task success rate and troubleshooting efficiency."
         },
         "pmInsight": {
-          "zh": "成本看板本身可能成为差异化功能，尤其面向企业客户。产品经理应先用小规模 A/B 验证路由对成功率的影响，再决定是否将路由层产品化。",
-          "en": "A cost dashboard itself could become a differentiating feature, especially for enterprise customers. PMs should first run a small-scale A/B to validate routing's impact on success rate before deciding whether to productize the routing layer."
+          "zh": "可观测性是 Agent 从 demo 走向生产的关键缺口，先做轻量记录与回放，比直接做完整平台更容易验证需求。",
+          "en": "Observability is a key gap between agent demos and production; starting with lightweight logging and replay is easier to validate than building a full platform."
         },
         "impact": "Medium",
         "sources": [
           {
-            "label": "Vercel AI Gateway Auto Routing",
-            "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
+            "label": "GitHub: Panniantong/Agent-Reach",
+            "url": "https://github.com/Panniantong/Agent-Reach"
           },
           {
-            "label": "Hacker News: Relay",
-            "url": "https://trynavix.com/"
+            "label": "GitHub: walidboulanouar/freefall",
+            "url": "https://github.com/walidboulanouar/freefall"
           },
           {
-            "label": "Hugging Face: Granite Switch 4.1.2",
-            "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+            "label": "GitHub: lusor-ai/lusor",
+            "url": "https://github.com/lusor-ai/lusor"
           }
         ]
       },
       {
         "title": {
-          "zh": "「离线语音 + 设备 Agent」在隐私敏感场景的落地假设",
-          "en": "Hypothesis: 'Offline Speech + Device Agent' for Privacy-Sensitive Scenarios"
+          "zh": "假设：垂直助手以「专业数据源 + 路由策略」构建差异化",
+          "en": "Hypothesis: Vertical Assistants Differentiate via Professional Data Sources and Routing Policies"
         },
         "category": {
-          "zh": "端侧交互机会",
-          "en": "On-Device Interaction Opportunity"
+          "zh": "产品机会",
+          "en": "Product Opportunity"
         },
         "summary": {
-          "zh": "基于 TinyASR 的 35MB 离线多语言 ASR 与 lusor、BUADive 的设备自动化能力，假设：在客服质检、现场巡检或移动测试等隐私敏感、低延迟场景中，端侧语音指令 + 设备 Agent 的组合可替代部分云端方案，且部署成本更低。验证方式：在单一场景做原型，对比端侧与云端方案的延迟、隐私合规成本与任务完成率。",
-          "en": "Based on TinyASR's 35MB offline multilingual ASR and device automation from lusor and BUADive, hypothesis: in privacy-sensitive, low-latency scenarios such as customer service QA, field inspection, or mobile testing, on-device voice commands plus device agents can replace some cloud solutions at lower deployment cost. Validation: build a prototype in one scenario and compare latency, privacy compliance cost, and task completion rate between on-device and cloud setups."
+          "zh": "结合 OpenAI 金融版接入 LSEG/Grata 数据与 Vercel Auto Routing 的平台化，可验证假设：垂直助手用户愿意为「可追溯的专业数据引用 + 按问题难度自动选模型」付费。可先在小范围用户中对比「固定模型」与「自动路由 + 引用」两种模式的留存与付费意愿。",
+          "en": "Combining OpenAI's financial edition with LSEG/Grata data and Vercel's productized Auto Routing, a testable hypothesis: vertical assistant users will pay for traceable professional citations plus difficulty-based model routing. Run a small-scale comparison of retention and willingness to pay between fixed-model and auto-routing-with-citations modes."
         },
         "pmInsight": {
-          "zh": "端侧方案的价值主张是隐私与延迟，而非绝对能力。产品经理应优先选择对数据出境敏感、且任务步骤相对固定的场景切入，避免与通用云端 Agent 正面竞争。",
-          "en": "The value proposition of on-device solutions is privacy and latency, not absolute capability. PMs should prioritize scenarios sensitive to data egress with relatively fixed task steps, avoiding head-on competition with general cloud agents."
+          "zh": "专业数据引用是垂直助手相对通用模型的可见差异点，路由则直接影响成本结构，两者结合值得用小规模实验验证。",
+          "en": "Professional citations are a visible differentiator versus general models, while routing directly affects cost structure; the combination merits a small-scale experiment."
         },
-        "impact": "Watch",
+        "impact": "Medium",
         "sources": [
           {
-            "label": "Product Hunt: TinyASR by Telegram",
-            "url": "https://www.producthunt.com/products/telegram-messenger"
+            "label": "OpenAI: ChatGPT for Financial Services",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates"
           },
           {
-            "label": "lusor",
-            "url": "https://github.com/lusor-ai/lusor"
-          },
-          {
-            "label": "BUADive",
-            "url": "https://github.com/AliSharjeell/BUADive"
+            "label": "Vercel: Auto Routing on AI Gateway",
+            "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
           }
         ]
       }
@@ -239,26 +252,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "用 Blood 语言从零编写的无头浏览器，单文件 26MB 即可完成网页抓取、截图与自动化，兼容 Playwright、Puppeteer、Selenium 和 MCP 协议。适合需要轻量、无 Chromium 依赖的爬虫与自动化场景。",
+          "zh": "一个用 Blood 语言从零编写的无头浏览器，单文件仅 26MB，支持 HTML 解析、Markdown 转换、截图，并兼容 Playwright、Puppeteer、Selenium 和 MCP 协议，专为网页抓取与自动化场景设计。",
           "en": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
         },
-        "totalStars": 4500,
+        "totalStars": 4531,
         "language": "JavaScript",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "用 Blood 语言从零编写的无头浏览器，单文件 26MB 即可完成网页抓取、截图与自动化，兼容 Playwright、Puppeteer、Selenium 和 MCP 协议。适合需要轻量、无 Chromium 依赖的爬虫与自动化场景。",
+          "zh": "一个用 Blood 语言从零编写的无头浏览器，单文件仅 26MB，支持 HTML 解析、Markdown 转换、截图，并兼容 Playwright、Puppeteer、Selenium 和 MCP 协议，专为网页抓取与自动化场景设计。",
           "en": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
         },
         "todayHighlight": {
-          "zh": "项目创建仅约 1 个月，已积累 4.5k stars，今日在 rising 榜单获得关注，其「单文件浏览器」的轻量叙事在自动化开发者中快速传播。",
+          "zh": "项目创建仅约一个月，已积累 4,531 stars，今日在 rising 榜单中获得关注，轻量单文件浏览器叙事对自动化开发者有吸引力。",
           "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, MCP 工具接入成为 Agent 产品标配方向，相关 server/工具项目在开发者社区快速扩散."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 4,500 stars、319 forks，topics: automation, blood, browser, cdp, headless-browser，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 4,500 stars and 319 forks，topics: automation, blood, browser, cdp, headless-browser, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 4,531 stars、325 forks，topics: automation, blood, browser, cdp, headless-browser，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 4,531 stars and 325 forks，topics: automation, blood, browser, cdp, headless-browser, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注无头浏览器在 AI Agent 工具链中的轻量化替代趋势，以及单文件分发对部署体验的改善。",
+          "zh": "关注无头浏览器在 AI Agent 工具链中的轻量化替代机会，以及 MCP 协议集成对自动化工作流的影响。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -279,26 +292,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "macOS 上的语音+屏幕控制 AI 代理，支持任意模型，通过语音指令操作桌面应用，定位为 OpenAI Skydive 的开源替代品。适合需要免手操作或跨模型灵活切换的桌面自动化场景。",
+          "zh": "macOS 上的语音与屏幕控制 AI Agent，支持任意大模型，用户说话即可操作电脑，定位为 OpenAI Skydive 的开源替代方案。",
           "en": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
         },
-        "totalStars": 46550,
+        "totalStars": 46600,
         "language": "Python",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "macOS 上的语音+屏幕控制 AI 代理，支持任意模型，通过语音指令操作桌面应用，定位为 OpenAI Skydive 的开源替代品。适合需要免手操作或跨模型灵活切换的桌面自动化场景。",
+          "zh": "macOS 上的语音与屏幕控制 AI Agent，支持任意大模型，用户说话即可操作电脑，定位为 OpenAI Skydive 的开源替代方案。",
           "en": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
         },
         "todayHighlight": {
-          "zh": "项目创建仅 1 个月，总 star 数已超 4.6 万，今日在搜索渠道持续获得关注，其「开源替代 OpenAI Skydive」的定位在桌面 Agent 讨论中升温。",
+          "zh": "项目创建仅约一个月，总 star 数已达 46,600，fork 数 7,630，持续获得桌面 Agent 生态关注。",
           "en": "创建仅约 1 个月便已积累 46k+ stars, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 46,550 stars、7,623 forks，topics: ai-agent, claude, computer-use, desktop-agent, gemini，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 46,550 stars and 7,623 forks，topics: ai-agent, claude, computer-use, desktop-agent, gemini, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 46,600 stars、7,630 forks，topics: ai-agent, claude, computer-use, desktop-agent, gemini，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 46,600 stars and 7,630 forks，topics: ai-agent, claude, computer-use, desktop-agent, gemini, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察语音+屏幕多模态交互在桌面 Agent 中的产品化路径，以及开源替代方案对闭源产品的生态位冲击。",
+          "zh": "观察语音+屏幕 Agent 在桌面端的交互范式，以及开源替代方案如何快速积累开发者信任。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -319,26 +332,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "用 Rust 构建的超快计算机使用代理，支持 Windows、macOS 和 Linux，可在任务执行过程中语音交互并随时改变指令。适合需要低延迟、本地优先的桌面自动化场景。",
+          "zh": "用 Rust 构建的超快 Computer Use Agent，支持 Windows、macOS 和 Linux，可在任务执行过程中语音交互并随时改变指令，完全免费且无需额外订阅。",
           "en": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task"
         },
-        "totalStars": 730,
+        "totalStars": 746,
         "language": "Rust",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "用 Rust 构建的超快计算机使用代理，支持 Windows、macOS 和 Linux，可在任务执行过程中语音交互并随时改变指令。适合需要低延迟、本地优先的桌面自动化场景。",
+          "zh": "用 Rust 构建的超快 Computer Use Agent，支持 Windows、macOS 和 Linux，可在任务执行过程中语音交互并随时改变指令，完全免费且无需额外订阅。",
           "en": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task"
         },
         "todayHighlight": {
-          "zh": "项目创建仅 1 个月，已获 730 stars，今日在 rising 榜单获得关注，其「边工作边说话、中途可改主意」的交互叙事在桌面 Agent 社区快速传播。",
+          "zh": "项目创建仅约一个月，已获 746 stars，今日在 rising 榜单升温，本地优先与语音中途改指令的差异化定位吸引早期关注。",
           "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 多名开发者反馈可显著改善微 SaaS / 产品 UI/UX 的改造效果，设计圈讨论升温."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 730 stars、113 forks，topics: ai-agent, computer-use, computer-vision, desktop-automation, local-first，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 730 stars and 113 forks，topics: ai-agent, computer-use, computer-vision, desktop-automation, local-first, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 746 stars、114 forks，topics: ai-agent, computer-use, computer-vision, desktop-automation, local-first，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 746 stars and 114 forks，topics: ai-agent, computer-use, computer-vision, desktop-automation, local-first, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注实时语音交互与任务可中断性如何提升桌面 Agent 的可用性，以及 Rust 在性能敏感型 Agent 工具中的采用趋势。",
+          "zh": "关注本地优先、低延迟的桌面自动化 Agent 如何与云端方案形成互补，以及语音交互对任务可控性的提升。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -359,26 +372,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "为 AI Agent 提供读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台内容的统一 CLI 工具，零 API 费用，可一键接入 Claude Code、Cursor 等常用 Agent。适合需要跨平台信息获取的 Agent 工作流。",
+          "zh": "为 AI Agent 提供读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台内容的统一 CLI 工具，零 API 费用，可一键接入 Claude Code、Cursor 等常用 Agent。",
           "en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
         },
-        "totalStars": 129297,
+        "totalStars": 129392,
         "language": "Python",
         "dailyStars": 2232,
         "chineseIntro": {
-          "zh": "为 AI Agent 提供读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台内容的统一 CLI 工具，零 API 费用，可一键接入 Claude Code、Cursor 等常用 Agent。适合需要跨平台信息获取的 Agent 工作流。",
+          "zh": "为 AI Agent 提供读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台内容的统一 CLI 工具，零 API 费用，可一键接入 Claude Code、Cursor 等常用 Agent。",
           "en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
         },
         "todayHighlight": {
-          "zh": "项目已积累近 13 万 stars，今日新增 2232 stars，在 global 榜单排名第 9，作为 Agent 数据管道的基础组件随生态升温持续获得关注。",
+          "zh": "作为 Agent 数据管道的重要基础组件，随 Agent 生态升温持续获得新增关注，今日新增 2,232 stars，总 star 数已近 13 万，位列全球趋势榜第 9。",
           "en": "登上 GitHub Trending 日榜第 9 位, 总 star 数已达 129k+，持续占据 AI 开源热门榜单, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 2,232 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 129,297 stars、11,634 forks，topics: agent-infrastructure, ai-agent, ai-search, automation, bilibili，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 129,297 stars and 11,634 forks，topics: agent-infrastructure, ai-agent, ai-search, automation, bilibili, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 129,392 stars、11,637 forks，topics: agent-infrastructure, ai-agent, ai-search, automation, bilibili，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 129,392 stars and 11,637 forks，topics: agent-infrastructure, ai-agent, ai-search, automation, bilibili, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察 Agent 基础设施层中「免费数据接入」工具的产品化机会，以及多平台内容聚合对 Agent 能力边界的扩展。",
+          "zh": "观察多平台内容获取能力如何成为 Agent 产品的标配基础设施，以及免费 API 替代方案对数据成本结构的影响。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -399,26 +412,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "用 AI 构建的个人新闻雷达，聚合多源信息并通过 LLM 过滤噪音、提炼信号，支持飞书机器人、MCP 和 Webhook 推送。适合需要高效获取行业动态的个人或团队。",
+          "zh": "个人 AI 新闻雷达，用大模型聚合、筛选和推送新闻，支持飞书机器人、MCP 和 Webhook，帮助用户减少信息噪音、聚焦高价值信号。",
           "en": "Star Thysrael / Horizon 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
         },
-        "totalStars": 23081,
+        "totalStars": 23157,
         "language": "Python",
         "dailyStars": 1853,
         "chineseIntro": {
-          "zh": "用 AI 构建的个人新闻雷达，聚合多源信息并通过 LLM 过滤噪音、提炼信号，支持飞书机器人、MCP 和 Webhook 推送。适合需要高效获取行业动态的个人或团队。",
+          "zh": "个人 AI 新闻雷达，用大模型聚合、筛选和推送新闻，支持飞书机器人、MCP 和 Webhook，帮助用户减少信息噪音、聚焦高价值信号。",
           "en": "Star Thysrael / Horizon 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
         },
         "todayHighlight": {
-          "zh": "项目已积累 2.3 万 stars，今日新增 1853 stars，在 global 榜单排名第 2，其「少噪音、多信号」的叙事在信息过载背景下持续获得关注。",
+          "zh": "项目创建约 10 个月，总 star 数达 23,157，今日新增 1,853 stars，位列全球趋势榜第 2，AI 信息聚合叙事持续获得关注。",
           "en": "登上 GitHub Trending 日榜第 2 位, MCP 工具接入成为 Agent 产品标配方向，相关 server/工具项目在开发者社区快速扩散, 今日新增 1,853 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 23,081 stars、2,994 forks，topics: aggregator, feishu-bot, llm, mcp, news，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 23,081 stars and 2,994 forks，topics: aggregator, feishu-bot, llm, mcp, news, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 23,157 stars、3,010 forks，topics: aggregator, feishu-bot, llm, mcp, news，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 23,157 stars and 3,010 forks，topics: aggregator, feishu-bot, llm, mcp, news, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注 AI 信息聚合工具在个人知识管理中的定位，以及推送渠道集成对用户留存的影响。",
+          "zh": "关注 AI 新闻聚合与个人助理结合的产品形态，以及 MCP 和飞书集成对工作流嵌入的价值。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -439,26 +452,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "面向红队的自主黑客代理，基于 LangChain/LangGraph 构建，可自动执行渗透测试与漏洞利用测试。适合安全团队用于自动化安全评估与攻防演练。",
+          "zh": "面向红队场景的自主黑客 Agent，基于 LangChain 和 LangGraph 构建，可自动执行渗透测试与漏洞利用测试，属于 AI 安全自动化工具。",
           "en": "Autonomous Hacking Agent for Red Team"
         },
-        "totalStars": 28906,
+        "totalStars": 29039,
         "language": "Python",
         "dailyStars": 1546,
         "chineseIntro": {
-          "zh": "面向红队的自主黑客代理，基于 LangChain/LangGraph 构建，可自动执行渗透测试与漏洞利用测试。适合安全团队用于自动化安全评估与攻防演练。",
+          "zh": "面向红队场景的自主黑客 Agent，基于 LangChain 和 LangGraph 构建，可自动执行渗透测试与漏洞利用测试，属于 AI 安全自动化工具。",
           "en": "Autonomous Hacking Agent for Red Team"
         },
         "todayHighlight": {
-          "zh": "项目已积累近 2.9 万 stars，今日新增 1546 stars，在 global 榜单排名第 4，作为 AI 安全代理的代表项目持续获得关注。",
+          "zh": "项目创建约 19 个月，总 star 数达 29,039，今日新增 1,546 stars，位列全球趋势榜第 4，AI 安全与自主渗透测试话题持续升温。",
           "en": "登上 GitHub Trending 日榜第 4 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 1,546 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 28,906 stars、5,083 forks，topics: agent, ai, ai-penetration-testing, aof, autonomous-exploit-testing，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 28,906 stars and 5,083 forks，topics: agent, ai, ai-penetration-testing, aof, autonomous-exploit-testing, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 29,039 stars、5,116 forks，topics: agent, ai, ai-penetration-testing, aof, autonomous-exploit-testing，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 29,039 stars and 5,116 forks，topics: agent, ai, ai-penetration-testing, aof, autonomous-exploit-testing, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察 AI 在网络安全攻防中的自动化边界，以及安全工具产品化时对合规与可控性的设计要求。",
+          "zh": "关注 AI Agent 在网络安全攻防中的落地边界，以及自动化渗透测试对安全产品形态和合规要求的影响。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -479,26 +492,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "将自然语言请求转化为 2D 游戏美术资源的 Agent 技能集，可生成角色、动作、地图乃至可在浏览器中游玩的完整游戏。适合独立游戏开发者和快速原型场景。",
+          "zh": "一套 Agent 技能集，可将自然语言请求转化为 2D 游戏美术资源，包括角色、动作、地图，甚至可直接在浏览器中游玩的完整游戏。",
           "en": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
         },
-        "totalStars": 11661,
+        "totalStars": 11791,
         "language": "Python",
         "dailyStars": 1492,
         "chineseIntro": {
-          "zh": "将自然语言请求转化为 2D 游戏美术资源的 Agent 技能集，可生成角色、动作、地图乃至可在浏览器中游玩的完整游戏。适合独立游戏开发者和快速原型场景。",
+          "zh": "一套 Agent 技能集，可将自然语言请求转化为 2D 游戏美术资源，包括角色、动作、地图，甚至可直接在浏览器中游玩的完整游戏。",
           "en": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
         },
         "todayHighlight": {
-          "zh": "项目已积累 1.1 万 stars，今日新增 1492 stars，在 global 榜单排名第 1，其「一句话生成可玩游戏」的叙事在游戏开发与 AI 创作社区快速传播。",
+          "zh": "项目创建约 8 个月，总 star 数达 11,791，今日新增 1,492 stars，位列全球趋势榜第 1，Agent 技能生成游戏内容的叙事快速传播。",
           "en": "登上 GitHub Trending 日榜第 1 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 1,492 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 11,661 stars、971 forks，topics: agent-skills, antigravity, claude-code, codex, gemini，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 11,661 stars and 971 forks，topics: agent-skills, antigravity, claude-code, codex, gemini, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 11,791 stars、981 forks，topics: agent-skills, antigravity, claude-code, codex, gemini，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 11,791 stars and 981 forks，topics: agent-skills, antigravity, claude-code, codex, gemini, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注 Agent 技能集在垂直创作领域的落地方式，以及从素材生成到完整可玩内容的链路整合机会。",
+          "zh": "观察 Agent Skills 在创意生产领域的应用潜力，以及从素材生成到可玩原型的端到端能力对游戏开发流程的压缩。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -519,26 +532,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "将 PDF、Office 文档等复杂文件转换为 LLM 可用的 Markdown/JSON 格式，支持 OCR、表格、公式和图片提取，是 Agent 工作流中文档预处理的基础工具。适合 RAG、文档分析和 AI 应用开发场景。",
+          "zh": "将 PDF、Office 文档等复杂文件转换为 LLM 可用的 Markdown 或 JSON 格式，支持 OCR、版面分析、表格与公式提取，是 Agent 工作流中的文档预处理工具。",
           "en": "Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
         },
-        "totalStars": 88730,
+        "totalStars": 88801,
         "language": "Python",
         "dailyStars": 1071,
         "chineseIntro": {
-          "zh": "将 PDF、Office 文档等复杂文件转换为 LLM 可用的 Markdown/JSON 格式，支持 OCR、表格、公式和图片提取，是 Agent 工作流中文档预处理的基础工具。适合 RAG、文档分析和 AI 应用开发场景。",
+          "zh": "将 PDF、Office 文档等复杂文件转换为 LLM 可用的 Markdown 或 JSON 格式，支持 OCR、版面分析、表格与公式提取，是 Agent 工作流中的文档预处理工具。",
           "en": "Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
         },
         "todayHighlight": {
-          "zh": "项目已积累近 8.9 万 stars，今日新增 1071 stars，在 global 榜单排名第 10，作为文档解析基础设施随 Agent 生态升温持续获得新增关注。",
+          "zh": "作为 AI Agent 数据管道的重要基础组件，随 Agent 生态升温持续获得新增关注，今日新增 1,071 stars，总 star 数已近 8.9 万，位列全球趋势榜第 10。",
           "en": "登上 GitHub Trending 日榜第 10 位, 总 star 数已达 88k+，持续占据 AI 开源热门榜单, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 1,071 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 88,730 stars、7,181 forks，topics: ai4science, document-analysis, docx, extract-data, layout-analysis，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 88,730 stars and 7,181 forks，topics: ai4science, document-analysis, docx, extract-data, layout-analysis, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 88,801 stars、7,184 forks，topics: ai4science, document-analysis, docx, extract-data, layout-analysis，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 88,801 stars and 7,184 forks，topics: ai4science, document-analysis, docx, extract-data, layout-analysis, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注文档预处理工具在 AI 应用链路中的基础地位，以及结构化输出质量对下游 Agent 效果的影响。",
+          "zh": "关注文档解析质量对 RAG 和 Agent 应用效果的决定性影响，以及长期维护的开源工具在数据预处理环节的生态位。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -559,26 +572,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "将 AI Agent 部署到云端真实 iPhone 和 Android 设备上的开源平台，支持规模化移动设备自动化。适合需要移动端自动化测试或手机 Agent 场景的团队。",
+          "zh": "将 AI Agent 带到移动端，支持在云端大规模部署真实 iPhone 和 Android 设备，实现手机自动化操作与 Agent 控制。",
           "en": "Star lusor-ai / lusor Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale."
         },
-        "totalStars": 2903,
+        "totalStars": 2951,
         "language": "TypeScript",
         "dailyStars": 920,
         "chineseIntro": {
-          "zh": "将 AI Agent 部署到云端真实 iPhone 和 Android 设备上的开源平台，支持规模化移动设备自动化。适合需要移动端自动化测试或手机 Agent 场景的团队。",
+          "zh": "将 AI Agent 带到移动端，支持在云端大规模部署真实 iPhone 和 Android 设备，实现手机自动化操作与 Agent 控制。",
           "en": "Star lusor-ai / lusor Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale."
         },
         "todayHighlight": {
-          "zh": "项目创建仅 3 个月，已获 2903 stars，今日新增 920 stars，在 global 榜单排名第 6，其「让 Agent 上手机」的叙事在移动自动化社区升温。",
+          "zh": "项目创建约 3 个月，总 star 数达 2,951，今日新增 920 stars，位列全球趋势榜第 6，手机 Agent 与云端真机部署叙事获得关注。",
           "en": "登上 GitHub Trending 日榜第 6 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 920 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 2,903 stars、420 forks，topics: android, android-automation, blood, herdr-layout, herdr-mod，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 2,903 stars and 420 forks，topics: android, android-automation, blood, herdr-layout, herdr-mod, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 2,951 stars、421 forks，topics: android, android-automation, blood, herdr-layout, herdr-mod，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 2,951 stars and 421 forks，topics: android, android-automation, blood, herdr-layout, herdr-mod, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注移动设备云化对 Agent 能力边界的扩展，以及真实设备自动化在测试与运营场景中的产品化机会。",
+          "zh": "观察移动端 Agent 的云端真机方案如何解决设备碎片化问题，以及手机自动化对 App 交互和测试场景的潜在影响。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -599,26 +612,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "为 Claude Code 和 Codex 提供的 12 个 LinkedIn 营销技能，可撰写拟人化帖子、生成高互动评论、分析信息流并制定发布节奏。适合个人品牌运营和内容营销场景。",
+          "zh": "面向 LinkedIn 的 Claude Code 和 Codex 技能集，包含 12 个技能，可撰写拟人化帖子、生成高互动评论、分析信息流并建立发布节奏，全部在终端完成。",
           "en": "Star sergebulaev / linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
         },
-        "totalStars": 9202,
+        "totalStars": 9249,
         "language": "Python",
         "dailyStars": 910,
         "chineseIntro": {
-          "zh": "为 Claude Code 和 Codex 提供的 12 个 LinkedIn 营销技能，可撰写拟人化帖子、生成高互动评论、分析信息流并制定发布节奏。适合个人品牌运营和内容营销场景。",
+          "zh": "面向 LinkedIn 的 Claude Code 和 Codex 技能集，包含 12 个技能，可撰写拟人化帖子、生成高互动评论、分析信息流并建立发布节奏，全部在终端完成。",
           "en": "Star sergebulaev / linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
         },
         "todayHighlight": {
-          "zh": "项目已积累 9202 stars，今日新增 910 stars，在 global 榜单排名第 11，其「终端内完成 LinkedIn 内容工程」的叙事在 AI 营销社区持续传播。",
+          "zh": "项目创建约 9 个月，总 star 数达 9,249，今日新增 910 stars，位列全球趋势榜第 11，AI 内容工程与个人品牌自动化话题持续获得关注。",
           "en": "登上 GitHub Trending 日榜第 11 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 910 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 9,202 stars、1,207 forks，topics: agent-skill, agent-skills, ai-agents, ai-content, ai-marketing，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 9,202 stars and 1,207 forks，topics: agent-skill, agent-skills, ai-agents, ai-content, ai-marketing, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 9,249 stars、1,208 forks，topics: agent-skill, agent-skills, ai-agents, ai-content, ai-marketing，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 9,249 stars and 1,208 forks，topics: agent-skill, agent-skills, ai-agents, ai-content, ai-marketing, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注 Agent 技能在社交内容创作中的垂直化趋势，以及内容工程化对营销效率的提升空间。",
+          "zh": "关注 Agent Skills 在社交媒体内容生产中的产品化路径，以及终端工具如何切入营销与个人品牌场景。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -645,19 +658,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "产品功能"
         },
         "summary": {
-          "zh": "Google 在搜索中整合 AI Mode、Search Live、Personal Intelligence 和 Google Flights，帮助用户落实 2027 年新年计划。这意味着搜索正从信息检索转向主动的个人目标管理助手。",
+          "zh": "Google 展示了如何用 AI Mode、Search Live、Personal Intelligence 和 Google Flights 帮助用户坚持 2027 年新年计划。这意味着搜索正从信息检索转向主动的个人目标管理助手。",
           "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp\">See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
         },
         "chineseIntro": {
-          "zh": "Google 在搜索中整合 AI Mode、Search Live、Personal Intelligence 和 Google Flights，帮助用户落实 2027 年新年计划。这意味着搜索正从信息检索转向主动的个人目标管理助手。",
+          "zh": "Google 展示了如何用 AI Mode、Search Live、Personal Intelligence 和 Google Flights 帮助用户坚持 2027 年新年计划。这意味着搜索正从信息检索转向主动的个人目标管理助手。",
           "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp\">See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
         },
         "todayHighlight": {
-          "zh": "Google 将 AI 能力嵌入高频生活场景，强化搜索作为个人助理的入口地位，对垂直规划类应用形成挤压。",
-          "en": "Google 将 AI 能力嵌入高频生活场景，强化搜索作为个人助理的入口地位，对垂直规划类应用形成挤压。"
+          "zh": "Google 把 AI 能力嵌入高频生活场景，是在为搜索的下一代使用习惯提前占位。",
+          "en": "Google 把 AI 能力嵌入高频生活场景，是在为搜索的下一代使用习惯提前占位。"
         },
         "pmInsight": {
-          "zh": "评估你的产品是否依赖“用户主动查询”场景，若是，需考虑如何用 AI 提供持续目标追踪与提醒，避免被搜索入口截流。",
+          "zh": "PM 可关注 Personal Intelligence 如何把用户目标转化为可执行提醒，并评估自身产品能否在计划类场景中嵌入类似主动服务。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Medium",
@@ -670,75 +683,75 @@ export const DAILY_BRIEFS: DailyBrief[] = [
       },
       {
         "title": {
-          "zh": "Hacker News AI: Show HN: Relay - Route each AI agent task to the right model",
-          "en": "Hacker News AI: Show HN: Relay - Route each AI agent task to the right model"
+          "zh": "Hacker News AI: What if the problem with generative AI isnt Model Size",
+          "en": "Hacker News AI: What if the problem with generative AI isnt Model Size"
         },
         "category": {
           "zh": "公司动态",
           "en": "Company update"
         },
         "eventType": {
-          "zh": "API/定价",
-          "en": "API/定价"
+          "zh": "社区/研究信号",
+          "en": "社区/研究信号"
         },
         "summary": {
-          "zh": "Relay 是一个新工具，可根据任务复杂度将 AI agent 请求路由到不同模型，宣称可降低高达 75% 的 token 成本。这反映了多模型路由正从大厂能力下沉为独立产品。",
-          "en": "Article URL: https://trynavix.com/ Comments URL: https://news.ycombinator.com/item?id=51100203 Points: 1 # Comments: 0"
+          "zh": "Hacker News 上出现一篇讨论，质疑生成式 AI 的核心瓶颈是否真的在于模型规模。这反映出社区开始重新审视“更大模型等于更强能力”的默认假设。",
+          "en": "Article URL: https://aai.unitedfor.help/ Comments URL: https://news.ycombinator.com/item?id=51100876 Points: 1 # Comments: 0"
         },
         "chineseIntro": {
-          "zh": "Relay 是一个新工具，可根据任务复杂度将 AI agent 请求路由到不同模型，宣称可降低高达 75% 的 token 成本。这反映了多模型路由正从大厂能力下沉为独立产品。",
-          "en": "Article URL: https://trynavix.com/ Comments URL: https://news.ycombinator.com/item?id=51100203 Points: 1 # Comments: 0"
+          "zh": "Hacker News 上出现一篇讨论，质疑生成式 AI 的核心瓶颈是否真的在于模型规模。这反映出社区开始重新审视“更大模型等于更强能力”的默认假设。",
+          "en": "Article URL: https://aai.unitedfor.help/ Comments URL: https://news.ycombinator.com/item?id=51100876 Points: 1 # Comments: 0"
         },
         "todayHighlight": {
-          "zh": "成本优化成为 agent 规模化落地的关键瓶颈，路由层可能成为新的价值捕获点。",
-          "en": "成本优化成为 agent 规模化落地的关键瓶颈，路由层可能成为新的价值捕获点。"
+          "zh": "在算力成本高企的背景下，对模型规模叙事的反思可能影响下一阶段的技术路线选择。",
+          "en": "在算力成本高企的背景下，对模型规模叙事的反思可能影响下一阶段的技术路线选择。"
         },
         "pmInsight": {
-          "zh": "如果你的产品调用多个模型，优先梳理任务分级与路由规则，并对比自建路由与第三方方案的缓存命中率和日志可观测性。",
+          "zh": "PM 可把这类讨论作为信号，检查团队是否过度依赖参数规模指标，而忽略了数据质量、架构效率或产品层设计。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Watch",
         "sources": [
           {
             "label": "Hacker News AI",
-            "url": "https://trynavix.com/"
+            "url": "https://aai.unitedfor.help/"
           }
         ]
       },
       {
         "title": {
-          "zh": "Product Hunt AI: TinyASR by Telegram",
-          "en": "Product Hunt AI: TinyASR by Telegram"
+          "zh": "Hacker News LLM: Show HN: Weight-space pruning - LLM agents prune models by editing weights",
+          "en": "Hacker News LLM: Show HN: Weight-space pruning - LLM agents prune models by editing weights"
         },
         "category": {
           "zh": "公司动态",
           "en": "Company update"
         },
         "eventType": {
-          "zh": "新模型/新能力",
-          "en": "新模型/新能力"
+          "zh": "社区/研究信号",
+          "en": "社区/研究信号"
         },
         "summary": {
-          "zh": "Telegram 推出 TinyASR，支持 75 种语言的离线语音转文字，单个模型约 35MB。这使端侧多语言语音识别在隐私和低延迟场景下更具可行性。",
-          "en": "<p> Offline speech to text in 75 languages, about 35 MB a model </p> <p> <a href=\"https://www.producthunt.com/products/telegram-messenger?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1387407?app_id=339\">Link</a> </p>"
+          "zh": "Bioscope Research 展示了一种用 LLM 智能体逐层编辑权重来剪枝模型的方法，无需梯度或重训练。这为在端侧部署大模型提供了新的压缩思路。",
+          "en": "Article URL: https://research.bioscope.ai/posts/agentic-weight-space-pruning/ Comments URL: https://news.ycombinator.com/item?id=51093726 Points: 2 # Comments: 0"
         },
         "chineseIntro": {
-          "zh": "Telegram 推出 TinyASR，支持 75 种语言的离线语音转文字，单个模型约 35MB。这使端侧多语言语音识别在隐私和低延迟场景下更具可行性。",
-          "en": "<p> Offline speech to text in 75 languages, about 35 MB a model </p> <p> <a href=\"https://www.producthunt.com/products/telegram-messenger?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1387407?app_id=339\">Link</a> </p>"
+          "zh": "Bioscope Research 展示了一种用 LLM 智能体逐层编辑权重来剪枝模型的方法，无需梯度或重训练。这为在端侧部署大模型提供了新的压缩思路。",
+          "en": "Article URL: https://research.bioscope.ai/posts/agentic-weight-space-pruning/ Comments URL: https://news.ycombinator.com/item?id=51093726 Points: 2 # Comments: 0"
         },
         "todayHighlight": {
-          "zh": "Telegram 以极小模型切入离线 ASR，可能推动语音交互在消息和工具类应用中的普及。",
-          "en": "Telegram 以极小模型切入离线 ASR，可能推动语音交互在消息和工具类应用中的普及。"
+          "zh": "如果该方法可复现，模型压缩可能从统一比例剪枝转向按层自适应编辑，降低端侧部署门槛。",
+          "en": "如果该方法可复现，模型压缩可能从统一比例剪枝转向按层自适应编辑，降低端侧部署门槛。"
         },
         "pmInsight": {
-          "zh": "评估你的语音功能是否必须依赖云端，若涉及隐私或弱网场景，可测试 TinyASR 的准确率与端侧资源占用。",
+          "zh": "PM 可关注该方法在语音、视觉和语言模型上的实测精度损失，评估是否适合纳入端侧模型的成本优化方案。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
-        "impact": "Medium",
+        "impact": "Watch",
         "sources": [
           {
-            "label": "Product Hunt AI",
-            "url": "https://www.producthunt.com/products/telegram-messenger"
+            "label": "Hacker News LLM",
+            "url": "https://research.bioscope.ai/posts/agentic-weight-space-pruning/"
           }
         ]
       },
@@ -752,23 +765,23 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "Company update"
         },
         "eventType": {
-          "zh": "产品功能",
-          "en": "产品功能"
+          "zh": "API/定价",
+          "en": "API/定价"
         },
         "summary": {
-          "zh": "Vercel AI Gateway 上线 Auto Routing 公测，按请求难度自动路由到基准评分模型，并保留热缓存、记录每次路由决策。这降低了开发者平衡质量与成本的门槛。",
+          "zh": "Vercel AI Gateway 上线 Auto Routing 公测，可根据请求难度在基准评分模型池中自动路由，并保留热缓存、记录每次路由决策。这让开发者能在质量与成本之间自动平衡。",
           "en": "Auto Routing is now available in public beta on AI Gateway. Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and quality consistently.You can enable Auto Routing automatically balance quality with cost and stay up to date with the latest models on the paret"
         },
         "chineseIntro": {
-          "zh": "Vercel AI Gateway 上线 Auto Routing 公测，按请求难度自动路由到基准评分模型，并保留热缓存、记录每次路由决策。这降低了开发者平衡质量与成本的门槛。",
+          "zh": "Vercel AI Gateway 上线 Auto Routing 公测，可根据请求难度在基准评分模型池中自动路由，并保留热缓存、记录每次路由决策。这让开发者能在质量与成本之间自动平衡。",
           "en": "Auto Routing is now available in public beta on AI Gateway. Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and quality consistently.You can enable Auto Routing automatically balance quality with cost and stay up to date with the latest models on the paret"
         },
         "todayHighlight": {
-          "zh": "基础设施层开始内置模型路由，可能改变开发者选型和多模型编排方式。",
-          "en": "基础设施层开始内置模型路由，可能改变开发者选型和多模型编排方式。"
+          "zh": "模型路由正从自建能力变成平台标配，可能改变开发者选择模型和管控 API 成本的方式。",
+          "en": "模型路由正从自建能力变成平台标配，可能改变开发者选择模型和管控 API 成本的方式。"
         },
         "pmInsight": {
-          "zh": "在接入多模型前，先定义质量与成本的权衡指标，并利用路由日志建立可复盘的模型选择策略。",
+          "zh": "PM 应评估自动路由能否替代手工模型切换，并重点核对路由日志是否足以支撑成本归因和质量监控。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Medium",
@@ -793,19 +806,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "新模型/新能力"
         },
         "summary": {
-          "zh": "OpenAI 为金融服务版 ChatGPT 升级 GPT-6.3 Astra，增强金融推理、搜索和公司筛选工具，并接入 LSEG 共识预期与 Grata 私营公司数据。这显示垂直行业 AI 正从通用能力转向深度工作流。",
+          "zh": "OpenAI 为金融服务版 ChatGPT 接入 GPT-6.3 Astra，增强金融推理、金融搜索、公司筛选工具，并引入 LSEG 共识预期和 Grata 私营公司数据。这意味着垂直金融场景的 AI 助手正从通用问答走向专业工作流。",
           "en": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
         },
         "chineseIntro": {
-          "zh": "OpenAI 为金融服务版 ChatGPT 升级 GPT-6.3 Astra，增强金融推理、搜索和公司筛选工具，并接入 LSEG 共识预期与 Grata 私营公司数据。这显示垂直行业 AI 正从通用能力转向深度工作流。",
+          "zh": "OpenAI 为金融服务版 ChatGPT 接入 GPT-6.3 Astra，增强金融推理、金融搜索、公司筛选工具，并引入 LSEG 共识预期和 Grata 私营公司数据。这意味着垂直金融场景的 AI 助手正从通用问答走向专业工作流。",
           "en": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
         },
         "todayHighlight": {
-          "zh": "OpenAI 以行业专用数据和工具切入金融专业场景，可能重塑投研与筛选类产品的竞争格局。",
-          "en": "OpenAI 以行业专用数据和工具切入金融专业场景，可能重塑投研与筛选类产品的竞争格局。"
+          "zh": "OpenAI 用专用模型加专业数据源切入金融行业，可能加速垂直 AI 助手对传统金融终端的分流。",
+          "en": "OpenAI 用专用模型加专业数据源切入金融行业，可能加速垂直 AI 助手对传统金融终端的分流。"
         },
         "pmInsight": {
-          "zh": "若你的产品服务金融用户，需明确哪些环节依赖专有数据与合规判断，避免与通用模型在基础问答上正面竞争。",
+          "zh": "PM 可拆解其“模型能力+专业数据+筛选工具”的组合，判断自身垂直产品应优先补数据源还是补工作流工具。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "High",
@@ -826,26 +839,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "Company update"
         },
         "eventType": {
-          "zh": "社区/研究信号",
-          "en": "社区/研究信号"
+          "zh": "新模型/新能力",
+          "en": "新模型/新能力"
         },
         "summary": {
-          "zh": "IBM 发布 Granite Switch 4.1.2，改进决策适配器，并让小型 Switch 模型与闭源前沿模型协同工作，同时提供 MCP 形式的 agent 适配函数。这展示了模块化模型组合的工程路径。",
+          "zh": "IBM Granite Switch 4.1.2 更新了 Decision 适配器，并推出查询澄清、可回答性检查、幻觉检测和引用生成等智能体适配功能，以 MCP 服务器形式供任意模型调用。这展示了用小模型模块增强闭源前沿模型的模块化路径。",
           "en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
         },
         "chineseIntro": {
-          "zh": "IBM 发布 Granite Switch 4.1.2，改进决策适配器，并让小型 Switch 模型与闭源前沿模型协同工作，同时提供 MCP 形式的 agent 适配函数。这展示了模块化模型组合的工程路径。",
+          "zh": "IBM Granite Switch 4.1.2 更新了 Decision 适配器，并推出查询澄清、可回答性检查、幻觉检测和引用生成等智能体适配功能，以 MCP 服务器形式供任意模型调用。这展示了用小模型模块增强闭源前沿模型的模块化路径。",
           "en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
         },
         "todayHighlight": {
-          "zh": "小模型负责路由与校验、大模型负责生成的混合架构，可能成为企业控制成本和幻觉的参考范式。",
-          "en": "小模型负责路由与校验、大模型负责生成的混合架构，可能成为企业控制成本和幻觉的参考范式。"
+          "zh": "模块化适配器让企业无需重训基座模型即可升级路由与安全能力，可能降低企业采用前沿模型的集成成本。",
+          "en": "模块化适配器让企业无需重训基座模型即可升级路由与安全能力，可能降低企业采用前沿模型的集成成本。"
         },
         "pmInsight": {
-          "zh": "关注 MCP 适配函数中的查询澄清、可回答性检查和幻觉检测，可将其作为 agent 质量护栏的候选组件。",
+          "zh": "PM 可评估把查询澄清、幻觉检测等能力做成独立适配层，而不是绑定在单一模型上，以提升模型切换的灵活性。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
-        "impact": "Watch",
+        "impact": "Medium",
         "sources": [
           {
             "label": "Hugging Face",
