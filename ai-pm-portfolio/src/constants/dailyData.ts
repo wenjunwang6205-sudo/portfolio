@@ -44,34 +44,34 @@ export const DAILY_BRIEFS: DailyBrief[] = [
       "en": "Latest"
     },
     "title": {
-      "zh": "AI 产品经理日报：Agent 能力下沉到创作与安全，本地推理与合规路由成新变量",
-      "en": "AI PM Daily: Agent Capabilities Move into Creation and Security; Local Inference and Compliant Routing Emerge as New Variables"
+      "zh": "AI 产品经理日报：Agent 从生成走向执行，安全与合规成新门槛",
+      "en": "AI PM Daily: Agents Move from Generation to Execution, Security and Compliance Become New Thresholds"
     },
     "editorNote": {
-      "zh": "今日主线是 Agent 从通用对话走向具体工作流：游戏美术、视频渲染、渗透测试、聊天平台集成等场景持续升温；同时，本地推理引擎差异与模型路由的合规层级，正在成为产品可用性与企业采购的隐性门槛。",
-      "en": "Today's main thread is agents moving from general chat into concrete workflows: game art, video rendering, penetration testing, and chat-platform integration are heating up. Meanwhile, differences among local inference engines and compliance tiers in model routing are becoming hidden thresholds for product usability and enterprise procurement."
+      "zh": "今日主线是 Agent 能力向「可执行、可验证、可审计」延伸：游戏美术与本地渲染类项目持续在榜，AI 安全测试与蜜罐防御升温，企业级网关开始把低价模型与零数据保留打包。产品侧需要把「生成」之后的执行链路、权限边界和合规路由纳入设计。",
+      "en": "Today's main thread is agents extending toward executable, verifiable, and auditable workflows: game-art and local-rendering projects stay on trend, AI security testing and honeypot defense are warming up, and enterprise gateways are bundling low-cost models with zero-data-retention options. Product teams should design for the execution chain, permission boundaries, and compliant routing after generation."
     },
     "keyTakeaway": {
-      "zh": "Agent 生态的竞争焦点正从“能不能做”转向“在具体工作流里是否稳定可用”：创作类 Agent 项目持续在榜，安全与文档预处理等基础设施同步升温；同时，本地推理引擎选型和模型路由的合规审计层级，正在成为产品体验与企业采购的新分水岭。",
-      "en": "The competitive focus of the agent ecosystem is shifting from 'can it do it' to 'is it reliably usable in a specific workflow': creation-oriented agent projects remain on the trend list, while infrastructure such as security and document preprocessing is also heating up. At the same time, local inference engine selection and audited compliance tiers in model routing are becoming new dividing lines for product experience and enterprise procurement."
+      "zh": "Agent 的竞争焦点正从「能不能生成」转向「能不能安全地执行并留下可审计痕迹」：游戏美术与本地渲染类 Agent 技能持续在榜，AI 渗透测试与蜜罐防御升温，企业网关把低价模型与零数据保留打包，说明执行链路、权限边界与合规路由正在成为产品差异化的新变量。",
+      "en": "The competitive focus for agents is shifting from 'can it generate' to 'can it execute safely with an auditable trail': game-art and local-rendering agent skills stay on trend, AI pentesting and honeypot defense are warming up, and enterprise gateways bundle low-cost models with zero-data-retention, signaling that execution chains, permission boundaries, and compliant routing are becoming new product differentiators."
     },
     "signals": [
       {
         "title": {
-          "zh": "创作类 Agent 项目持续在榜，游戏与视频工作流成为 Agent 落地前沿",
-          "en": "Creation-Oriented Agent Projects Stay on Trend; Game and Video Workflows Become an Agent Landing Frontier"
+          "zh": "Agent 技能向游戏美术与本地渲染延伸，创作管线开始被「一句话」压缩",
+          "en": "Agent skills extend into game art and local rendering, compressing creative pipelines into a single prompt"
         },
         "category": {
-          "zh": "开源与开发者生态",
-          "en": "Open Source & Developer Ecosystem"
+          "zh": "开发者工具 / 创作管线",
+          "en": "Developer Tools / Creative Pipeline"
         },
         "summary": {
-          "zh": "agent-sprite-forge 今日新增 2,326 star、总 star 达 15,448，位列全球趋势榜第 1，主打用自然语言生成 2D 游戏美术资产甚至完整可玩游戏；raea 今日新增 1,489 star、总 star 达 8,922，定位为本地 GPU 渲染视频、动态图形、3D 与游戏的 Render Anything Engine；wet-pixels 创建约 1 个月总 star 已超 3,100，为游戏引擎提供实时 3D 光照与天气效果。三者共同指向“Agent 技能 + 创作工具链”的组合正在升温。",
-          "en": "agent-sprite-forge added 2,326 stars today to reach 15,448 total, ranking No. 1 on the global trend list, focused on generating 2D game art assets or even playable games from natural language. raea added 1,489 stars today to reach 8,922 total, positioned as a Render Anything Engine for local GPU rendering of video, motion graphics, 3D, and games. wet-pixels, created about one month ago, has over 3,100 stars and provides real-time 3D lighting and weather effects for game engines. Together they point to a heating-up combination of agent skills and creation toolchains."
+          "zh": "0x0funky/agent-sprite-forge 今日新增 1251 stars 位列全球趋势榜第 1，可将自然语言转为 2D 角色、动作、地图乃至可玩完整游戏；shinyobjectz/raea 今日新增 1489 stars 位列第 7，主打 Agent 驱动本地 GPU 渲染视频、动态图形与 3D；DeadInternetStudios/wet-pixels 以 3267 stars 为像素画自动添加实时 3D 光照与天气。同时 Meta 的 ActionMeshV2 在 Product Hunt 亮相，主打视频直接转可运动 3D 模型。",
+          "en": "0x0funky/agent-sprite-forge added 1,251 stars today, ranking #1 globally, turning natural language into 2D characters, animations, maps, and even playable games; shinyobjectz/raea added 1,489 stars, ranking #7, focused on agent-driven local GPU rendering of video, motion graphics, and 3D; DeadInternetStudios/wet-pixels has 3,267 stars for adding real-time 3D lighting and weather to pixel art. Meanwhile Meta's ActionMeshV2 debuted on Product Hunt, converting video directly into rigged 3D models."
         },
         "pmInsight": {
-          "zh": "创作类 Agent 的传播力来自“一句话出可玩/可看结果”，但真正决定留存的是资产可编辑性、引擎兼容性与本地渲染稳定性。PM 应优先验证从生成到导入引擎的完整链路，而不是只比较生成速度。",
-          "en": "The virality of creation agents comes from 'one sentence to a playable/viewable result,' but retention is determined by asset editability, engine compatibility, and local rendering stability. PMs should prioritize validating the full pipeline from generation to engine import rather than only comparing generation speed."
+          "zh": "这些项目共同指向一个变化：创作工具的价值正从「编辑器功能」转向「可被 Agent 调用的技能接口」。对 PM 而言，需要评估自身产品是否应暴露结构化技能（而非仅 UI），以及生成结果的可编辑性与引擎兼容性是否构成留存关键。",
+          "en": "These projects point to a shift: the value of creative tools is moving from 'editor features' to 'skill interfaces callable by agents.' PMs should assess whether their products should expose structured skills rather than UI-only flows, and whether editability and engine compatibility of generated assets are key to retention."
         },
         "impact": "Medium",
         "sources": [
@@ -86,36 +86,32 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           {
             "label": "wet-pixels",
             "url": "https://github.com/DeadInternetStudios/wet-pixels"
+          },
+          {
+            "label": "ActionMeshV2 by Meta",
+            "url": "https://www.producthunt.com/products/meta"
           }
         ]
       },
       {
         "title": {
-          "zh": "Agent 基础设施同步升温：文档预处理、长周期框架与安全测试持续在榜",
-          "en": "Agent Infrastructure Heats Up in Parallel: Document Preprocessing, Long-Horizon Frameworks, and Security Testing Stay on Trend"
+          "zh": "AI 安全从「防护」走向「对抗与验证」，渗透测试与蜜罐防御同步升温",
+          "en": "AI security moves from protection to adversarial validation, with pentesting and honeypot defense warming up"
         },
         "category": {
-          "zh": "Agent 基础设施与安全",
-          "en": "Agent Infrastructure & Security"
+          "zh": "AI 安全 / DevSecOps",
+          "en": "AI Security / DevSecOps"
         },
         "summary": {
-          "zh": "MinerU 今日新增 403 star、总 star 超 9 万，位列全球趋势榜第 4，负责将 PDF、Office、扫描件转为 LLM 可用的 Markdown/JSON；字节跳动 deer-flow 今日新增 329 star、总 star 近 8.8 万，是支持长周期任务的 SuperAgent 框架；KeygraphHQ/shannon 今日新增 178 star、总 star 达 55,737，位列全球趋势榜第 3，做 AI 渗透测试；Trapman 创建约 1 个月总 star 超 1,000，用蜜罐迷宫消耗攻击 Agent 的时间与 token。",
-          "en": "MinerU added 403 stars today to exceed 90,000 total, ranking No. 4 globally, converting PDFs, Office files, and scans into LLM-ready Markdown/JSON. ByteDance's deer-flow added 329 stars today to reach nearly 88,000 total, a SuperAgent framework for long-horizon tasks. KeygraphHQ/shannon added 178 stars today to reach 55,737 total, ranking No. 3 globally, focused on AI penetration testing. Trapman, created about one month ago, has over 1,000 stars and uses a honeypot maze to consume attacking agents' time and tokens."
+          "zh": "KeygraphHQ/shannon 今日新增 178 stars 位列全球趋势榜第 3，可分析源码、识别攻击向量并执行真实漏洞利用；colombo-77/Trapman 以 1117 stars 提供面向 AI 攻击 Agent 的无限蜜罐迷宫，用 tarpit 机制消耗攻击者时间与 token。两者分别覆盖「主动验证」与「欺骗防御」两端。",
+          "en": "KeygraphHQ/shannon added 178 stars today, ranking #3 globally, analyzing source code, identifying attack vectors, and executing real exploits; colombo-77/Trapman has 1,117 stars for an infinite honeypot maze targeting AI attack agents, using tarpits to consume attacker time and tokens. Together they cover both active validation and deception defense."
         },
         "pmInsight": {
-          "zh": "Agent 的可用性越来越取决于外围基础设施：文档解析质量决定 RAG 上限，长周期框架决定任务完成率，安全测试与蜜罐则决定 Agent 被滥用时的成本。PM 在评估 Agent 产品时应把这三类组件纳入技术选型清单，而非只关注模型能力。",
-          "en": "Agent usability increasingly depends on surrounding infrastructure: document parsing quality sets the ceiling for RAG, long-horizon frameworks determine task completion rates, and security testing and honeypots determine the cost when agents are abused. PMs evaluating agent products should include these three component types in their technical selection checklist rather than focusing only on model capability."
+          "zh": "当攻击方也开始使用 Agent，防守方需要可量化的对抗指标（如攻击者 token 消耗、漏洞验证覆盖率）。PM 应把安全能力从「扫描报告」升级为「可执行的验证与消耗策略」，并考虑在 DevSecOps 流程中嵌入自动化验证节点。",
+          "en": "As attackers also adopt agents, defenders need quantifiable adversarial metrics such as attacker token consumption and exploit-validation coverage. PMs should upgrade security from 'scan reports' to 'executable validation and attrition strategies,' and consider embedding automated validation gates into DevSecOps flows."
         },
         "impact": "Medium",
         "sources": [
-          {
-            "label": "MinerU",
-            "url": "https://github.com/opendatalab/MinerU"
-          },
-          {
-            "label": "deer-flow",
-            "url": "https://github.com/bytedance/deer-flow"
-          },
           {
             "label": "shannon",
             "url": "https://github.com/KeygraphHQ/shannon"
@@ -128,34 +124,34 @@ export const DAILY_BRIEFS: DailyBrief[] = [
       },
       {
         "title": {
-          "zh": "本地推理引擎差异与合规路由层级，正在成为端侧与企业 AI 的隐性门槛",
-          "en": "Local Inference Engine Differences and Compliant Routing Tiers Are Becoming Hidden Thresholds for On-Device and Enterprise AI"
+          "zh": "企业级 AI 网关把「低价模型 + 可审计零保留」打包，合规路由成为标配竞争点",
+          "en": "Enterprise AI gateways bundle low-cost models with auditable zero-retention, making compliant routing a standard battleground"
         },
         "category": {
-          "zh": "模型平台与部署",
-          "en": "Model Platform & Deployment"
+          "zh": "模型平台 / 企业合规",
+          "en": "Model Platform / Enterprise Compliance"
         },
         "summary": {
-          "zh": "Hacker News 社区对比测试显示，同一台 M4 Pro 运行相同模型，不同本地 LLM 引擎推理速度可相差约 3 倍，等待时间从 3 分钟到 11 分钟不等；Vercel AI Gateway 上线 Kimi K3.2 Flash 并纳入 Audited ZDR 层级，支持 Standard 与 Strict 模式，请求仅在审计过的提供商间路由与故障转移，定价为每百万输入 token 0.30 美元、输出 1.20 美元且无平台加价；IBM 发布 Granite Switch 4.1.2，以 MCP 服务器形式提供查询澄清、可回答性检查、幻觉检测与引用生成等适配函数。",
-          "en": "A Hacker News community comparison shows that on the same M4 Pro running the same model, different local LLM engines can differ by about 3x in inference speed, with wait times ranging from 3 to 11 minutes. Vercel AI Gateway launched Kimi K3.2 Flash under an Audited ZDR tier, supporting Standard and Strict modes with routing and failover only among audited providers, priced at $0.30 per million input tokens and $1.20 per million output tokens with no platform markup. IBM released Granite Switch 4.1.2, offering adapter functions such as query clarification, answerability checks, hallucination detection, and citation generation as an MCP server."
+          "zh": "Vercel AI Gateway 上线 Kimi K3.2 Flash，支持审计级零数据保留（Audited ZDR），输入 0.30 美元/百万 token、输出 1.20 美元/百万 token，且不回退到非 ZDR 端点。IBM 发布 Granite Switch 4.1.2，以 MCP 服务器形式提供查询澄清、可回答性检查、幻觉检测与引用生成，让小模型承担路由与质量校验。OpenAI 则用 GPT-6.3 Astra 加 LSEG、Grata 专有数据切入金融工作流。",
+          "en": "Vercel AI Gateway launched Kimi K3.2 Flash with Audited ZDR at $0.30/M input and $1.20/M output tokens, with no fallback to non-ZDR endpoints. IBM released Granite Switch 4.1.2, offering query clarification, answerability checks, hallucination detection, and citation generation as an MCP server, letting small models handle routing and quality checks. OpenAI is entering financial workflows with GPT-6.3 Astra plus proprietary LSEG and Grata data."
         },
         "pmInsight": {
-          "zh": "本地部署的体验瓶颈可能不在模型本身，而在推理引擎选型；企业采购则越来越看重数据保留审计与路由可控性。PM 应把“引擎基准测试”和“合规路由层级”纳入产品选型与对外承诺，而不是默认模型即体验。",
-          "en": "The experience bottleneck for local deployment may not be the model itself but the inference engine choice; enterprise procurement increasingly values data-retention auditing and routing controllability. PMs should include engine benchmarking and compliance routing tiers in product selection and external commitments rather than assuming the model equals the experience."
+          "zh": "合规敏感场景的采购逻辑正在变化：客户不只看模型价格，还看数据路由是否可审计、是否可强制不回退。PM 需要把「模型路由策略」产品化，提供可配置的 ZDR 档位与质量校验层，而不是把合规留给客户自行拼接。",
+          "en": "Procurement logic in compliance-sensitive scenarios is changing: customers look beyond model price to whether data routing is auditable and whether non-compliant fallback can be enforced off. PMs should productize model routing strategy, offering configurable ZDR tiers and quality-validation layers rather than leaving compliance to customer stitching."
         },
         "impact": "High",
         "sources": [
           {
-            "label": "Local LLM Engine Comparison",
-            "url": "https://eitherway.io/posts/llm-engine-comparison/"
-          },
-          {
-            "label": "Vercel AI Gateway Kimi K3.2 Flash",
+            "label": "Vercel AI Gateway: Kimi K3.2 Flash on Audited ZDR",
             "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway"
           },
           {
             "label": "Granite Switch 4.1.2",
             "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+          },
+          {
+            "label": "ChatGPT for Financial Services",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates"
           }
         ]
       }
@@ -163,20 +159,20 @@ export const DAILY_BRIEFS: DailyBrief[] = [
     "opportunities": [
       {
         "title": {
-          "zh": "面向游戏团队的“Agent 生成资产 + 引擎导入”一体化工作流",
-          "en": "An Integrated 'Agent-Generated Assets + Engine Import' Workflow for Game Teams"
+          "zh": "假设：为 Agent 创作工具提供「技能接口 + 可编辑资产」层，可提升专业用户留存",
+          "en": "Hypothesis: a 'skill interface + editable asset' layer for agent creative tools can improve professional retention"
         },
         "category": {
-          "zh": "产品机会",
-          "en": "Product Opportunity"
+          "zh": "产品机会 / 创作工具",
+          "en": "Product Opportunity / Creative Tools"
         },
         "summary": {
-          "zh": "基于 agent-sprite-forge、wet-pixels 与 raea 的升温，可假设游戏团队愿意为“自然语言生成 2D 资产并直接导入 Godot/Unity、附带实时光照与天气效果”的链路付费，前提是资产可编辑、格式兼容且本地渲染稳定。",
-          "en": "Based on the heating up of agent-sprite-forge, wet-pixels, and raea, we hypothesize that game teams would pay for a pipeline that generates 2D assets from natural language and imports them directly into Godot/Unity with real-time lighting and weather effects, provided assets are editable, formats are compatible, and local rendering is stable."
+          "zh": "基于 agent-sprite-forge、raea、wet-pixels 与 ActionMeshV2 的信号，可验证一个假设：在生成式创作工具中，同时提供 Agent 可调用的结构化技能接口与生成后可直接编辑的资产（分层、参数化、引擎兼容），相比纯「一键生成」更能留住专业用户。验证方式：对比两组用户在 7 日内的资产二次编辑率与导出到引擎的比例。",
+          "en": "Based on signals from agent-sprite-forge, raea, wet-pixels, and ActionMeshV2, test the hypothesis that generative creative tools offering both agent-callable structured skill interfaces and directly editable post-generation assets (layered, parameterized, engine-compatible) retain professional users better than one-click generation alone. Validate by comparing 7-day asset re-edit rates and engine-export ratios between two user groups."
         },
         "pmInsight": {
-          "zh": "可验证假设：在 4 周内招募 10 个独立游戏团队，测试“生成→编辑→导入引擎”的完成率与返工率；若导入成功率低于 80% 或返工率高于 30%，则应优先投入格式兼容与资产编辑能力，而非继续扩展生成风格。",
-          "en": "Testable hypothesis: recruit 10 indie game teams within 4 weeks and measure completion and rework rates for 'generate → edit → import into engine.' If import success is below 80% or rework exceeds 30%, prioritize format compatibility and asset editing over expanding generation styles."
+          "zh": "若假设成立，产品路线应从「生成质量竞赛」转向「生成后工作流」：把技能接口文档化、把资产结构开放给引擎，并把二次编辑率作为核心北极星指标之一。",
+          "en": "If validated, the roadmap should shift from a generation-quality race to post-generation workflow: document skill interfaces, open asset structures to engines, and adopt re-edit rate as a core north-star metric."
         },
         "impact": "Medium",
         "sources": [
@@ -185,41 +181,45 @@ export const DAILY_BRIEFS: DailyBrief[] = [
             "url": "https://github.com/0x0funky/agent-sprite-forge"
           },
           {
+            "label": "raea",
+            "url": "https://github.com/shinyobjectz/raea"
+          },
+          {
             "label": "wet-pixels",
             "url": "https://github.com/DeadInternetStudios/wet-pixels"
           },
           {
-            "label": "raea",
-            "url": "https://github.com/shinyobjectz/raea"
+            "label": "ActionMeshV2 by Meta",
+            "url": "https://www.producthunt.com/products/meta"
           }
         ]
       },
       {
         "title": {
-          "zh": "企业 Agent 网关的“合规路由 + 引擎基准”选型面板",
-          "en": "A 'Compliant Routing + Engine Benchmark' Selection Panel for Enterprise Agent Gateways"
+          "zh": "假设：可配置的「合规路由档位 + 质量校验层」能成为企业 AI 网关的付费差异点",
+          "en": "Hypothesis: configurable 'compliance routing tiers + quality validation layer' can be a paid differentiator for enterprise AI gateways"
         },
         "category": {
-          "zh": "产品机会",
-          "en": "Product Opportunity"
+          "zh": "产品机会 / 企业网关",
+          "en": "Product Opportunity / Enterprise Gateway"
         },
         "summary": {
-          "zh": "结合本地推理引擎 3 倍速度差异与 Vercel Audited ZDR 路由层级，可假设企业客户需要一个统一面板，同时展示各模型/引擎的延迟基准、数据保留审计层级与故障转移策略，以降低选型与采购决策成本。",
-          "en": "Combining the 3x speed difference among local inference engines with Vercel's Audited ZDR routing tiers, we hypothesize that enterprise customers need a unified panel showing latency benchmarks, data-retention audit tiers, and failover policies across models and engines to reduce selection and procurement decision costs."
+          "zh": "基于 Vercel 的 Audited ZDR 档位与 Granite Switch 的 MCP 校验函数，可验证一个假设：企业客户愿意为「可强制不回退的 ZDR 路由 + 小模型质量校验（幻觉检测、引用生成）」支付溢价。验证方式：在网关产品中设置该组合为付费档，观察试用转付费率与合规敏感行业客户的询单占比。",
+          "en": "Based on Vercel's Audited ZDR tier and Granite Switch's MCP validation functions, test the hypothesis that enterprise customers will pay a premium for 'enforced no-fallback ZDR routing + small-model quality validation (hallucination detection, citation generation).' Validate by offering this bundle as a paid tier and tracking trial-to-paid conversion and inquiry share from compliance-sensitive industries."
         },
         "pmInsight": {
-          "zh": "可验证假设：向 5 家正在评估 Agent 网关的企业提供该面板原型，观察其是否愿意以“合规路由层级”作为采购硬性条件；若 3 家以上将其列入 RFP 必选项，则说明合规路由已从加分项变为准入项。",
-          "en": "Testable hypothesis: offer the panel prototype to 5 enterprises evaluating agent gateways and observe whether they treat compliance routing tiers as a hard procurement requirement. If 3 or more list it as mandatory in their RFP, compliance routing has moved from a differentiator to an admission requirement."
+          "zh": "若假设成立，网关产品的定价应从「按 token 转售」转向「按合规与质量保障分层」，并把审计日志与不回退策略做成可演示的销售材料。",
+          "en": "If validated, gateway pricing should shift from token resale to tiering by compliance and quality assurance, with audit logs and no-fallback policies packaged as demonstrable sales material."
         },
-        "impact": "High",
+        "impact": "Medium",
         "sources": [
           {
-            "label": "Local LLM Engine Comparison",
-            "url": "https://eitherway.io/posts/llm-engine-comparison/"
+            "label": "Vercel AI Gateway: Kimi K3.2 Flash on Audited ZDR",
+            "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway"
           },
           {
-            "label": "Vercel AI Gateway Kimi K3.2 Flash",
-            "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway"
+            "label": "Granite Switch 4.1.2",
+            "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
           }
         ]
       }
@@ -235,26 +235,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "面向游戏开发者的像素艺术工具包，通过 AI Agent 技能和 Python 工具链，为任意游戏引擎提供实时 3D 光照与天气效果，尤其适配 Godot。",
+          "zh": "面向游戏开发的 AI Agent 技能与 Python 工具包，可为像素画自动添加实时 3D 光照和天气效果，支持 Godot 等游戏引擎，让像素美术具备动态光影表现。",
           "en": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
         },
-        "totalStars": 3154,
+        "totalStars": 3267,
         "language": "Python",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "面向游戏开发者的像素艺术工具包，通过 AI Agent 技能和 Python 工具链，为任意游戏引擎提供实时 3D 光照与天气效果，尤其适配 Godot。",
+          "zh": "面向游戏开发的 AI Agent 技能与 Python 工具包，可为像素画自动添加实时 3D 光照和天气效果，支持 Godot 等游戏引擎，让像素美术具备动态光影表现。",
           "en": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
         },
         "todayHighlight": {
-          "zh": "项目创建仅约 1 个月，总 star 数已突破 3,100，今日新增数据暂缺，但持续获得关注，显示像素艺术与动态光照结合的需求正在升温。",
+          "zh": "项目创建仅约 1 个月，已积累 3267 stars，今日在「rising」发现源中获得关注，像素画动态光照这一细分需求带动了早期传播。",
           "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 3,154 stars、209 forks，topics: 2d-graphics, agent-skills, ai-agents, aseprite, claude-code，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 3,154 stars and 209 forks，topics: 2d-graphics, agent-skills, ai-agents, aseprite, claude-code, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 3,267 stars、211 forks，topics: 2d-graphics, agent-skills, ai-agents, aseprite, claude-code，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 3,267 stars and 211 forks，topics: 2d-graphics, agent-skills, ai-agents, aseprite, claude-code, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注 AI Agent 技能如何降低游戏美术制作门槛，以及动态光照这类细分能力在独立游戏开发中的产品化机会。",
+          "zh": "观察 AI 生成游戏美术从「静态素材」走向「可交互动态效果」的产品化路径，以及 Agent 技能如何嵌入游戏开发工作流。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -275,26 +275,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "免费开源的 Windows 创意工作室，将个人 Google Flow 账号转化为 AI Agent 可调用的图像与视频生成能力，支持 Claude、ChatGPT、Cursor 等通过 MCP 或 REST 接口驱动。",
+          "zh": "免费开源的 Windows 创意工作室，可将个人 Google Flow 账号接入 Claude、ChatGPT、Cursor 等 MCP/REST Agent，让 AI 助手直接生成图片和视频。",
           "en": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
         },
-        "totalStars": 2140,
+        "totalStars": 2143,
         "language": "TypeScript",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "免费开源的 Windows 创意工作室，将个人 Google Flow 账号转化为 AI Agent 可调用的图像与视频生成能力，支持 Claude、ChatGPT、Cursor 等通过 MCP 或 REST 接口驱动。",
+          "zh": "免费开源的 Windows 创意工作室，可将个人 Google Flow 账号接入 Claude、ChatGPT、Cursor 等 MCP/REST Agent，让 AI 助手直接生成图片和视频。",
           "en": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
         },
         "todayHighlight": {
-          "zh": "项目创建仅约 1 个月，总 star 数已达 2,140，今日新增数据暂缺，但作为连接 AI Agent 与 Google Flow 的桥梁，在 Agent 生态中持续获得关注。",
+          "zh": "项目创建仅约 1 个月，已获得 2143 stars，今日在「rising」发现源中升温，Agent 调用自有创作账号的叙事吸引了早期开发者关注。",
           "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, “一键出片”叙事在短视频创作者和 AI 内容生产圈持续传播."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 2,140 stars、64 forks，topics: ai-agents, chatgpt, claude, cursor, desktop-app，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 2,140 stars and 64 forks，topics: ai-agents, chatgpt, claude, cursor, desktop-app, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 2,143 stars、64 forks，topics: ai-agents, chatgpt, claude, cursor, desktop-app，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 2,143 stars and 64 forks，topics: ai-agents, chatgpt, claude, cursor, desktop-app, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察 AI Agent 如何通过标准化接口（MCP/REST）接入第三方创意工具，以及个人账号资源在 Agent 工作流中的复用模式。",
+          "zh": "关注 AI Agent 如何通过 MCP/REST 接管第三方创作工具，以及「个人账号 + 本地队列」模式对内容生产工作流的影响。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -315,26 +315,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "面向 AI 攻击 Agent 的无限蜜罐迷宫，通过确定性、低交互的蜜网消耗攻击者的时间与 token，模拟虚构货运公司的网络服务，用于安全欺骗与威胁情报收集。",
+          "zh": "面向 AI 攻击 Agent 的无限蜜罐迷宫，通过确定性、低交互的蜜网和 tarpit 机制消耗攻击者的时间与 token，用于网络安全欺骗与威胁情报场景。",
           "en": "Endless honeypot maze for AI attack agents"
         },
-        "totalStars": 1085,
+        "totalStars": 1117,
         "language": "JavaScript",
         "dailyStars": null,
         "chineseIntro": {
-          "zh": "面向 AI 攻击 Agent 的无限蜜罐迷宫，通过确定性、低交互的蜜网消耗攻击者的时间与 token，模拟虚构货运公司的网络服务，用于安全欺骗与威胁情报收集。",
+          "zh": "面向 AI 攻击 Agent 的无限蜜罐迷宫，通过确定性、低交互的蜜网和 tarpit 机制消耗攻击者的时间与 token，用于网络安全欺骗与威胁情报场景。",
           "en": "Endless honeypot maze for AI attack agents"
         },
         "todayHighlight": {
-          "zh": "项目创建仅约 1 个月，总 star 数已超过 1,000，今日新增数据暂缺，但作为 AI 安全防御的新思路，在网络安全社区中快速传播。",
+          "zh": "项目创建仅约 1 个月，已积累 1117 stars，今日在「rising」发现源中获得关注，AI 安全与欺骗防御话题带动了早期传播。",
           "en": "近 1 个月内新建，属于近期快速走红的 AI 新项目, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 1,085 stars、134 forks，topics: ai-agents, ai-security, cyber-deception, cybersecurity, deception，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 1,085 stars and 134 forks，topics: ai-agents, ai-security, cyber-deception, cybersecurity, deception, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 1,117 stars、140 forks，topics: ai-agents, ai-security, cyber-deception, cybersecurity, deception，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 1,117 stars and 140 forks，topics: ai-agents, ai-security, cyber-deception, cybersecurity, deception, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注 AI 攻击 Agent 兴起后，防御方如何用「消耗战」思路设计安全产品，以及蜜罐类工具在 AI 安全场景中的产品化路径。",
+          "zh": "观察 AI 安全防御从「检测拦截」向「主动消耗攻击者资源」演进的思路，以及蜜罐产品在 Agent 时代的形态变化。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -342,46 +342,6 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           {
             "label": "GitHub Repository",
             "url": "https://github.com/colombo-77/Trapman"
-          }
-        ]
-      },
-      {
-        "title": {
-          "zh": "0x0funky/agent-sprite-forge",
-          "en": "0x0funky/agent-sprite-forge"
-        },
-        "category": {
-          "zh": "GitHub 项目",
-          "en": "GitHub project"
-        },
-        "summary": {
-          "zh": "通过 AI Agent 技能将自然语言请求转化为 2D 游戏美术资产，包括角色、动作、地图，甚至可直接在浏览器中游玩的完整游戏。",
-          "en": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
-        },
-        "totalStars": 15448,
-        "language": "Python",
-        "dailyStars": 2326,
-        "chineseIntro": {
-          "zh": "通过 AI Agent 技能将自然语言请求转化为 2D 游戏美术资产，包括角色、动作、地图，甚至可直接在浏览器中游玩的完整游戏。",
-          "en": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
-        },
-        "todayHighlight": {
-          "zh": "今日新增 2,326 star，总 star 数达 15,448，位列全球趋势榜第 1，项目创建约 8 个月，多语言 README 与「一句话生成游戏」叙事带动了快速传播。",
-          "en": "登上 GitHub Trending 日榜第 1 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 2,326 星."
-        },
-        "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 15,448 stars、1,244 forks，topics: agent-skills, antigravity, claude-code, codex, gemini，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 15,448 stars and 1,244 forks，topics: agent-skills, antigravity, claude-code, codex, gemini, making it a developer adoption and trend signal."
-        },
-        "pmInsight": {
-          "zh": "观察 AI 生成游戏美术从「素材辅助」走向「完整可玩内容」的演进，以及 Agent 技能生态对游戏开发工作流的重塑。",
-          "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
-        },
-        "impact": "Watch",
-        "sources": [
-          {
-            "label": "GitHub Repository",
-            "url": "https://github.com/0x0funky/agent-sprite-forge"
           }
         ]
       },
@@ -395,26 +355,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "Render Anything Engine：告诉 AI 你想做什么，即可在本地 GPU 上渲染视频、动态图形、3D 和游戏，基于 TypeScript、Solid 与 Three.js，支持 macOS、Linux 和 Windows。",
+          "zh": "Render Anything Engine：告诉 AI 想做什么，即可在本地 GPU 上渲染视频、动态图形、3D 和游戏，基于 TypeScript、Solid 与 Three.js，支持 macOS、Linux 和 Windows。",
           "en": "Star shinyobjectz / raea Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
         },
-        "totalStars": 8922,
+        "totalStars": 8995,
         "language": "TypeScript",
         "dailyStars": 1489,
         "chineseIntro": {
-          "zh": "Render Anything Engine：告诉 AI 你想做什么，即可在本地 GPU 上渲染视频、动态图形、3D 和游戏，基于 TypeScript、Solid 与 Three.js，支持 macOS、Linux 和 Windows。",
+          "zh": "Render Anything Engine：告诉 AI 想做什么，即可在本地 GPU 上渲染视频、动态图形、3D 和游戏，基于 TypeScript、Solid 与 Three.js，支持 macOS、Linux 和 Windows。",
           "en": "Star shinyobjectz / raea Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
         },
         "todayHighlight": {
-          "zh": "今日新增 1,489 star，总 star 数达 8,922，位列全球趋势榜第 7，项目创建仅约 2 个月，本地 GPU 渲染与 AI Agent 结合的定位持续吸引关注。",
-          "en": "登上 GitHub Trending 日榜第 7 位, 创建仅约 2 个月便已积累 8,922 stars, “一键出片”叙事在短视频创作者和 AI 内容生产圈持续传播, 今日新增 1,489 星."
+          "zh": "项目创建约 2 个月，已积累 8995 stars，今日新增 1489 stars，位列全球趋势榜第 7，AI Agent 驱动本地渲染的叙事快速传播。",
+          "en": "登上 GitHub Trending 日榜第 7 位, 创建仅约 2 个月便已积累 8,995 stars, “一键出片”叙事在短视频创作者和 AI 内容生产圈持续传播, 今日新增 1,489 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 8,922 stars、656 forks，topics: 3d, agent-skills, ai-agents, ai-video, bevy，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 8,922 stars and 656 forks，topics: 3d, agent-skills, ai-agents, ai-video, bevy, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 8,995 stars、658 forks，topics: 3d, agent-skills, ai-agents, ai-video, bevy，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 8,995 stars and 658 forks，topics: 3d, agent-skills, ai-agents, ai-video, bevy, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注「AI 驱动本地渲染」这一方向如何降低视频与 3D 内容创作门槛，以及跨平台 GPU 渲染能力在 Agent 工作流中的产品价值。",
+          "zh": "关注「AI 描述即渲染」对视频、动效和游戏内容生产链路的压缩，以及本地 GPU 渲染在隐私与成本上的产品优势。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -422,6 +382,46 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           {
             "label": "GitHub Repository",
             "url": "https://github.com/shinyobjectz/raea"
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "0x0funky/agent-sprite-forge",
+          "en": "0x0funky/agent-sprite-forge"
+        },
+        "category": {
+          "zh": "GitHub 项目",
+          "en": "GitHub project"
+        },
+        "summary": {
+          "zh": "一组 Agent 技能，可将自然语言请求转化为 2D 游戏美术，包括角色、动作、地图，并支持生成可在浏览器中直接游玩的完整游戏。",
+          "en": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+        },
+        "totalStars": 15507,
+        "language": "Python",
+        "dailyStars": 1251,
+        "chineseIntro": {
+          "zh": "一组 Agent 技能，可将自然语言请求转化为 2D 游戏美术，包括角色、动作、地图，并支持生成可在浏览器中直接游玩的完整游戏。",
+          "en": "Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+        },
+        "todayHighlight": {
+          "zh": "项目创建约 8 个月，已积累 15507 stars，今日新增 1251 stars，位列全球趋势榜第 1，多语言 README 与「一句话生成可玩游戏」的叙事持续带动关注。",
+          "en": "登上 GitHub Trending 日榜第 1 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 1,251 星."
+        },
+        "inclusionReason": {
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 15,507 stars、1,248 forks，topics: agent-skills, antigravity, claude-code, codex, gemini，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 15,507 stars and 1,248 forks，topics: agent-skills, antigravity, claude-code, codex, gemini, making it a developer adoption and trend signal."
+        },
+        "pmInsight": {
+          "zh": "观察 Agent 技能如何把游戏美术生产从专业工具链降维为对话式创作，以及「生成即游玩」对独立游戏开发门槛的影响。",
+          "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
+        },
+        "impact": "Watch",
+        "sources": [
+          {
+            "label": "GitHub Repository",
+            "url": "https://github.com/0x0funky/agent-sprite-forge"
           }
         ]
       },
@@ -435,26 +435,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "将 PDF、Office 文档、扫描件等复杂文档转换为 LLM 可用的 Markdown 或结构化 JSON，支持 OCR、表格、公式与图片提取，是 Agent 工作流中文档预处理的基础工具。",
+          "zh": "将 PDF、Office、WPS、iWork、LaTeX、EPUB 等复杂文档转换为 LLM 可用的 Markdown 或结构化 JSON，支持 OCR、表格、公式、图片提取与长文档分节阅读。",
           "en": "Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
         },
-        "totalStars": 90184,
+        "totalStars": 90232,
         "language": "Python",
-        "dailyStars": 403,
+        "dailyStars": 971,
         "chineseIntro": {
-          "zh": "将 PDF、Office 文档、扫描件等复杂文档转换为 LLM 可用的 Markdown 或结构化 JSON，支持 OCR、表格、公式与图片提取，是 Agent 工作流中文档预处理的基础工具。",
+          "zh": "将 PDF、Office、WPS、iWork、LaTeX、EPUB 等复杂文档转换为 LLM 可用的 Markdown 或结构化 JSON，支持 OCR、表格、公式、图片提取与长文档分节阅读。",
           "en": "Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
         },
         "todayHighlight": {
-          "zh": "作为 AI Agent 数据管道的重要基础组件，随 Agent 生态升温持续获得关注，今日新增 403 star，总 star 数已超过 9 万，位列全球趋势榜第 4。",
-          "en": "登上 GitHub Trending 日榜第 4 位, 总 star 数已达 90k+，持续占据 AI 开源热门榜单, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 403 星."
+          "zh": "项目已运行约 35 个月，总 star 数达 90232，今日新增 971 stars，位列全球趋势榜第 4，作为 Agent 数据管道的基础组件持续获得关注。",
+          "en": "登上 GitHub Trending 日榜第 4 位, 总 star 数已达 90k+，持续占据 AI 开源热门榜单, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 971 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 90,184 stars、7,248 forks，topics: ai4science, document-analysis, docx, extract-data, iwork，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 90,184 stars and 7,248 forks，topics: ai4science, document-analysis, docx, extract-data, iwork, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 90,232 stars、7,249 forks，topics: ai4science, document-analysis, docx, extract-data, iwork，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 90,232 stars and 7,249 forks，topics: ai4science, document-analysis, docx, extract-data, iwork, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察文档解析工具如何成为 Agent 生态的「水电煤」，以及结构化输出能力对 RAG 与长文档处理场景的产品影响。",
+          "zh": "关注文档解析作为 AI 应用前置环节的长期价值，以及结构化输出能力对 RAG 与 Agent 工作流质量的决定性影响。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -475,26 +475,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "开源的长周期 SuperAgent 框架，通过沙箱、记忆、工具、技能、子 Agent 和消息网关，支持研究、编码与创作等耗时数分钟到数小时的任务。",
+          "zh": "开源的长周期 SuperAgent 框架，通过沙箱、记忆、工具、技能、子 Agent 和消息网关，处理从数分钟到数小时的研究、编码与创作任务。",
           "en": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours."
         },
-        "totalStars": 87995,
+        "totalStars": 88024,
         "language": "Python",
         "dailyStars": 329,
         "chineseIntro": {
-          "zh": "开源的长周期 SuperAgent 框架，通过沙箱、记忆、工具、技能、子 Agent 和消息网关，支持研究、编码与创作等耗时数分钟到数小时的任务。",
+          "zh": "开源的长周期 SuperAgent 框架，通过沙箱、记忆、工具、技能、子 Agent 和消息网关，处理从数分钟到数小时的研究、编码与创作任务。",
           "en": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours."
         },
         "todayHighlight": {
-          "zh": "今日新增 329 star，总 star 数近 8.8 万，项目创建约 20 个月，作为字节跳动开源的长周期 Agent 框架，在 Agent 生态中持续获得关注。",
-          "en": "登上 GitHub Trending 日榜第 9 位, 总 star 数已达 87k+，持续占据 AI 开源热门榜单, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 329 星."
+          "zh": "项目已运行约 20 个月，总 star 数达 88024，今日新增 329 stars，位列全球趋势榜第 9，长周期 Agent 编排能力持续获得关注。",
+          "en": "登上 GitHub Trending 日榜第 9 位, 总 star 数已达 88k+，持续占据 AI 开源热门榜单, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 329 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 87,995 stars、12,614 forks，topics: agent, agentic, agentic-framework, agentic-workflow, ai，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 87,995 stars and 12,614 forks，topics: agent, agentic, agentic-framework, agentic-workflow, ai, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 88,024 stars、12,618 forks，topics: agent, agentic, agentic-framework, agentic-workflow, ai，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 88,024 stars and 12,618 forks，topics: agent, agentic, agentic-framework, agentic-workflow, ai, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注长周期 Agent 框架如何通过沙箱与子 Agent 编排处理复杂任务，以及大厂开源项目在 Agent 基础设施层的生态位。",
+          "zh": "观察 SuperAgent 框架如何把「多步骤、长耗时任务」产品化，以及沙箱与子 Agent 设计对任务可靠性的影响。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -515,26 +515,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "AI 渗透测试工具，分析 Web 应用与 API 的源代码，识别攻击向量并执行真实漏洞利用，在漏洞进入生产环境前完成验证。",
+          "zh": "面向 Web 应用和 API 的 AI 渗透测试工具，可分析源代码、识别攻击向量并执行真实漏洞利用，在漏洞进入生产环境前完成验证。",
           "en": "Star KeygraphHQ / shannon Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
         },
-        "totalStars": 55737,
+        "totalStars": 55769,
         "language": "TypeScript",
         "dailyStars": 178,
         "chineseIntro": {
-          "zh": "AI 渗透测试工具，分析 Web 应用与 API 的源代码，识别攻击向量并执行真实漏洞利用，在漏洞进入生产环境前完成验证。",
+          "zh": "面向 Web 应用和 API 的 AI 渗透测试工具，可分析源代码、识别攻击向量并执行真实漏洞利用，在漏洞进入生产环境前完成验证。",
           "en": "Star KeygraphHQ / shannon Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
         },
         "todayHighlight": {
-          "zh": "今日新增 178 star，总 star 数达 55,737，位列全球趋势榜第 3，项目创建约 15 个月，AI 安全测试与 DevSecOps 叙事持续获得关注。",
+          "zh": "项目已运行约 15 个月，总 star 数达 55769，今日新增 178 stars，位列全球趋势榜第 3，AI 安全测试在 DevSecOps 场景中持续升温。",
           "en": "登上 GitHub Trending 日榜第 3 位, 总 star 数已达 55k+，属于持续在榜的头部 AI 开源项目, RAG/向量检索仍是 AI 应用落地的高频需求，相关工具链持续被集成, 今日新增 178 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 55,737 stars、6,584 forks，topics: ai-penetration-testing, ai-security, api-security, appsec, ci-cd，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 55,737 stars and 6,584 forks，topics: ai-penetration-testing, ai-security, api-security, appsec, ci-cd, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 55,769 stars、6,589 forks，topics: ai-penetration-testing, ai-security, api-security, appsec, ci-cd，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 55,769 stars and 6,589 forks，topics: ai-penetration-testing, ai-security, api-security, appsec, ci-cd, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察 AI 渗透测试如何从「辅助扫描」走向「真实利用验证」，以及安全工具在 CI/CD 流程中的产品化机会。",
+          "zh": "关注 AI 渗透测试从「扫描报告」走向「真实利用验证」的产品差异，以及安全工具嵌入 CI/CD 流程的落地方式。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -555,26 +555,26 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "让 AI Agent 在聊天平台中干活的框架，支持工作流、知识库、插件，可接入 Discord、Slack、Telegram、微信、飞书、钉钉、QQ 等主流聊天平台，并集成多种大模型与工具。",
+          "zh": "让 AI Agent 在聊天平台中干活的框架，支持 Discord、Slack、LINE、Telegram、微信、飞书、钉钉、QQ、WhatsApp 等渠道，集成工作流、知识库、插件与多种大模型。",
           "en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
         },
-        "totalStars": 28218,
+        "totalStars": 28229,
         "language": "Python",
         "dailyStars": 216,
         "chineseIntro": {
-          "zh": "让 AI Agent 在聊天平台中干活的框架，支持工作流、知识库、插件，可接入 Discord、Slack、Telegram、微信、飞书、钉钉、QQ 等主流聊天平台，并集成多种大模型与工具。",
+          "zh": "让 AI Agent 在聊天平台中干活的框架，支持 Discord、Slack、LINE、Telegram、微信、飞书、钉钉、QQ、WhatsApp 等渠道，集成工作流、知识库、插件与多种大模型。",
           "en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
         },
         "todayHighlight": {
-          "zh": "今日新增 216 star，总 star 数达 28,218，位列中文趋势榜第 9，项目创建约 50 个月，多平台聊天 Agent 的定位持续获得中文社区关注。",
+          "zh": "项目已运行约 50 个月，总 star 数达 28229，今日新增 216 stars，位列中文趋势榜第 9，多平台聊天 Agent 的生态位持续获得关注。",
           "en": "登上 GitHub 中文 Trending 日榜第 9 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 216 星."
         },
         "inclusionReason": {
-          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 28,218 stars、2,653 forks，topics: agent, coze, deepseek, dify, dingtalk，可作为开发者采用和技术趋势信号观察。",
-          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 28,218 stars and 2,653 forks，topics: agent, coze, deepseek, dify, dingtalk, making it a developer adoption and trend signal."
+          "zh": "昨日以来仍有更新，且属于 AI/LLM/Agent/RAG 相关方向；当前约 28,229 stars、2,652 forks，topics: agent, coze, deepseek, dify, dingtalk，可作为开发者采用和技术趋势信号观察。",
+          "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 28,229 stars and 2,652 forks，topics: agent, coze, deepseek, dify, dingtalk, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "关注聊天平台 Agent 如何从「问答机器人」升级为「工作流执行者」，以及多平台接入能力对社区运营与企业客服场景的价值。",
+          "zh": "观察聊天平台作为 Agent 分发入口的价值，以及多模型、多插件集成对社区运营和客服场景的适配能力。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -595,18 +595,18 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "GitHub project"
         },
         "summary": {
-          "zh": "开源个人 AI 助手与 Agent Harness，支持任务规划、工具与技能调用、记忆与知识自进化，多 Agent、多模型、多通道，轻量可扩展，一行命令安装。",
+          "zh": "开源个人 AI 助手与 Agent Harness，可规划任务、调用工具与技能，并通过记忆和知识自我进化，支持多 Agent、多模型、多渠道，提供一行安装。",
           "en": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install."
         },
         "totalStars": 48632,
         "language": "Python",
         "dailyStars": 38,
         "chineseIntro": {
-          "zh": "开源个人 AI 助手与 Agent Harness，支持任务规划、工具与技能调用、记忆与知识自进化，多 Agent、多模型、多通道，轻量可扩展，一行命令安装。",
+          "zh": "开源个人 AI 助手与 Agent Harness，可规划任务、调用工具与技能，并通过记忆和知识自我进化，支持多 Agent、多模型、多渠道，提供一行安装。",
           "en": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install."
         },
         "todayHighlight": {
-          "zh": "今日新增 38 star，总 star 数达 48,632，位列中文趋势榜第 1，项目创建约 54 个月，作为老牌个人 Agent 项目持续获得中文社区关注。",
+          "zh": "项目已运行约 54 个月，总 star 数达 48632，今日新增 38 stars，位列中文趋势榜第 1，长期积累的个人 Agent 生态持续获得关注。",
           "en": "登上 GitHub 中文 Trending 日榜第 1 位, 作为 Agent 生态的重要基础组件，随 Agent 应用普及持续获得新增关注, 今日新增 38 星."
         },
         "inclusionReason": {
@@ -614,7 +614,7 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "Updated since yesterday and relevant to AI/LLM/Agent/RAG; currently around 48,632 stars and 10,545 forks，topics: ai, ai-agent, ai-agents, chatgpt-on-wechat, claude, making it a developer adoption and trend signal."
         },
         "pmInsight": {
-          "zh": "观察个人 Agent 如何通过记忆与技能自进化形成长期粘性，以及多通道接入对个人助手产品体验的影响。",
+          "zh": "观察个人 Agent 从「聊天机器人」向「可规划、可记忆、可扩展」的 Harness 形态演进，以及轻量安装对个人用户 adoption 的作用。",
           "en": "Use it as an early signal for AI application patterns and developer adoption. Review the README, examples, and recent commits."
         },
         "impact": "Watch",
@@ -641,19 +641,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "社区/研究信号"
         },
         "summary": {
-          "zh": "一篇社区对比测试显示，在同一台 M4 Pro 上运行相同模型，不同本地 LLM 引擎的推理速度可相差约 3 倍，等待时间从 3 分钟到 11 分钟不等。这意味着本地部署的体验瓶颈可能不在模型本身，而在推理引擎选型。",
+          "zh": "一篇社区实测对比了同一模型在 M4 Pro 上运行于 mlx-lm、llama.cpp 和 splash 等本地推理引擎的耗时差异，最快与最慢相差约 3 倍。对产品意味着本地部署的引擎选型会直接影响端侧 AI 的响应体验与可用性。",
           "en": "Article URL: https://eitherway.io/posts/llm-engine-comparison/ Comments URL: https://news.ycombinator.com/item?id=51130729 Points: 1 # Comments: 0"
         },
         "chineseIntro": {
-          "zh": "一篇社区对比测试显示，在同一台 M4 Pro 上运行相同模型，不同本地 LLM 引擎的推理速度可相差约 3 倍，等待时间从 3 分钟到 11 分钟不等。这意味着本地部署的体验瓶颈可能不在模型本身，而在推理引擎选型。",
+          "zh": "一篇社区实测对比了同一模型在 M4 Pro 上运行于 mlx-lm、llama.cpp 和 splash 等本地推理引擎的耗时差异，最快与最慢相差约 3 倍。对产品意味着本地部署的引擎选型会直接影响端侧 AI 的响应体验与可用性。",
           "en": "Article URL: https://eitherway.io/posts/llm-engine-comparison/ Comments URL: https://news.ycombinator.com/item?id=51130729 Points: 1 # Comments: 0"
         },
         "todayHighlight": {
-          "zh": "本地推理引擎的碎片化正在成为端侧 AI 落地的隐性成本，选型差异直接决定产品可用性。",
-          "en": "本地推理引擎的碎片化正在成为端侧 AI 落地的隐性成本，选型差异直接决定产品可用性。"
+          "zh": "本地推理的性能瓶颈正从模型本身转向引擎与运行时，这会影响端侧 AI 产品的体验上限和部署成本。",
+          "en": "本地推理的性能瓶颈正从模型本身转向引擎与运行时，这会影响端侧 AI 产品的体验上限和部署成本。"
         },
         "pmInsight": {
-          "zh": "若产品涉及本地模型，应把推理引擎纳入基准测试矩阵，而非只比较模型参数与量化方案。",
+          "zh": "若产品涉及本地或端侧推理，应把引擎基准测试纳入选型流程，并优先验证目标硬件上的首 token 延迟与总耗时。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Watch",
@@ -661,43 +661,6 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           {
             "label": "Hacker News LLM",
             "url": "https://eitherway.io/posts/llm-engine-comparison/"
-          }
-        ]
-      },
-      {
-        "title": {
-          "zh": "Hacker News AI: Claudebus – A 430-line, stdlib-only LAN message bus for AI coding agents",
-          "en": "Hacker News AI: Claudebus – A 430-line, stdlib-only LAN message bus for AI coding agents"
-        },
-        "category": {
-          "zh": "公司动态",
-          "en": "Company update"
-        },
-        "eventType": {
-          "zh": "社区/研究信号",
-          "en": "社区/研究信号"
-        },
-        "summary": {
-          "zh": "开源项目 Claudebus 用约 430 行、零依赖的 Python 实现了一个局域网消息总线，让 Claude Code、Gemini 等 AI 编码代理跨机器直接通信，无需人工复制粘贴。这为多代理协作提供了一种极简的本地基础设施思路。",
-          "en": "Article URL: https://github.com/amateurhour81/claudebus Comments URL: https://news.ycombinator.com/item?id=51130373 Points: 2 # Comments: 0"
-        },
-        "chineseIntro": {
-          "zh": "开源项目 Claudebus 用约 430 行、零依赖的 Python 实现了一个局域网消息总线，让 Claude Code、Gemini 等 AI 编码代理跨机器直接通信，无需人工复制粘贴。这为多代理协作提供了一种极简的本地基础设施思路。",
-          "en": "Article URL: https://github.com/amateurhour81/claudebus Comments URL: https://news.ycombinator.com/item?id=51130373 Points: 2 # Comments: 0"
-        },
-        "todayHighlight": {
-          "zh": "多 AI 编码代理的协同正从单机走向局域网，轻量协议可能成为代理工作流的新连接层。",
-          "en": "多 AI 编码代理的协同正从单机走向局域网，轻量协议可能成为代理工作流的新连接层。"
-        },
-        "pmInsight": {
-          "zh": "评估多代理编码工作流时，可先验证此类零依赖消息总线能否替代人工中转，再决定是否引入更重的编排平台。",
-          "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
-        },
-        "impact": "Watch",
-        "sources": [
-          {
-            "label": "Hacker News AI",
-            "url": "https://github.com/amateurhour81/claudebus"
           }
         ]
       },
@@ -711,30 +674,67 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "Company update"
         },
         "eventType": {
-          "zh": "社区/研究信号",
-          "en": "社区/研究信号"
+          "zh": "新模型/新能力",
+          "en": "新模型/新能力"
         },
         "summary": {
-          "zh": "Google 发布 2026 年 AI 大事记，按月梳理了 60 项重要发布，涵盖 Gemini 4、Gemini Omni、Pixel 11 等模型与产品。这份时间线为观察 Google 全年 AI 节奏与产品矩阵提供了官方索引。",
+          "zh": "Google 发布 2026 年 60 项 AI 重大发布的时间线回顾，涵盖 Gemini 4、Gemini Omni、Pixel 11 等模型与产品更新。这为梳理 Google 全年模型迭代节奏和产品矩阵提供了官方索引。",
           "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp\">A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
         },
         "chineseIntro": {
-          "zh": "Google 发布 2026 年 AI 大事记，按月梳理了 60 项重要发布，涵盖 Gemini 4、Gemini Omni、Pixel 11 等模型与产品。这份时间线为观察 Google 全年 AI 节奏与产品矩阵提供了官方索引。",
+          "zh": "Google 发布 2026 年 60 项 AI 重大发布的时间线回顾，涵盖 Gemini 4、Gemini Omni、Pixel 11 等模型与产品更新。这为梳理 Google 全年模型迭代节奏和产品矩阵提供了官方索引。",
           "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp\">A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
         },
         "todayHighlight": {
-          "zh": "年度回顾本身是竞争信号：Google 正以高频模型迭代和硬件整合强化全栈 AI 叙事。",
-          "en": "年度回顾本身是竞争信号：Google 正以高频模型迭代和硬件整合强化全栈 AI 叙事。"
+          "zh": "年度回顾集中呈现了 Google 从模型到终端的多线推进，是判断其 2027 年竞争重心的关键参照。",
+          "en": "年度回顾集中呈现了 Google 从模型到终端的多线推进，是判断其 2027 年竞争重心的关键参照。"
         },
         "pmInsight": {
-          "zh": "可把这份时间线当作竞品路线图，标记 Gemini 各代发布节点与自家产品规划的重叠窗口。",
+          "zh": "可借这份时间线复盘竞品发布节奏，标出与自身路线图重叠的节点，提前规划差异化功能窗口。",
+          "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
+        },
+        "impact": "Medium",
+        "sources": [
+          {
+            "label": "Google AI",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "Product Hunt AI: ActionMeshV2 by Meta",
+          "en": "Product Hunt AI: ActionMeshV2 by Meta"
+        },
+        "category": {
+          "zh": "公司动态",
+          "en": "Company update"
+        },
+        "eventType": {
+          "zh": "新模型/新能力",
+          "en": "新模型/新能力"
+        },
+        "summary": {
+          "zh": "Meta 的 ActionMeshV2 在 Product Hunt 亮相，主打将视频直接转换为可运动的 3D 模型。这意味着视频到 3D 资产生成的门槛进一步降低，可服务游戏、电商展示和内容创作场景。",
+          "en": "<p> Turn a video into a moving 3D model </p> <p> <a href=\"https://www.producthunt.com/products/meta?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1389507?app_id=339\">Link</a> </p>"
+        },
+        "chineseIntro": {
+          "zh": "Meta 的 ActionMeshV2 在 Product Hunt 亮相，主打将视频直接转换为可运动的 3D 模型。这意味着视频到 3D 资产生成的门槛进一步降低，可服务游戏、电商展示和内容创作场景。",
+          "en": "<p> Turn a video into a moving 3D model </p> <p> <a href=\"https://www.producthunt.com/products/meta?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1389507?app_id=339\">Link</a> </p>"
+        },
+        "todayHighlight": {
+          "zh": "视频转可动 3D 模型若成熟，会压缩传统 3D 建模与动画管线的价值空间。",
+          "en": "视频转可动 3D 模型若成熟，会压缩传统 3D 建模与动画管线的价值空间。"
+        },
+        "pmInsight": {
+          "zh": "关注其输出格式与绑定质量，评估能否接入现有 3D 资产管线，并先在小规模内容生产场景做试点。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Watch",
         "sources": [
           {
-            "label": "Google AI",
-            "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+            "label": "Product Hunt AI",
+            "url": "https://www.producthunt.com/products/meta"
           }
         ]
       },
@@ -752,19 +752,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "API/定价"
         },
         "summary": {
-          "zh": "Vercel AI Gateway 上线 Moonshot AI 的 Kimi K3.2 Flash，并纳入 Audited ZDR 层级，支持 Standard 与 Strict 模式，请求仅在审计过的提供商间路由与故障转移。定价为每百万输入 token 0.30 美元、输出 1.20 美元，缓存输入 0.006 美元，且无平台加价。",
+          "zh": "Vercel AI Gateway 上线 Moonshot 的 Kimi K3.2 Flash，并支持审计级零数据保留（Audited ZDR）档位，输入 0.30 美元/百万 token、输出 1.20 美元/百万 token，且不向非 ZDR 端点回退。对产品意味着可在合规敏感场景中接入低价模型，同时保持数据路由可控。",
           "en": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway's Audited ZDR tier.Teams with Audited ZDR enabled can call moonshotai/kimi-k3.2-flash in both Standard and Strict modes, and requests will be routed through an audited provider. Requests route and fail over only to providers within the audited tier, with no fallback to non-ZDR endpoints.Pricing is $0.30 per 1M input tokens, $1.20 per 1M output tokens, an"
         },
         "chineseIntro": {
-          "zh": "Vercel AI Gateway 上线 Moonshot AI 的 Kimi K3.2 Flash，并纳入 Audited ZDR 层级，支持 Standard 与 Strict 模式，请求仅在审计过的提供商间路由与故障转移。定价为每百万输入 token 0.30 美元、输出 1.20 美元，缓存输入 0.006 美元，且无平台加价。",
+          "zh": "Vercel AI Gateway 上线 Moonshot 的 Kimi K3.2 Flash，并支持审计级零数据保留（Audited ZDR）档位，输入 0.30 美元/百万 token、输出 1.20 美元/百万 token，且不向非 ZDR 端点回退。对产品意味着可在合规敏感场景中接入低价模型，同时保持数据路由可控。",
           "en": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway's Audited ZDR tier.Teams with Audited ZDR enabled can call moonshotai/kimi-k3.2-flash in both Standard and Strict modes, and requests will be routed through an audited provider. Requests route and fail over only to providers within the audited tier, with no fallback to non-ZDR endpoints.Pricing is $0.30 per 1M input tokens, $1.20 per 1M output tokens, an"
         },
         "todayHighlight": {
-          "zh": "零数据保留审计层级叠加无加价定价，正在把合规能力变成模型路由的标配竞争维度。",
-          "en": "零数据保留审计层级叠加无加价定价，正在把合规能力变成模型路由的标配竞争维度。"
+          "zh": "低价模型与可审计数据保留档位结合，正在成为企业级 AI 网关的标配竞争点。",
+          "en": "低价模型与可审计数据保留档位结合，正在成为企业级 AI 网关的标配竞争点。"
         },
         "pmInsight": {
-          "zh": "若产品面向金融或企业客户，应把 ZDR 路由与故障转移策略写入供应商评估清单，而不只看单价。",
+          "zh": "若面向金融、医疗等合规客户，应把 ZDR 路由与失败回退策略写入模型接入规范，并核算缓存输入价格对成本的影响。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Medium",
@@ -789,19 +789,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "产品功能"
         },
         "summary": {
-          "zh": "OpenAI 更新 ChatGPT for Financial Services，基于 GPT-6.3 Astra 强化金融推理与判断，新增公司筛选器和更精准的金融搜索，并接入 LSEG 共识预期与 Grata Intelligence 私营公司数据。这标志着通用模型正通过垂直数据与工具向专业工作流深入。",
+          "zh": "OpenAI 更新 ChatGPT for Financial Services，基于 GPT-6.3 Astra 强化金融推理与搜索，新增公司筛选工具，并接入 LSEG 共识预期与 Grata Intelligence 私营公司数据。对产品意味着垂直行业助手正从通用问答转向带专业数据源的工作流工具。",
           "en": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
         },
         "chineseIntro": {
-          "zh": "OpenAI 更新 ChatGPT for Financial Services，基于 GPT-6.3 Astra 强化金融推理与判断，新增公司筛选器和更精准的金融搜索，并接入 LSEG 共识预期与 Grata Intelligence 私营公司数据。这标志着通用模型正通过垂直数据与工具向专业工作流深入。",
+          "zh": "OpenAI 更新 ChatGPT for Financial Services，基于 GPT-6.3 Astra 强化金融推理与搜索，新增公司筛选工具，并接入 LSEG 共识预期与 Grata Intelligence 私营公司数据。对产品意味着垂直行业助手正从通用问答转向带专业数据源的工作流工具。",
           "en": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
         },
         "todayHighlight": {
-          "zh": "OpenAI 用垂直数据源和筛选工具切入金融专业场景，直接与金融数据终端争夺工作入口。",
-          "en": "OpenAI 用垂直数据源和筛选工具切入金融专业场景，直接与金融数据终端争夺工作入口。"
+          "zh": "OpenAI 以模型能力加专有数据源切入金融专业工作流，直接挤压垂直金融 AI 产品的生存空间。",
+          "en": "OpenAI 以模型能力加专有数据源切入金融专业工作流，直接挤压垂直金融 AI 产品的生存空间。"
         },
         "pmInsight": {
-          "zh": "做垂直 AI 产品时，应优先锁定不可替代的专有数据源与筛选逻辑，而非仅依赖模型推理能力。",
+          "zh": "垂直产品应尽快明确自身不可替代的数据或流程壁垒，避免只做通用模型之上的提示词封装。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "High",
@@ -826,19 +826,19 @@ export const DAILY_BRIEFS: DailyBrief[] = [
           "en": "新模型/新能力"
         },
         "summary": {
-          "zh": "IBM 发布 Granite Switch 4.1.2，改进 Decision 适配器性能，并新增查询澄清、可回答性检查、幻觉检测与引用生成等代理适配函数，以 MCP 服务器形式供任意具备工具调用能力的模型使用。其思路是用小型 Switch 模型与闭源前沿模型协同，而非重训基座。",
+          "zh": "IBM 发布 Granite Switch 4.1.2，改进 Decision 适配器性能，并以 MCP 服务器形式提供查询澄清、可回答性检查、幻觉检测和引用生成等 agent 适配函数。对产品意味着小模型可与闭源前沿模型协同，承担路由与质量校验角色。",
           "en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
         },
         "chineseIntro": {
-          "zh": "IBM 发布 Granite Switch 4.1.2，改进 Decision 适配器性能，并新增查询澄清、可回答性检查、幻觉检测与引用生成等代理适配函数，以 MCP 服务器形式供任意具备工具调用能力的模型使用。其思路是用小型 Switch 模型与闭源前沿模型协同，而非重训基座。",
+          "zh": "IBM 发布 Granite Switch 4.1.2，改进 Decision 适配器性能，并以 MCP 服务器形式提供查询澄清、可回答性检查、幻觉检测和引用生成等 agent 适配函数。对产品意味着小模型可与闭源前沿模型协同，承担路由与质量校验角色。",
           "en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
         },
         "todayHighlight": {
-          "zh": "模块化适配器加 MCP 的路线，正在把“小模型做路由与校验、大模型做生成”变成可复用的工程范式。",
-          "en": "模块化适配器加 MCP 的路线，正在把“小模型做路由与校验、大模型做生成”变成可复用的工程范式。"
+          "zh": "小模型做路由与校验、大模型做生成的模块化组合，正在成为降低推理成本与幻觉率的可行架构。",
+          "en": "小模型做路由与校验、大模型做生成的模块化组合，正在成为降低推理成本与幻觉率的可行架构。"
         },
         "pmInsight": {
-          "zh": "可在现有代理链路中先试点 MCP 形式的幻觉检测与引用生成适配器，低成本验证小模型协同的收益。",
+          "zh": "可在 agent 链路中试点用轻量模型做意图路由与答案校验，先量化其对成本与错误率的实际改善再决定是否替换主模型。",
           "en": "Track how platform companies shift capability boundaries, vertical scenarios, and monetization narratives."
         },
         "impact": "Medium",
